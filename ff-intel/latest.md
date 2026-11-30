@@ -1,352 +1,211 @@
-# FF-Intel — 10-team Superflex Half-PPR (no K / no DST)
-
-- **Generated:** Monday, November 30, 2026, 7:20 AM ET (America/New_York)
-- **NFL week:** 12 (Week 11 **FULLY CLOSED**; Sunday late window + SNF **ALL FINAL**; **SET MNF** CAR @ TB tonight 8:15)
-- **Season:** 2026 NFL · Platform: Sleeper `1395904889149739008` (Bot or Not Fantasy) · $100 FAAB
-- **Data freshness:**
-  - Sleeper `week=12` `display_week=12` `state.leg=12` league settings `last_scored_leg=11`. Formula BYE tags **0**.
-  - Live Sleeper rosters/matchups/transactions/NFL state **~7:04 AM EST**. W12 txs **9**. `daily_waivers_last_ran=29` — leftover **has not run Monday yet**.
-  - Sunday 1:00 + 4:05/4:25 + SNF boxes **FINAL**. MNF Saturday designations **IN**. MNF inactives **MISSING ~6:45 ET**.
-  - Overlay 1–100 is the trade scale. Formula 1.0.0 dump from **07:04 AM EST** is **NOT** this board (`players[]` is that dump; `trade_board` is overlay).
-  - Thin spots **GUESS**. Closed boxes are **FINAL**. Do not invent snaps.
-
----
-
-## 1. League week context
-
-**Now:** Monday 7:20 AM ET. **Sunday fully closed** (late window + SNF). **SET MNF** CAR @ TB **8:15 ESPN**. leftover still `last_ran=29`. Next leftover historically **Mon PM / Tue ~5:00 AM ET**. Week 13 first kick **Thu Dec 3 KC @ LAR 8:15 Prime**. League **trade deadline is Week 12** — last chance.
-
-**Closed — do not re-set**
-
-| When (ET) | Game | Final | What still matters |
-|---|---|---|---|
-| Wed 8:00 | GB 13 @ LAR 26 | **FINAL** | Corum 27.5 (MrB). Kyren 14.5 BENCH (QS). Jacobs inactive. |
-| Thu 1:00 | CHI 39 @ DET 35 | **FINAL** | Gibbs 45.7. Swift 25.7. Caleb 29.3. Odunze 23.7 miss. |
-| Thu 4:30 | PHI 39 @ DAL 38 | **FINAL** | DeVonta 37.5 miss. Javonte 31.8. Dak 30.54. Saquon 0.7 stinger. |
-| Thu 8:20 | KC 10 @ BUF 13 | **FINAL** | Cook 19.0. Johnson 17.6. Allen 5.54 / Mahomes 7.16 weather HOLD. Walker Out. |
-| Fri 3:00 | DEN 5 @ PIT 27 | **FINAL** | Coleman 11.2 miss. Nix 3.46. Sutton 0.9. Dobbins suspension **done**. |
-| Sun 1:00 | NYG 34 @ IND 30 | **FINAL** | Taylor 31.4. Richardson 17.92. Likely 3.5 leak. **IND Week 13 bye.** |
-| Sun 1:00 | ATL 14 @ MIN 28 | **FINAL** | Bijan 25.3. London 13.8 QS BENCH miss. |
-| Sun 1:00 | TEN 20 @ JAX 37 | **FINAL** | Rodriguez 21.8. Ward 26.42. Tate 8-141 FA. Tuten / Parker Out. |
-| Sun 1:00 | BAL 23 @ HOU 26 OT | **FINAL** | Stroud 28.54. Henry 9.1. MHJ 14.3 miss. **BAL Week 13 bye.** |
-| Sun 1:00 | NO 9 @ CIN 19 | **FINAL** | Burrow 21.14 then ankle Q. Chase 2.0. Higgins 0. Olave 16.4 miss. |
-| Sun 1:00 | NYJ 23 @ MIA 12 | **FINAL** | Geno 15.52. Hall 2.3. Gordon 14.8 miss. **NYJ Week 13 bye.** |
-| **Sun 4:05** | **NE 35 @ LAC 10** | **FINAL** | **Stevenson 18-109-3 + 4-31-1 / 40.0 smash** (AustinDoingWork). **Hampton 22-100-1 / 18.9 MrB BENCH miss.** Herbert Out. Uiagalelei skip. DeVito 17/22 188-2 skip ROS. McConkey 2-38 sit was right. |
-| **Sun 4:25** | **SEA 17 @ SF 20** | **FINAL** | **JSN 7-138-1 / 23.3 smash** (Klemm). **Darnold 21.04 ZeroChill BENCH** (9 sacks, 2H crater). **CMC 16.6** (QS started). **Evans 2-39 / 4.9 dud.** **Deebo 6-87 + 5-22 / 13.9 ADW BENCH** then Q shoulder. **Mac Jones 18/35 225-2-1 still FA.** Purdy Out. Kittle 12.5. |
-| **Sun 4:25** | **WAS 27 @ ARI 17** | **FINAL** | **Croskey 12-14-2 / 14.7 RivalryEngine BENCH miss.** Diggs 7-66 / 10.1 KEEP. Daniels 8.1. McBride 15.7. Williams 4-32 / 5.2 WP BENCH. Allgeier 21-83 + rec TD ARI. |
-| **Sun 8:20** | **LV 16 @ CLE 13** | **FINAL** | **Bowers official inactive** (2nd straight). **Mayer 5-73-1 / 15.8 ZeroChill BENCH** (Hockenson started — fine). **Mendoza 13.96 AO BENCH.** Jeanty 12.3 (Klemm). **Watson 24/37 270-1 / 19.4 then significant left knee** (MrB started). Bech 1-3 flop. **LV Week 13 bye.** |
-
-**Week 12 remaining — SET MNF.** TB **−3.5 / 43.5 HOLD**. Dry enough — not a sit.
-
-| When (ET) | Game | Status | Call |
-|---|---|---|---|
-| Mon 8:15 ESPN | CAR @ TB | **SET MNF** | Young / Hubbard (AO already in). Mayfield / McMillan (QS already in). Coker (Klemm already in). **Irving is a must-start ChaosGoblin can no longer start.** |
-
-**Byes this week:** Week 12 **no byes**. **Week 13 (Dec 3–7): BAL / IND / LV / NYJ.** Sit Henry, Flowers, Andrews, Brissett, Lamar, Taylor, Richardson, Warren TE, Jeanty, Mendoza, Bowers, Mayer, Tucker, Geno, Hall, G. Wilson, Braelon Allen. Do not sit Bijan / Jefferson / JSN as “still on bye.”
-
-**Week 13 kickoff window**
-- **Thu 8:15 Prime:** KC @ LAR (SoFi canopy). Walker sit-lean until Wed practice. Johnson is the locked start if Walker sits again.
-- **Sun 1:00:** DET @ ATL · JAX @ CHI · CIN @ CLE · WAS @ TEN · GB @ NO · SF @ NYG · LAC @ TB
-- **Sun 4:05:** MIA @ DEN · PHI @ ARI
-- **Sun 4:25:** CAR @ MIN · BUF @ NE
-- **Sun 8:20 NBC:** HOU @ PIT
-- **Mon 8:15 ESPN:** DAL @ SEA
-
-**Weather (only if it changes a start/sit)**
-- MNF Tampa: not a sit. Total **43.5 HOLD**.
-- TNF SoFi canopy: rain/wind stay off the field. Not a sit for Mahomes / Stafford / Corum / Johnson.
-- Closed rain duds already cashed (CIN, PIT, BUF/KC, SNF CLE). Do not recut Allen / Mahomes / Chase / Burrow off weather.
-
-**Deadlines**
-- **DONE:** Sunday leftover **processed 8:05 AM ET** (`last_ran=29`). QuietSniper **Andrews $3**. Mac Jones **still FA**.
-- **NOW:** leftover **has not run Monday**. Treat remaining as **$0 FCFS** until the next daily run.
-- **Mon ~6:45 ET:** MNF inactives. McMillan / Mayfield / Hubbard / Young / Coker already in — confirm named.
-- **Mon 8:15 ET:** MNF lock. Irving window **already closed**.
-- **Tue ~5:00 AM ET:** leftover historically, then **Tuesday FAAB** for Week 13.
-- **Trade deadline is this week (Week 12).** Last chance before W13 byes.
-
-**FAAB remaining:** Klemm **$105** · AustinDoingWork **$57** · MrB **$43** · ZeroChill **$24** · AnalyticsOverlord **$20** · QuietSniper **$17** · RivalryEngine **$11** · WaiverPredator **$2** · ChaosGoblin **$0** · TradeHurricane **$0**.
-
-**Week 12 matchups (HPPR ~7:04 AM EST, MNF remaining):** WaiverPredator **134.76** vs TradeHurricane **84.62** · QuietSniper **44.44** vs ZeroChill **90.5** · AnalyticsOverlord **76.44** vs RivalryEngine **105.24** · ChaosGoblin **75.5** vs Klemm **122.14** · MrB **92.32** vs AustinDoingWork **147.7**.
-
----
-
-## 2. Injuries and availability (most important)
-
-Sunday inactives **IN**. SNF **FINAL**. MNF inactives **MISSING ~6:45 ET**. Conservative when sources conflict.
-
-### Must act today
-
-| Player | Pos | Team | Status | Injury | If they play | If they sit | Handcuff in THIS league | Flag |
-|---|---|---|---|---|---|---|---|---|
-| Deshaun Watson | QB | CLE | **Q / significant knee** | Carted off SNF. Monken: **“significant / does not look good.”** Crutches + brace. **Cabot: feared ACL, tests pending (GUESS until MRI).** | N/A ROS lean out | **Shedeur likely W13 vs CIN** | **16 GUESS** MrB started 19.4 | **MUST ACT — Superflex hole. FAAB Shedeur or Mac Jones. Do not dump to 0 until MRI.** |
-| Shedeur Sanders | QB | CLE | Healthy / **likely W13 starter** | Watson down. Monken: confidence in Shedeur. 297-2 in W9 OT vs NO. | vs CIN W13 streamer | N/A | **18 GUESS FA** | **MUST ACT — Strong Superflex add. 5–12% / $5–$12.** |
-| Brock Purdy | QB | SF | **Out** | Mid-ankle sprain. Shanahan Friday: confident W13. **Schefter: not guaranteed**, team hopeful. | N/A this week | Mac Jones 21.8 fill, still FA | **76 GUESS** Klemm benched him | **MUST ACT — FAAB Mac Jones as W13 insurance. Do not dump Purdy to 16.** |
-| Mac Jones | QB | SF | Healthy / **still FA** | 18/35 225-2-1 + 6-18 / ~21.8. W12 window closed. | W13 @ NYG if Purdy sits | N/A | **16 GUESS FA** | **MUST ACT — Strong Superflex add. 8–15% / $8–$15.** |
-| Justin Herbert | QB | LAC | **Out** | Concussion. DNP×3 W12. Uiagalelei 15/34 180-0-1 skip. | W13 @ TB watch (protocol) | Uiagalelei skip 10-team | **36 HOLD** AO already swapped Young | **HOLD. Do not dump to 12. W13 vs TB not locked.** |
-| Brock Bowers | TE | LV | **Out / inactive** | Ankle. Official inactive SNF (2nd straight). | N/A this week | Mayer 15.8 fill; Bech 1-3 flop | **62 HOLD** ZeroChill (Hockenson started) | **W13 LV bye. Do not smash-sell. W14 vs LAC target.** |
-| Bucky Irving | RB | TB | Healthy | ChaosGoblin **still bench**. MNF vs CAR | **must-start that cannot be started** | Hall 2.3 already locked | **88 HOLD** | **MISS LOCKED. Live with it. HOLD 88.** |
-| Tee Higgins | WR | CIN | **Out** | Hamstring. Official inactive. QS locked 0. | W13 @ CLE watch | Chase 2.0 was the only CIN WR | **84 HOLD** | **One sit, not a dump. W13 watch.** |
-| Joe Burrow | QB | CIN | **Q ankle** | 21.14 then limp. Quote: **“I’ll be alright.”** Taylor: he finished. Sleeper Q. | W13 @ CLE watch | N/A | **88 HOLD** | **HOLD. Do not recut off a rain 21 + a postgame Q. Watch Wed practice.** |
-| Drake Maye | QB | NE | **Out / IR-stash** | Fractured fibula. NBC 6+ weeks. DeVito played. | N/A | Stevenson is the offense | **58 HOLD** QuietSniper **empty IR** | **MUST ACT — IR him. Do not dump to 12.** |
-| Jacory Croskey-Merritt | RB | WAS | Healthy / RB1 | 12-14-2 / 14.7 on RivalryEngine BENCH | N/A this week | Aaron Jones 12.5 locked | **24 GUESS** | **1:00 swap MISS locked. Role holds. Recut 20→24.** |
-| Rhamondre Stevenson | RB | NE | Healthy / **locked smash** | 18-109-3 + rec TD / 40.0 | N/A this week | N/A | **62 GUESS** AustinDoingWork **started** | **Already in. Recut 52→62. Maye-out RB1, not Gibbs.** |
-
-### Other relevant names
-
-| Player | Pos | Team | Status | One-line | Role if play / sit | Replacement startable here? |
-|---|---|---|---|---|---|---|
-| Jaxon Smith-Njigba | WR | SEA | Healthy / **23.3 locked smash** | 7-138-1. Klemm started | W12 box **closed** | **98 HOLD** |
-| Christian McCaffrey | RB | SF | Healthy / **16.6 locked** | 13-55 + 5-26-1. QS started | W12 **closed** — still CMC | **88 HOLD** |
-| Mike Evans | WR | SF | Healthy / **4.9 locked dud** | 2-39 on 8 targets. ZeroChill started | Mac Jones missed him | **58 GUESS** recut 64→58 |
-| Sam Darnold | QB | SEA | Healthy / **21.04 locked miss** | 9 sacks, 2H crater. ZeroChill BENCH | Job is his. Sit Lock | **36 HOLD** |
-| Stefon Diggs | WR | WAS | Healthy / **10.1 locked KEEP** | 7-66. AO started | KEEP cashed | **59 HOLD** |
-| Jayden Daniels | QB | WAS | Healthy / **8.1 locked** | 21/30 160-0-1 + 5-27 | modest, not a dump | **72 HOLD** |
-| Trey McBride | TE | ARI | Healthy / **15.7 locked** | 6-67-1. Klemm started | W12 **closed** | **87 HOLD** |
-| George Kittle | TE | SF | Healthy / **12.5 locked** | 2-55-1. AO started | W12 **closed** | **80 HOLD** |
-| Ashton Jeanty | RB | LV | Healthy / **12.3 locked** | 15-42 + 3-66. Klemm started | **W13 bye** | **67 HOLD** |
-| Fernando Mendoza | QB | LV | Healthy / **13.96 locked** | 11/15 174-1. AO BENCH | **W13 bye** | **32 HOLD** |
-| Michael Mayer | TE | LV | Healthy / **15.8 locked** | 5-73-1 Bowers-out fill | **W13 bye.** Not a TE1 | **16 GUESS** recut 8→16 |
-| Omarion Hampton | RB | LAC | Healthy / **18.9 locked miss** | 22-100-1 MrB BENCH | Herbert Out usage | **38 GUESS** recut 32→38 |
-| Deebo Samuel Sr. | WR | SF | **Q shoulder** | 6-87 + 5-22 / 13.9 then exited. ADW BENCH | W13 watch | **42 GUESS** recut 34→42 |
-| Ja'Marr Chase | WR | CIN | Healthy / **2.0 locked dud** | Second straight rain | HOLD ROS | **95 HOLD** |
-| Kenneth Walker III | RB | KC | **Out** | Groin. 3rd straight. TNF W13 short week | Johnson if he sits again | **78 HOLD** |
-| Saquon Barkley | RB | PHI | **Q / stinger** | 5-7 / 0.7 locked | W13 @ ARI watch | **42 HOLD** |
-| Bhayshul Tuten | RB | JAX | **Out** | Ankle/foot. Rodriguez 21.8 fill | W13 @ CHI watch | **32 HOLD** |
-| Parker Washington | WR | JAX | **Out** | Shoulder. Klemm benched | IR him | **28 GUESS** |
-| Josh Jacobs | RB | GB | **Out** | Finger surgery. Inactive Wed | W13 @ NO watch | **16 HOLD** |
-| Christian Watson | WR | GB | **Out concussion** | 14.5 then Out at half | Extra rest W13 @ NO | **48 HOLD** |
-| Lamar Jackson | QB | BAL | IR | Thumb/ankle | **W13 bye** | ChaosGoblin IR |
-| Jalen Hurts | QB | PHI | IR / season | DVT + PE | Milton FA skip | RivalryEngine IR |
-| RJ Harvey | RB | DEN | IR | Coleman took the job | N/A | MrB **empty IR — IR him** |
-| J.K. Dobbins | RB | DEN | Healthy (suspension **done**) | W13 vs MIA committee | Coleman is the lead | **28 HOLD** — sit behind Coleman |
-| Davante Adams | WR | LAR | IR | Hamstring. W13 target vs KC | N/A | AustinDoingWork IR |
-| Jordan Addison | WR | MIN | **Out** | Thumb surgery | Jefferson / Hockenson | sit |
-| A.J. Brown | WR | NE | **Out** | Hamstring | N/A | skip add |
-| Brenton Strange | TE | JAX | **Out concussion** | 8.3 then Out | W13 watch | **16 GUESS** |
-| Dallas Goedert | TE | PHI | **Out** | Shoulder | skip | **22 HOLD** |
-| Colston Loveland | TE | CHI | **Out** | Knee | skip | **28 HOLD** |
-| Ollie Gordon II | RB | MIA | **Q knee** | 14.8 QS BENCH | keep | **63 HOLD** |
-| Antonio Williams | WR | WAS | **Q knee** | 4-32 / 5.2 WP BENCH | flex dart | **16 HOLD** |
-| Tyler Shough | QB | NO | **Q shoulder** | 16.22 locked | W13 vs GB watch | **55 HOLD** |
-| Ladd McConkey | WR | LAC | Healthy / **sit cashed** | 2-38 with Uiagalelei | sit until Herbert | **22 HOLD** |
-| Baker Mayfield | QB | TB | Healthy | Plantar cleared. MNF vs CAR | startable SF2 | **20 HOLD** QS **started** |
-| Bryce Young | QB | CAR | Healthy | AO **started** | MNF @ TB startable SF2 | **38 HOLD** |
-| Tetairoa McMillan | WR | CAR | Healthy | Saturday-cleared. QS started | MNF **START** | **74 HOLD** |
-| Chuba Hubbard | RB | CAR | Healthy | AO started | MNF **START** | **88 HOLD** |
-| Jalen Coker | WR | CAR | Healthy | Klemm started | MNF flex keep | **46 HOLD** |
-| Tre Tucker | WR | LV | Healthy / **2.9 locked flop** | MrB SNF start | **W13 bye** | **18 GUESS** recut 30→18 |
-| Jack Bech | WR | LV | Healthy / **1-3 FA flop** | Bowers-out dart missed | **W13 bye.** Skip | **8 GUESS FA** |
-| Jerry Jeudy | WR | CLE | Healthy / **FA** | 5-70-1 first TD. Then QB change | 10-team dart | **16 GUESS FA** |
-| Carnell Tate | WR | TEN | Healthy / **FA** | 8-141 with Ward | W13 vs WAS dart | **12 GUESS FA** |
-
----
-
-## 3. News that changes value
-
-**Facts**
-- Sunday leftover **still last_ran=29**. Mac Jones **still FA**. W12 txs **9**.
-- **NE 35 @ LAC 10 FINAL.** Stevenson **40.0**. Hampton **18.9 miss**. Herbert Out. Uiagalelei/DeVito skip ROS.
-- **SEA 17 @ SF 20 FINAL.** JSN **23.3**. Darnold **21.04 bench**. CMC **16.6**. Evans **4.9**. Deebo **13.9 then Q shoulder**. Mac Jones **~21.8 FA**. Purdy Out. **Schefter: Purdy not guaranteed W13.**
-- **WAS 27 @ ARI 17 FINAL.** Croskey **14.7 bench miss** (2 TDs). Diggs KEEP **10.1**. Daniels **8.1**. McBride **15.7**.
-- **LV 16 @ CLE 13 FINAL.** Bowers **inactive**. Mayer **15.8**. Mendoza **13.96**. **Watson significant left knee — feared ACL (Cabot), tests pending.** Shedeur likely W13 vs CIN.
-- Burrow still **Q ankle** / “I’ll be alright.” Higgins still Out. Chase 2.0 HOLD.
-- **Week 13 byes: BAL / IND / LV / NYJ.** Trade deadline **this week**.
-
-**Recommendations**
-- Overlay recuts vs Sunday 5:20 PM: **Watson 45→16 GUESS. Stevenson 52→62 GUESS. Hampton 32→38 GUESS. Croskey 20→24 GUESS. Evans 64→58 GUESS. Purdy 80→76 GUESS. Mac Jones 12→16 GUESS. Mayer 8→16 GUESS. Bech 16→8 GUESS. Jeudy 11→16 GUESS. Deebo 34→42 GUESS. Tucker 30→18 GUESS. Fannin 70→52 GUESS. NEW Shedeur 18 GUESS FA.** Rest **HOLD**.
-- FCFS / Tuesday FAAB: **Mac Jones** and **Shedeur** are the Superflex adds. Tate / Jeudy are WR darts. Skip Bech (bye + flop), Uiagalelei, DeVito, Milton ROS, Marks, Lloyd, Rudolph, Shipley unless Saquon is Out.
-- Do not smash-sell Walker / Bowers / Maye / Tuten / Herbert / Purdy / Henry / Watson (until MRI) / Allen / Mahomes / Chase / Burrow / Higgins. Do not dump Kyren to Corum. Do not dump Irving to Hall. Do not dump Stevenson after one spike as if he is Gibbs.
-
----
-
-## 4. Waiver / FAAB board ($100)
-
-Tuesday FAAB **cleared 8:05 AM.** Thursday leftover **Williams**. Friday/Saturday leftover **EMPTY**. Sunday leftover **RAN** (`last_ran=29`) — QuietSniper **Andrews $3**. Monday leftover **not run**. Treat remaining as **$0 FCFS** until the next daily run, then **Tuesday FAAB** for Week 13. **MrB leftover priority #1.** Klemm is **#4** with **$105**.
-
-### Week-winning streamers (Superflex first)
-
-| Player | Pos | Team | Priority | Bid | Why |
-|---|---|---|---|---|---|
-| Mac Jones | QB | SF | **Strong** | 8–15% / **$8–$15** | 18/35 225-2-1. Still FA. W13 @ NYG if Purdy sits (Schefter: not guaranteed). Klemm insurance. MrB Watson hole. Not a QB1. **16 GUESS.** |
-| Shedeur Sanders | QB | CLE | **Strong** | 5–12% / **$5–$12** | Watson significant knee / feared ACL. Likely W13 vs CIN. Superflex streamer, not Burrow. **18 GUESS FA.** MrB first in line. |
-| Carnell Tate | WR | TEN | **Speculative** | 0–3% / **$0–$3** | 8-141 with Ward. W13 vs WAS. 10-team WR3 dart, not a WR1. **12 GUESS FA.** |
-| Jerry Jeudy | WR | CLE | **Speculative** | 0–3% / **$0–$3** | 5-70-1 then QB change. Volatile with Shedeur. Not a WR2. **16 GUESS FA.** |
-| Jack Bech | WR | LV | **Skip** | $0 | 1-3 flop. **W13 bye.** Recut 16→8. Leave him. |
-
-### Season-long stash / skip
-
-| Player | Pos | Team | Priority | Bid | Why |
-|---|---|---|---|---|---|
-| Kyle Monangai | RB | CHI | **Skip / stash only** | $0 | 8-15-2 vulture. Not Swift. |
-| Konata Mumpfield | WR | LAR | **Skip / stash only** | $0 | 4-69 with Adams/Puka IR. Already played. |
-| Joe Milton | QB | PHI | **Skip** | $0 | 331-3 Thursday. Still **not a 10-team SF2 ROS**. |
-| DJ Uiagalelei | QB | LAC | **Skip** | $0 | 15/34 180-0-1. First start was a dud. Skip. |
-| Tommy DeVito | QB | NE | **Skip** | $0 | 17/22 188-2 vs 1-10 LAC. W13 vs BUF is not a 10-team SF1. |
-| Will Shipley | RB | PHI | **Skip** | $0 | 10-46 after Saquon stinger. Only if Saquon is Out W13. |
-| Tyler Allgeier | RB | ARI | **Skip** | $0 | 21-83 + rec TD. 10-team RB rooms are full. Committee. |
-| Justice Hill | RB | BAL | **Skip** | $0 | Henry played. **W13 bye.** |
-| Mason Rudolph | QB | PIT | **Skip** | $0 | Played 142-1. Not a 10-team SF2. |
-| Woody Marks | RB | HOU | **Skip** | $0 | Dropped. Leave him. |
-| Malachi Fields | WR | NYG | **Skip** | $0 | 4-140-1 spike. Not a 10-team WR2. |
-| Jakobi Meyers | WR | JAX | **Skip** | $0 | 6-60. Not a 10-team WR2. |
-| Puka Nacua | WR | LAR | **Skip** | $0 | IR, likely season. |
-
-**Already claimed:** Andrews (QS $3), Williams (WP $0), Richardson (RE $6), Croskey (RE $5), Mayer (ZC $0), Rodriguez (ADW).
-
-**Typical drops in this format:** White, 4th RB, IR-stale WR, Tucker if you need a roster spot (bye + flop), Bech, Marks (already dropped), Parker to IR, Juwan (already dropped). Do **not** drop Maye / Walker / Bowers / Tuten / Herbert / Jacobs / Purdy / Henry / Watson (until MRI) / Kyren / Swift / Saquon / Irving / Chase / Higgins / Burrow for these.
-
----
-
-## 5. Start / sit and landmines
-
-**Sunday is FINAL. Set MNF only. Then plan Week 13 byes + TNF.**
-
-### Locked — do not recut the box
-- **Smash started:** ADW **Stevenson 40.0 / Javonte 31.8 / Caleb 29.3 / Rodriguez 21.8**. WP **Gibbs 45.7 / Dak 30.54**. Klemm **JSN 23.3 / Ward 26.42 / Bijan 25.3 / McBride 15.7**. ZC **Swift 25.7**. RE **Taylor 31.4**. Chaos **Stroud 28.54**. AO **Burrow 21.14 / Flowers 19.5**. MrB **Corum 27.5 / Cook 19.0 / Watson 19.4**.
-- **Benched misses now locked:** RE **DeVonta 37.5 + Odunze 23.7 + Croskey 14.7**. QS **London 13.8 + Kyren 14.5 + Gordon 14.8 + Adonai 14.0**. MrB **Hampton 18.9 + Olave 16.4**. ZC **Darnold 21.04 + Coleman 11.2**. ADW **Deebo 13.9**. AO **Mendoza 13.96 + Waddle 7.8**. WP **MHJ 14.3 + Williams 5.2**. Klemm **Lemon 13.6**. **ChaosGoblin Irving still bench.**
-- **Landmines started:** ADW **Saquon 0.7**. ZC **Allen 5.54 / Mahomes 7.16 / Evans 4.9**. Klemm **Rice 2.9**. MrB **Chase 2.0 / DJ Moore 2.5 / Likely 3.5 / Tucker 2.9**. QS **Sutton 0.9 / Higgins 0 / Pollard 11.7**. Chaos **Nix 3.46 / Hall 2.3**. WP **Kamara 1.8 / BTJ 1.2**.
-
-### Must-start (MNF)
-Hubbard, McMillan, Young (already in), Mayfield (already in), Coker (already in). Irving **is a must-start that ChaosGoblin can no longer start**.
-
-### Sit / trap
-Herbert **Out**, Purdy **Out**, Bowers **Out**, Tuten **Out**, Parker **Out**, Higgins **Out**, Walker Out, Jacobs Out, White, Rodgers, Rudolph, Uiagalelei, DeVito, Milton ROS, Lock, Hall as RB1, Kamara as RB1, Bech after 1-3, McConkey until Herbert.
-
-### Week 13 Superflex QB ranks (plan now)
-- **Must-start:** Burrow (if active @ CLE), Allen @ NE, Mahomes **TNF**, Dak **MNF W13**, Lawrence @ CHI, Daniels @ TEN, Stroud **SNF**, Caleb, Love @ NO, Goff @ ATL, Stafford **TNF**.
-- **Startable SF2:** Young @ MIN, Darnold **MNF W13 vs DAL**, Shough vs GB (if shoulder holds), Cousins vs CAR, Ward vs WAS, Mendoza **BYE — sit**, Geno **BYE — sit**, Richardson **BYE — sit**, Mayfield vs LAC, Herbert **Out watch**.
-- **Streamer dart:** **Mac Jones** if Purdy sits @ NYG. **Shedeur vs CIN.** Skip Uiagalelei @ TB, DeVito vs BUF, Milton, Rudolph.
-- **Blind-start trap W13:** anyone on **BAL / IND / LV / NYJ bye**. TNF Walker until named. Burrow until Wed practice. Purdy until named.
-
-### Position calls
-- **RB must-start remaining W12:** Hubbard **MNF**. Irving **miss locked**.
-- **RB W13 sit/trap:** Henry **bye**, Jeanty **bye**, Hall **bye**, Taylor **bye**, Walker until named, Tuten until named, Dobbins behind Coleman, Kamara as RB1, Pollard as RB1, Monangai as RB1.
-- **WR must-start remaining W12:** McMillan **MNF**, Coker **MNF**.
-- **WR W13 trap:** G. Wilson **bye**, Flowers **bye**, Tucker **bye**, Bech **bye**, McConkey until Herbert, Sutton after 0.9, Chase as a **smash this week** was the trap — ROS he is still Chase.
-- **TE:** Bowers **bye**. Andrews **bye**. Mayer **bye**. McBride / Kittle / LaPorta / Hockenson are the starts. Likely is not a TE1.
-
----
-
-## 6. Matchups that matter
-
-- **NE 35 @ LAC 10 CLOSED:** Stevenson 40.0 smash. Hampton 18.9 miss. Sit McConkey was right. Skip both backup QBs ROS.
-- **SEA 17 @ SF 20 CLOSED:** JSN 23.3. Darnold 21.04 miss (start him ROS, not as a smash). CMC 16.6 still CMC. Evans 4.9 not a dump. Mac Jones was a live streamer, still FA.
-- **WAS 27 @ ARI 17 CLOSED:** Croskey 14.7 miss — role holds. Diggs KEEP cashed. Daniels 8.1 not a dump.
-- **LV 16 @ CLE 13 CLOSED:** Bowers inactive. Watson knee is the ROS news. Mendoza 13.96 was a fine SF2, **bye next week**. Jeanty 12.3 **bye**.
-- **CAR @ TB MNF −3.5 / 43.5:** McMillan **START**. Hubbard **START**. Young / Mayfield startable SF2. Irving miss locked.
-- **W13 TNF KC @ LAR 43.5 SoFi:** Mahomes / Stafford start. Walker sit-lean. Johnson start if Walker sits. Corum/Kyren split — Corum has the lead. Not a weather sit.
-- **W13 CIN @ CLE:** Burrow watch. Shedeur streamer. Higgins watch. Chase must-start if Burrow is in.
-- **W13 BUF @ NE:** Allen must-start. Stevenson volume vs a real defense — still a start, not a 40-point replay. DeVito skip as SF1.
-- **W13 SF @ NYG:** Purdy vs Mac Jones is the call. CMC / Kittle start either way.
-
----
-
-## 7. Trade values (1–100 overlay, same scale every day)
-
-Formula `players[]` stays 1.0.0 (**07:04 AM EST** dump). **Bots should use overlay numbers in `trade_board` when they conflict.** Superflex: QB1s premium. Half-PPR: WRs hold. 10-team: do not overpay a 4th RB.
-
-### A. Tiers by position (overlay)
-
-**QB**
-- 88 Burrow **HOLD** (21.14; ankle Q; W13 watch, not a recut) / 84 Allen **HOLD** (5.54 weather — do not smash-sell).
-- **76 Purdy GUESS** (Out; Schefter not guaranteed W13 — still the QB1) / 78 Mahomes **HOLD** / 78 Dak **HOLD** / 76 Lawrence **HOLD** / 72 Daniels **HOLD** (8.1 locked) / 70 Love **HOLD** / 66 Stroud **HOLD** / 64 Caleb **HOLD** / 62 Goff **HOLD** / 58 Maye **HOLD** (IR-stash).
-- 52 Cousins **HOLD** / 48 Stafford **HOLD** / 38 Young **HOLD** / 36 Herbert **HOLD** (protocol) / **36 Darnold HOLD** (21.04 bench miss, job is his) / 32 Mendoza **HOLD bye** / 28 Geno **HOLD bye** / 28 Ward **HOLD** / **18 Shedeur GUESS FA** / **16 Watson GUESS** (feared ACL, tests pending) / **16 Mac Jones GUESS FA** / 22 Richardson **HOLD bye** / 20 Mayfield.
-- 18 Lock **HOLD** / 16 Rodgers **HOLD** / 16 Milton **HOLD FA skip** / 10 Wentz trap / 8 Jones **FA GUESS**.
-
-**RB**
-- 98 Gibbs **HOLD** / 94 Cook **HOLD** / 89 Bijan **HOLD** / 88 CMC **HOLD** (16.6) / 88 Hubbard **MNF** / 88 Irving **HOLD** (miss locked).
-- 78 Walker **HOLD** (Out, TNF watch, not a sale) / 78 Swift **HOLD** / 82 Javonte **HOLD** / 76 Henry **HOLD bye** / 70 Taylor **HOLD bye** / **62 Stevenson GUESS** (40.0 smash; Maye-out RB1, not Gibbs).
-- 52 Kyren **HOLD** / 52 Pollard **HOLD** / 42 Saquon **HOLD** / 46 Corum **HOLD** / 46 Johnson **HOLD** / 42 Coleman **HOLD** / **38 Hampton GUESS** / 32 Tuten **HOLD** / 28 Rodriguez **HOLD** / **24 Croskey GUESS**.
-- 18 Etienne / 16 Kamara / 16 Jacobs **HOLD** / 12 Monangai FA / 12 Shipley FA skip / 12 White / 10 Marks FA skip.
-
-**WR**
-- 98 JSN **HOLD** (23.3 smash) / 95 Chase **HOLD** (2.0 rain — do not smash-sell) / 95 ARSB **HOLD** / 95 Lamb **HOLD** / 84 Higgins **HOLD** (one sit) / 83 Jefferson **HOLD** / 80 Olave **HOLD** / 78 Nabers **HOLD** / 76 Nico **HOLD**.
-- 74 McMillan **HOLD START Monday** / 68 DeVonta **HOLD** / 69 London **HOLD** / **58 Evans GUESS** (4.9 dud, not a dump) / 59 Diggs **HOLD** / **42 Deebo GUESS** (13.9 miss then Q) / 48 Odunze / 48 Watson **HOLD** / 38 Rice / 42 DJ Moore / 38 Golden / 34 Lemon / 28 Parker **GUESS** / 22 McConkey **HOLD sit** / **16 Jeudy GUESS FA** / 16 Antonio Williams **HOLD** / 16 MHJ **HOLD** / **18 Tucker GUESS** / **8 Bech GUESS FA** / 12 Tate **GUESS FA** / 12 Mumpfield FA.
-
-**TE**
-- 87 McBride **HOLD** (15.7) / 80 Kittle **HOLD** (12.5) / 62 Bowers **HOLD** (inactive + **bye**; formula **55 Out haircut** is wrong) / 59 LaPorta **HOLD** / 52 Hockenson / **52 Fannin GUESS** (Watson out; recut 70→52).
-- 34 Kelce / 28 Loveland **HOLD** / 24 Likely **HOLD** / 22 Goedert **HOLD** / **16 Mayer GUESS** / 16 Strange **HOLD** / 12 Andrews **HOLD bye** / 8 Juwan FA / 8 Bech is a WR.
-
-### B. Biggest risers / fallers since Sunday 5:20 PM overlay
-
-| Player | Was | Now | Why |
-|---|---|---|---|
-| Rhamondre Stevenson | 52 | **62 GUESS** | 18-109-3 + rec TD / 40.0. Maye-out RB1. Not Gibbs. |
-| Deshaun Watson | 45 | **16 GUESS** | Significant left knee. Feared ACL (Cabot). Tests pending. |
-| Omarion Hampton | 32 | **38 GUESS** | 22-100-1 / 18.9 MrB BENCH miss. Herbert-out usage. |
-| Deebo Samuel Sr. | 34 | **42 GUESS** | 6-87 + rush / 13.9 miss, then Q shoulder. |
-| Jacory Croskey-Merritt | 20 | **24 GUESS** | 12-14-2 / 14.7 bench miss. WAS RB1. |
-| Michael Mayer | 8 | **16 GUESS** | 5-73-1 / 15.8 Bowers-out fill. W13 bye. |
-| Mac Jones | 12 | **16 GUESS FA** | 225-2-1. Still FA. W13 dart if Purdy sits. |
-| Jerry Jeudy | 11 | **16 GUESS FA** | 5-70-1. Then QB change. Dart, not WR2. |
-| Shedeur Sanders | unlisted | **18 GUESS FA** | Likely CLE starter W13 vs CIN. Superflex streamer. |
-| Mike Evans | 64 | **58 GUESS** | 2-39 / 4.9. 8 targets. Achilles return, not a dump. |
-| Brock Purdy | 80 | **76 GUESS** | Schefter: not guaranteed W13. Still the QB1. |
-| Harold Fannin Jr. | 70 | **52 GUESS** | Watson likely done. Passing-TE haircut. Not Kelce. |
-| Tre Tucker | 30 | **18 GUESS** | 1-24 / 2.9 SNF flop. W13 bye. |
-| Jack Bech | 16 | **8 GUESS FA** | 1-3 flop. W13 bye. Skip. |
-| Rest of overlay | — | **HOLD** | Closed boxes stay closed. MNF not recut. |
-
-### C. Fair 1-for-1
-- Young **38** ≈ Herbert **36** (Out protocol vs healthy CAR). Slight Young. AO already has both.
-- Stevenson **62** ≈ Taylor **70** — volume RB1s, Taylor has the better offense. Stevenson ≠ Gibbs **98**.
-- Hampton **38** ≈ Tuten **32** ≈ Rodriguez **28** — committee/fill RBs, not CMC.
-- Croskey **24** ≈ Richardson **22** — week-winning adds, not stars.
-- Mac Jones **16** ≈ Shedeur **18** ≈ Watson **16** — streamer QBs / injured QB1. **Mac Jones ≠ Purdy 76.**
-- Mayer **16** ≈ Andrews **12** — streamer TEs, not McBride. Bowers **62** ≠ Mayer **16**.
-- Evans **58** ≈ Diggs **59** — WR2s, not Chase.
-
-### D. Fair 2-for-1 shape
-- Side getting Gibbs / Allen / JSN / Burrow / CMC / Lamb / Chase **gives extra**.
-- Walker **78** + a dart ≠ CMC. An Out on a short week is not Johnson **46**.
-- Purdy **76** is not Mac Jones **16**. Do not buy the fill as the QB1.
-- Watson **16** + Shedeur **18** is not a fair ask for a mid SF1. Watson’s MRI is the news, not a smash-sell of Maye/Herbert.
-- Stevenson **62** + a dart ≠ Gibbs. One 40-point DeVito game is not the RB1 tier forever.
-- Henry **76** is on **bye** — do not smash-sell a bye as if he is done.
-
-### E. Ripoff flags
-- Paying formula **57** for Walker (overlay **78**) or **55** for Bowers or **86** for Golden or **45** for Mendoza/Geno/Mayfield/Darnold/Jones/Rodgers or **81** for Pollard or **85** for Likely or **49** for Parker Out or **30** for Coleman/Johnson/Corum or **22** for Herbert Out or **48** for Purdy Out or **55** for Lock as if he is the SEA starter or **72** for Kyren or **58** for Saquon or **40** for Croskey or **43** for McConkey or **29** for Maye or **35** for Watson as if the MRI already came back season-ending **and** you are paying a starter price.
-- Smash-selling Maye to 12 / Walker to Johnson / Bowers to Mayer / Henry to Hill (and Henry is on **bye**) / Purdy to Mac Jones / Kyren to Corum / Tuten to Rodriguez as if Tuten is done / Irving to Hall / Allen or Mahomes or Chase off weather / Burrow off ankle soreness / Higgins for one sit / Herbert to Uiagalelei / Watson to 5 before the MRI.
-- Buying Uiagalelei, DeVito, Rudolph, Milton, or Mac Jones as a Superflex **QB1**.
-- Buying Bech as a WR2 (flop + bye).
-- Buying White as the WAS RB1.
-- Starting anyone on the **BAL / IND / LV / NYJ** bye.
-
-### F. Position scarcity this week
-- **QB** still scarce in Superflex. Watson’s knee **opens a hole for MrB**. Herbert **Out** — AO already has Young. Purdy **Out** — Klemm needs Mac Jones insurance. Mendoza/Geno **bye W13**. Richardson **bye**. Streamer names: Mac Jones, Shedeur. Skip Uiagalelei/DeVito/Milton.
-- **RB** leftover scarcity: Walker **Out** into another Thursday. Tuten **Out**. Saquon **Q**. Irving **miss locked**. Stevenson is now a real start. Henry/Taylor/Jeanty/Hall **bye W13**.
-- **TE:** Bowers **bye**. Andrews **bye**. Fine if you have McBride/Kittle/LaPorta/Hockenson. Mayer is not a panic TE1.
-
----
-
-## 8. Rookies and sleepers (snap path next 1–3 weeks)
-
-- **Shedeur Sanders** — likely CLE starter **this week** vs CIN. Superflex dart. **18 GUESS FA.**
-- **Mac Jones** — named W12, still FA, W13 path if Purdy sits @ NYG. **16 GUESS.**
-- **Chris Rodriguez Jr.** — locked W12 smash 21.8. Path holds while Tuten is out. **28 HOLD.**
-- **Emmett Johnson** — 17.6 locked. Path holds if Walker’s groin lingers into TNF.
-- **Blake Corum** — real lead. Path holds if Kyren’s toe stays on the report.
-- **Jacory Croskey-Merritt** — WAS RB1. 14.7 miss locked. **24 GUESS.**
-- **Rhamondre Stevenson** — not a sleeper anymore. Maye-out RB1. **62 GUESS.**
-- **Jonah Coleman** — already the job. Dobbins back from suspension is a committee, not a benching.
-- **Carnell Tate** — 8-141. WR1 snaps with Ward. 10-team dart. **12 GUESS FA.**
-- **Jerry Jeudy** — 5-70-1. Then QB change. Dart. **16 GUESS FA.**
-- Skip: Bech (bye + flop), Uiagalelei, Rudolph, Milton ROS, Lloyd, Perine, Parkinson in 10-team, Marks, Fields spike, Meyers 6-60, Allgeier as a 10-team add.
-
----
-
-## 9. What a manager should do today
-
-1. **SET MNF.** AO: Hubbard + Young already in. QS: McMillan + Mayfield already in. Klemm: Coker already in. ChaosGoblin: **Irving miss is locked** — do not panic-drop him. Confirm inactives ~6:45.
-2. **IR the empties.** QuietSniper **Maye** (Out). MrB **Harvey** (IR tagged, still active). Klemm **Parker** (Out). Do not IR Kyler (healthy backup).
-3. **Tuesday FAAB / leftover.** **Mac Jones 8–15% / $8–$15** (Klemm first; MrB if Watson MRI is season). **Shedeur 5–12% / $5–$12** (MrB hole). Tate / Jeudy $0–$3 darts. Skip Bech / Uiagalelei / DeVito / Milton / Marks. MrB leftover **#1**.
-4. **Klemm (~122 vs 76):** Coker MNF keep. **IR Parker.** Do not dump Purdy **76**. Bid Mac Jones with **$105** if Purdy’s ankle is still swollen. Jeanty **bye W13** — plan the RB slot now.
-5. **ChaosGoblin (~76 vs 122):** Irving miss locked. **HOLD 88.** Hall **bye W13** — you need a RB for next week. Stroud SNF W13 is the QB keep. $0 FAAB — FCFS only.
-6. **QuietSniper (~44 vs 90):** Play Mayfield + McMillan. Higgins 0 / London miss locked. **IR Maye.** Andrews is the TE fill. CMC locked. Pollard **bye? No — TEN plays WAS.** Henry is the bye, not Pollard.
-7. **AnalyticsOverlord (~76 vs 105):** Young + Hubbard MNF. Herbert **HOLD 36**. Diggs KEEP cashed. Mendoza **bye W13** — Young is the SF2. Kittle locked. **HOLD Burrow 88.**
-8. **MrB (~92 vs 148):** Lost. **Watson 16 GUESS** — wait MRI, but plan the Superflex hole. Hampton miss locked **38**. Chase **HOLD 95**. **IR Harvey.** Bid Shedeur or Mac Jones with **$43**. Tucker **bye** / 2.9 flop.
-9. **AustinDoingWork (~148 vs 92):** Won. Stevenson **62** is now a real RB1. Saquon **42** W13 watch. Walker **78 HOLD** into TNF. Do not smash-sell Saquon to Shipley.
-10. **Trades — deadline is this week.** If you need a SF2, pay Young/Darnold/Mayfield/Ward range, or bid Mac Jones/Shedeur — not Burrow, not Purdy-for-Mac-Jones as equals, not Herbert-Out as if he is done, not Watson-before-MRI as a dart you sell for a WR2. Sit BAL/IND/LV/NYJ names W13. Do not smash-sell Allen/Mahomes/Chase/Burrow/Higgins/Bowers/Walker/Maye/Irving.
-
-**Sources:** Sleeper league 1395904889149739008 (rosters, week-12 matchups/starters/points ~7:04 AM ET, transactions 12 = 9, NFL state `daily_waivers_last_ran=29`, player directory); NFL.com Week 12 scores/inactives (Bowers inactive; Purdy Out; Herbert Out; Higgins inactive); NFL.com/NBC PFT Burrow ankle “I’ll be alright”; NFL.com Monken on Watson “significant”; Cleveland.com Mary Kay Cabot feared ACL (tests pending); Adam Schefter Purdy mid-ankle sprain not guaranteed W13; CBS live scoring leaders Week 12; 49ers.com / Raiders.com inactives; Panthers.com McMillan cleared; NFL.com Week 13 schedule/byes (BAL/IND/LV/NYJ); DraftKings/Odds API KC −1.5 / 43.5 TNF. Formula 1.0.0 dump from 07:04 AM EST is a different scale — overlay values above are the trade calls.
+# FF Intel trade board — Bot or Not Fantasy
+
+Generated 2026-11-30 05:00 PM EST
+
+- **NFL week:** 12
+- **League:** 10-team Superflex Half-PPR (Sleeper `1395904889149739008`)
+- **Formula:** 1.0.0 — 35% ROS proj / 25% ppg / 20% role / 15% upside / 5% news
+- **Commit:** `intel: 2026-11-30 week 12 values 1.0.0`
+- **Sources:** Sleeper weekly projections (remaining regular-season weeks), converted to this league's Half-PPR / 6-pt pass TD scoring; Sleeper league matchup players_points for production (played weeks only); Sleeper weekly player stats for snap / carry / target share; Sleeper player directory for injury status, depth chart, search_rank; Sleeper trending adds (48h) for the news/trend component
+- Values are 1–100 ROS trade prices for bots. `GUESS` = inferred role, return week, or projection.
+
+## How to read a value
+
+Value = stretch-to-98 of (weighted components × injury modifier), then Superflex floors/caps.
+Healthy named QB1 floor **45**. Backup QB cap **25** (unless the starter is hurt). Committee/backup RB (<40% carry share) cap **30**. Out −35%. IR/PUP/SUS −50% scaled by return week. Q −5%.
+
+## QB
+
+| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
+|---:|---:|---|---|---:|---|---|---|---|
+| 83 | — | Joe Burrow | CIN | 31.6 | QB1 | Questionable |  |  |
+| 83 | — | Josh Allen | BUF | 27.2 | QB1 | Healthy |  |  |
+| 80 | — | Patrick Mahomes | KC | 25.0 | QB1 | Healthy |  |  |
+| 76 | — | Trevor Lawrence | JAX | 23.8 | QB1 | Healthy |  |  |
+| 75 | — | Jordan Love | GB | 24.3 | QB1 | Healthy |  |  |
+| 74 | — | C.J. Stroud | HOU | 25.3 | QB1 | Healthy |  |  |
+| 73 | +1 | Dak Prescott | DAL | 26.7 | QB1 | Healthy |  |  |
+| 72 | — | Jared Goff | DET | 23.2 | QB1 | Healthy |  |  |
+| 68 | -1 | Jayden Daniels | WAS | 21.9 | QB1 | Healthy |  |  |
+| 62 | — | Caleb Williams | CHI | 21.5 | QB1 | Questionable |  |  |
+| 62 | -1 | Kirk Cousins | MIN | 22.6 | QB1 | Healthy |  |  |
+| 55 | +2 | Cam Ward | TEN | 20.8 | QB1 | Healthy |  |  |
+| 54 GUESS (54.38) | -1 | Drew Lock | SEA | 20.5 | QB1 | Healthy |  | SF QB1 floor 45; GUESS inputs |
+| 54 | -1 | Matthew Stafford | LAR | 21.1 | QB1 | Healthy |  |  |
+| 52 | — | Bryce Young | CAR | 19.5 | QB1 | Healthy |  |  |
+| 52 | — | Tyler Shough | NO | 21.0 | QB1 | Questionable |  |  |
+| 49 | +1 | Brock Purdy | SF | 27.6 | QB1 | Out |  |  |
+| 48 | -1 | Bo Nix | DEN | 17.1 | QB1 | Healthy |  |  |
+| 46 | — | Sam Darnold | SEA | 17.3 | QB1 | Healthy |  |  |
+| 45 GUESS (45) | — | Aaron Rodgers | — | 17.9 | QB1 | Healthy |  | SF QB1 floor 45; GUESS inputs |
+| 45 | — | Anthony Richardson Sr. | IND | — | QB1 | Healthy |  |  |
+| 45 | — | Baker Mayfield | TB | 12.0 | QB1 | Healthy |  |  |
+| 45 | — | Fernando Mendoza | LV | 21.9 | QB1 | Healthy |  |  |
+| 45 | — | Geno Smith | NYJ | 17.1 | QB1 | Healthy |  |  |
+| 45 | — | J.J. McCarthy | NYG | 13.4 | QB1 | Healthy |  |  |
+| 45 | — | Jacoby Brissett | BAL | 11.7 | QB1 | Healthy |  |  |
+| 45 GUESS (45) | — | Kyler Murray | MIN | 14.4 | QB1 | Healthy |  | SF QB1 floor 45; buy-low: volume > points; GUESS inputs |
+| 45 | — | Michael Penix Jr. | ATL | 16.9 | QB1 | Healthy |  |  |
+| 35 GUESS (34.85) | — | Lamar Jackson | BAL | 18.4 | QB1 | IR |  | IR x0.71; GUESS inputs |
+| 30 | +1 | Drake Maye | NE | 22.9 | QB1 | Out |  |  |
+| 28 GUESS (28.32) | — | Jalen Hurts | PHI | 19.8 | QB1 | IR |  | IR x0.50; GUESS inputs |
+| 23 | +1 | Justin Herbert | LAC | 14.6 | QB1 | Out |  |  |
+| 18 GUESS (17.59) | — | Malik Willis | MIA | 13.3 | QB1 | IR |  | IR x0.71; buy-low: volume > points; GUESS inputs |
+| 17 | -18 | Deshaun Watson | CLE | 16.7 | QB1 | Out |  | -18 vs last board; Out x0.65; buy-low: volume > points |
+| 5 GUESS (5.13) | — | Carson Wentz | MIN | 2.2 | QB1 | Out |  | Out x0.65; GUESS inputs |
+
+## RB
+
+| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
+|---:|---:|---|---|---:|---|---|---|---|
+| 98 | — | Jahmyr Gibbs | DET | 25.9 | RB1 | Healthy |  |  |
+| 92 | — | James Cook III | BUF | 18.0 | RB1 | Healthy |  |  |
+| 90 | — | Bijan Robinson | ATL | 18.0 | RB1 | Healthy |  |  |
+| 89 | +1 | Christian McCaffrey | SF | 20.6 | RB1 | Healthy |  |  |
+| 87 | — | Chuba Hubbard | CAR | 19.1 | RB1 | Healthy |  |  |
+| 86 | — | Bucky Irving | TB | 16.6 | RB1 | Healthy |  |  |
+| 81 | — | Tony Pollard | TEN | 15.2 | RB1 | Healthy |  |  |
+| 80 | +2 | Derrick Henry | BAL | 15.4 | RB1 | Healthy |  |  |
+| 78 | — | Javonte Williams | DAL | 16.1 | RB1 | Healthy |  |  |
+| 77 | +1 | Jonathan Taylor | IND | 14.2 | RB1 | Healthy |  |  |
+| 72 | -2 | D'Andre Swift | CHI | 15.3 | RB1-split | Healthy |  |  |
+| 72 | — | Kyren Williams | LAR | 14.5 | RB1-split | Healthy |  |  |
+| 70 | -2 | Jaylen Warren | PIT | 13.9 | RB1 | Healthy |  |  |
+| 69 | +1 | Chase Brown | CIN | 11.2 | RB1 | Healthy |  |  |
+| 68 | +3 | Ashton Jeanty | LV | 13.8 | RB1 | Healthy |  |  |
+| 67 | — | Quinshon Judkins | CLE | 10.6 | RB1 | Healthy |  |  |
+| 61 | -5 | Cam Skattebo | NYG | 10.5 | RB1 | Questionable |  |  |
+| 60 | +1 | Ollie Gordon II | MIA | 11.9 | RB1 | Questionable |  |  |
+| 57 | — | Kenneth Walker III | KC | 22.9 | RB1 | Out |  |  |
+| 55 | +1 | Omarion Hampton | LAC | 8.9 | RB1 | Healthy |  |  |
+| 55 | +3 | Rhamondre Stevenson | NE | 10.2 | RB1-split | Healthy |  |  |
+| 54 | -4 | Saquon Barkley | PHI | 8.6 | RB1 | Questionable |  |  |
+| 53 | +1 | Aaron Jones Sr. | MIN | 9.8 | RB1 | Healthy |  |  |
+| 47 | +1 | Bhayshul Tuten | JAX | 14.5 | RB1 | Out |  |  |
+| 46 | — | Braelon Allen | NYJ | 10.6 | RB1 | Healthy |  |  |
+| 40 | — | Jacory Croskey-Merritt | WAS | 8.5 | RB1-split | Healthy |  |  |
+| 32 | — | Tyler Allgeier | ARI | 7.5 | RB1-split | Healthy |  |  |
+| 30 | — | Alvin Kamara | NO | 9.2 | committee | Healthy |  |  |
+| 30 | — | Blake Corum | LAR | 10.9 | committee | Healthy |  |  |
+| 30 | — | Breece Hall | NYJ | 13.0 | committee | Healthy |  |  |
+| 30 | — | David Montgomery | HOU | 9.3 | committee | Healthy |  |  |
+| 30 | — | Emmett Johnson | KC | 10.8 | committee | Healthy |  |  |
+| 30 | — | Jonah Coleman | DEN | 19.0 | committee | Healthy |  |  |
+| 30 | — | Jordan Mason | MIN | 6.0 | committee | Healthy |  |  |
+| 30 | — | Josh Jacobs | GB | 12.8 | committee | Out |  |  |
+| 30 | — | Travis Etienne Jr. | NO | 7.6 | committee | Healthy |  |  |
+| 30 | +1 | Zach Charbonnet | SEA | 7.6 | committee | Questionable |  |  |
+| 26 | +2 | Chris Rodriguez Jr. | JAX | 5.8 | committee | Healthy |  |  |
+| 26 | -3 | Jadarian Price | SEA | 6.5 | committee | Healthy |  |  |
+| 26 | — | Rachaad White | WAS | 7.7 | committee | Healthy |  |  |
+| 25 | +1 | Rico Dowdle | PIT | 4.6 | committee | Healthy |  |  |
+| 20 GUESS (20.44) | — | RJ Harvey | DEN | 9.2 | committee | IR |  | IR x0.71; committee RB 12% cap 30; GUESS inputs |
+| 19 GUESS (18.72) | — | J.K. Dobbins | DEN | 5.8 | RB1-split | Sus |  | Sus x0.71; buy-low: volume > points; GUESS inputs |
+| 17 | — | Corey Kiner | NE | 2.5 | committee | Healthy |  |  |
+| 17 | — | Kimani Vidal | LAC | 4.5 | committee | Questionable |  |  |
+| 16 | +1 | Kaleb Johnson | GB | 3.7 | committee | Healthy |  |  |
+| 14 GUESS (14.5) | — | De'Von Achane | MIA | 7.0 | committee | IR |  | IR x0.50; committee RB 16% cap 30; GUESS inputs |
+| 13 GUESS (13.33) | -1 | TreVeyon Henderson | NE | 5.2 | committee | IR |  | IR x0.71; committee RB 23% cap 30; GUESS inputs |
+| 10 GUESS (9.54) | — | Brian Robinson Jr. | ATL | 2.2 | committee | IR |  | IR x0.71; committee RB 22% cap 30; GUESS inputs |
+
+## WR
+
+| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
+|---:|---:|---|---|---:|---|---|---|---|
+| 97 | — | Jaxon Smith-Njigba | SEA | 22.4 | WR1 | Healthy |  |  |
+| 94 | — | Amon-Ra St. Brown | DET | 16.3 | WR1 | Healthy |  |  |
+| 94 | +1 | CeeDee Lamb | DAL | 18.9 | WR1 | Healthy |  |  |
+| 92 | — | Ja'Marr Chase | CIN | 16.7 | WR1 | Healthy |  |  |
+| 86 | — | Matthew Golden | GB | 14.7 | WR2 | Healthy |  |  |
+| 81 | — | Chris Olave | NO | 13.3 | WR1 | Healthy |  |  |
+| 80 | — | Malik Nabers | NYG | 12.3 | WR1 | Healthy |  |  |
+| 79 | -1 | Justin Jefferson | MIN | 11.3 | WR1 | Healthy |  |  |
+| 78 | — | Drake London | ATL | 11.3 | WR1 | Healthy |  |  |
+| 75 | — | Zay Flowers | BAL | 12.7 | WR1 | Healthy |  |  |
+| 74 | — | Nico Collins | HOU | 13.8 | WR1 | Healthy |  |  |
+| 74 | — | Tetairoa McMillan | CAR | 12.3 | WR1 | Healthy |  |  |
+| 71 | -1 | Luther Burden III | CHI | 11.4 | WR1 | Healthy |  |  |
+| 70 | — | George Pickens | DAL | 14.3 | WR2 | Healthy |  |  |
+| 67 | — | Mike Evans | SF | 13.6 | WR1 | Healthy |  |  |
+| 63 | — | Garrett Wilson | NYJ | 11.0 | WR1 | Healthy |  |  |
+| 61 | +1 | DeVonta Smith | PHI | 12.5 | WR1 | Questionable |  |  |
+| 61 | +1 | Jameson Williams | DET | 11.6 | WR2 | Healthy |  |  |
+| 59 | — | Stefon Diggs | WAS | 11.0 | WR1 | Healthy |  |  |
+| 55 | — | Christian Watson | GB | 15.8 | WR1 | Out |  |  |
+| 55 | — | DJ Moore | BUF | 10.8 | WR1 | Healthy |  |  |
+| 54 | — | Emeka Egbuka | TB | 8.2 | WR1 | Healthy |  |  |
+| 53 | -1 | KC Concepcion Jr. | CLE | 10.7 | WR1 | Healthy |  |  |
+| 49 | — | Parker Washington | JAX | 13.4 | WR | Out |  |  |
+| 49 | -1 | Rashee Rice | KC | 9.1 | WR1 | Healthy |  |  |
+| 48 | — | Tee Higgins | CIN | 15.6 | WR | Out |  |  |
+| 46 | +2 | DK Metcalf | PIT | 7.7 | WR1 | Healthy |  |  |
+| 45 | -1 | Jalen Coker | CAR | 8.6 | WR2 | Healthy |  |  |
+| 45 | -1 | Khalil Shakir | BUF | 9.7 | WR2 | Healthy |  |  |
+| 45 | +2 | Rome Odunze | CHI | 7.9 | WR2 | Healthy |  |  |
+| 43 | — | Jaylen Waddle | DEN | 7.5 | WR1 | Healthy |  |  |
+| 43 GUESS (43.05) | — | Michael Wilson | ARI | 10.6 | WR | IR |  | IR x0.71; buy-low: volume > points; GUESS inputs |
+| 42 | -1 | Ladd McConkey | LAC | 8.8 | WR1 | Healthy |  |  |
+| 38 | +1 | Josh Downs | KC | 8.0 | WR2 | Healthy |  |  |
+| 35 | +2 | Deebo Samuel Sr. | SF | 9.8 | WR2 | Questionable |  |  |
+| 32 | +2 | Makai Lemon | PHI | 5.6 | WR2 | Healthy |  |  |
+| 32 | +1 | Tre Tucker | LV | 6.7 | WR1 | Healthy |  |  |
+| 31 | +1 | DeMario Douglas | NE | 8.1 | WR1 | Healthy |  |  |
+| 30 | +1 | Germie Bernard | PIT | 7.6 | WR2 | Healthy |  |  |
+| 30 | +1 | Ryan Flournoy | DAL | 8.8 | WR | Healthy |  |  |
+| 28 GUESS (28) | — | Davante Adams | LAR | 14.5 | WR | IR |  | IR x0.50; GUESS inputs |
+| 25 | +2 | Xavier Worthy | KC | 5.8 | WR | Healthy |  |  |
+| 24 | — | Courtland Sutton | DEN | 5.1 | WR2 | Healthy |  |  |
+| 24 | +1 | Denzel Boston | CLE | 6.7 | WR | Out |  |  |
+| 21 | +1 | Keon Coleman | BUF | 4.9 | WR | Healthy |  |  |
+| 20 | -9 | Malik Washington | MIA | 8.8 | WR2 | Out |  | -9 vs last board; Out x0.65; buy-low: volume > points |
+| 19 | +2 | Adonai Mitchell | NYJ | 3.8 | WR2 | Healthy |  |  |
+| 18 | +1 | Jordan Addison | MIN | 6.4 | WR | Out |  |  |
+| 17 | -9 | Antonio Williams | WAS | — | WR2 | Questionable |  | -9 vs last board; Questionable x0.95; buy-low: volume > points |
+| 17 | +1 | Brian Thomas Jr. | JAX | 4.1 | WR2 | Healthy |  |  |
+| 15 | +1 | Marvin Harrison Jr. | HOU | 4.6 | WR | Healthy |  |  |
+| 13 | +2 | Jerry Jeudy | CLE | 3.8 | WR2 | Healthy |  |  |
+| 13 | +2 | Tank Dell | HOU | 4.3 | WR | Healthy |  |  |
+
+## TE
+
+| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
+|---:|---:|---|---|---:|---|---|---|---|
+| 88 | -2 | Trey McBride | ARI | 13.0 | TE1 | Healthy |  |  |
+| 85 | — | George Kittle | SF | 12.3 | TE1 | Healthy |  |  |
+| 85 | — | Isaiah Likely | NYG | 12.1 | TE1 | Healthy |  |  |
+| 71 | — | Harold Fannin Jr. | CLE | 8.7 | TE1 | Healthy |  |  |
+| 66 | — | Travis Kelce | KC | 10.9 | TE1 | Healthy |  |  |
+| 64 | — | Sam LaPorta | DET | 8.5 | TE1 | Healthy |  |  |
+| 56 | +1 | Brock Bowers | LV | 15.6 | TE | Out |  |  |
+| 56 | +2 | Tyler Warren | IND | 7.7 | TE1 | Healthy |  |  |
+| 55 | +2 | T.J. Hockenson | MIN | 8.1 | TE1 | Healthy |  |  |
+| 47 | -2 | Tucker Kraft | GB | 7.5 | TE1 | Healthy |  |  |
+| 44 | +2 | Chig Okonkwo | WAS | 8.6 | TE1 | Healthy |  |  |
+| 44 | +2 | Dalton Kincaid | BUF | 8.5 | TE1 | Healthy |  |  |
+| 30 | +2 | Kyle Pitts Sr. | ATL | 6.3 | TE1 | Healthy |  |  |
+| 30 | — | Michael Mayer | LV | 8.2 | TE1 | Healthy |  |  |
+| 29 | -7 | Colston Loveland | CHI | 7.5 | TE1 | Out |  |  |
+| 22 | +1 | Dallas Goedert | PHI | 5.9 | TE1 | Out |  |  |
+| 20 | — | Mark Andrews | BAL | 3.2 | TE1 | Healthy |  |  |
+| 15 | — | Brenton Strange | JAX | 5.5 | TE1 | Out |  |  |
+| 13 | — | Pat Freiermuth | PIT | 4.3 | TE1 | Healthy |  |  |
+
+## Sanity: 15 biggest value vs production-percentile gaps
+
+| Player | Pos | Value | Prod % | Gap | Why |
+|---|---|---:|---:|---:|---|
+| Jonah Coleman | RB | 30 | 92 | 62 | committee RB 36% cap 30 |
+| Davante Adams | WR | 28 | 86 | 58 | IR x0.50; GUESS inputs |
+| Brock Purdy | QB | 49 | 97 | 48 | Out x0.65 |
+| Anthony Richardson Sr. | QB | 45 | 0 | 45 | SF QB1 floor 45 |
+| Brock Bowers | TE | 56 | 100 | 44 | Out x0.65 |
+| Drake Maye | QB | 30 | 73 | 43 | Out x0.65 |
+| Tee Higgins | WR | 48 | 90 | 42 | Out x0.65 |
+| Jacoby Brissett | QB | 45 | 3 | 42 | SF QB1 floor 45; buy-low: volume > points |
+| Kenneth Walker III | RB | 57 | 98 | 41 | Out x0.65 |
+| Baker Mayfield | QB | 45 | 6 | 39 | SF QB1 floor 45; buy-low: volume > points |
+| Christian Watson | WR | 55 | 92 | 37 | Out x0.65 |
+| Breece Hall | RB | 30 | 65 | 35 | committee RB 38% cap 30 |
+| J.J. McCarthy | QB | 45 | 12 | 33 | SF QB1 floor 45; buy-low: volume > points |
+| Josh Jacobs | RB | 30 | 62 | 32 | Out x0.65; committee RB 19% cap 30 |
+| Kyler Murray | QB | 45 | 15 | 30 | SF QB1 floor 45; buy-low: volume > points; GUESS inputs |
