@@ -1,6 +1,6 @@
 {
   "formula_version": "1.0.0",
-  "generated_at_et": "2026-12-06 07:00 AM EST",
+  "generated_at_et": "2026-12-06 07:07 AM EST",
   "nfl_week": "13",
   "league": {
     "id": "1395904889149739008",
@@ -27,9 +27,19 @@
     "Sleeper league matchup players_points for production (played weeks only)",
     "Sleeper weekly player stats for snap / carry / target share",
     "Sleeper player directory for injury status, depth chart, search_rank",
-    "Sleeper trending adds (48h) for the news/trend component"
+    "Sleeper trending adds (48h) for the news/trend component",
+    "NFL.com official Week 13 injury report (Friday designations; Sunday inactives MISSING ~11:30 ET)",
+    "ESPN Wagoner / 49ers: Purdy landed Newark ~6pm ET Saturday, Q removed, will start vs NYG",
+    "Pelissero: Herbert cleared protocol; Watson cleared Saturday; Golden + Jacobs good to go Sunday AM",
+    "Schefter: Jacobs expected vs NO",
+    "Zac Taylor Friday: Burrow + Higgins expected vs CLE",
+    "Dan Duggan: Giants did not elevate a WR (Nabers lean) vs DNP\u00d73 sit-lean CONFLICT",
+    "Brooks Kubena: DeVonta expects to play",
+    "NFLWeather / KickoffWeather / CBS weather Sunday AM",
+    "OOSTA / oddsandstats consensus lines ~6:44\u20137:15 AM ET",
+    "Sleeper league 1395904889149739008 rosters/matchups/transactions 07:05 AM EST"
   ],
-  "commit_message": "intel: 2026-12-06 week 13 values 1.0.0",
+  "commit_message": "intel: 2026-12-06 week 13",
   "sanity_gaps": [
     {
       "player": "Davante Adams",
@@ -159,7 +169,7 @@
       "value": 98,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 100 / prod 100 / role 96"
+      "note": "Must-start @ ATL 53.5 roof smash."
     },
     {
       "player": "Jaxon Smith-Njigba",
@@ -167,7 +177,23 @@
       "value": 98,
       "tier": "WR1",
       "trend": "flat",
-      "note": "proj 100 / prod 100 / role 100"
+      "note": "MNF vs DAL 51.5. Klemm lock. Monday."
+    },
+    {
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "value": 95,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "CIN rain easing 64\u201377% / wind. START not smash. Do not dump."
+    },
+    {
+      "player": "James Cook III",
+      "pos": "RB",
+      "value": 94,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Off report. START @ NE. MrB in."
     },
     {
       "player": "Amon-Ra St. Brown",
@@ -175,207 +201,151 @@
       "value": 94,
       "tier": "WR1",
       "trend": "flat",
-      "note": "proj 98 / prod 94 / role 95"
-    },
-    {
-      "player": "Bijan Robinson",
-      "pos": "RB",
-      "value": 92,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 96 / prod 92 / role 88"
+      "note": "Must-start @ ATL 53.5 roof smash. TH in."
     },
     {
       "player": "CeeDee Lamb",
       "pos": "WR",
-      "value": 92,
+      "value": 90,
       "tier": "WR1",
       "trend": "flat",
-      "note": "proj 87 / prod 98 / role 98"
+      "note": "MNF @ SEA. ZC lock. Monday."
     },
     {
-      "player": "James Cook III",
-      "pos": "RB",
-      "value": 92,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 92 / prod 90 / role 100"
-    },
-    {
-      "player": "Chuba Hubbard",
-      "pos": "RB",
-      "value": 91,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 90 / prod 96 / role 98"
-    },
-    {
-      "player": "Kenneth Walker III",
+      "player": "Bijan Robinson",
       "pos": "RB",
       "value": 89,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 98 / prod 98 / role 70"
-    },
-    {
-      "player": "Trey McBride",
-      "pos": "TE",
-      "value": 89,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 83 / prod 94 / role 100"
-    },
-    {
-      "player": "Ja'Marr Chase",
-      "pos": "WR",
-      "value": 88,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "proj 96 / prod 88 / role 83"
-    },
-    {
-      "player": "Bucky Irving",
-      "pos": "RB",
-      "value": 87,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 88 / prod 88 / role 84"
-    },
-    {
-      "player": "Christian McCaffrey",
-      "pos": "RB",
-      "value": 85,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 94 / prod 94 / role 62"
-    },
-    {
-      "player": "George Kittle",
-      "pos": "TE",
-      "value": 85,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 94 / prod 89 / role 83"
-    },
-    {
-      "player": "Brock Purdy",
-      "pos": "QB",
-      "value": 83,
-      "tier": "QB1",
-      "trend": "up",
-      "note": "SF QB1 floor 45"
-    },
-    {
-      "player": "Jonah Coleman",
-      "pos": "RB",
-      "value": 83,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 86 / prod 86 / role 82"
-    },
-    {
-      "player": "Isaiah Likely",
-      "pos": "TE",
-      "value": 82,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 89 / prod 83 / role 89"
+      "note": "Must-start vs DET 53.5 smash. Klemm."
     },
     {
       "player": "Joe Burrow",
       "pos": "QB",
-      "value": 82,
+      "value": 88,
       "tier": "QB1",
       "trend": "flat",
-      "note": "Questionable x0.95"
+      "note": "Taylor expected. Rain easing / wind. START not smash. AO in."
     },
     {
-      "player": "Justin Jefferson",
-      "pos": "WR",
-      "value": 82,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Javonte Williams",
+      "player": "Bucky Irving",
       "pos": "RB",
-      "value": 81,
+      "value": 88,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 78 / prod 84 / role 78"
+      "note": "Chaos in. vs LAC must-start."
     },
     {
-      "player": "Jonathan Taylor",
+      "player": "Christian McCaffrey",
       "pos": "RB",
-      "value": 81,
+      "value": 88,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 74 / prod 80 / role 86; bye this week"
+      "note": "START @ NYG Purdy confirmed. QS in."
     },
     {
-      "player": "Chris Olave",
-      "pos": "WR",
-      "value": 80,
-      "tier": "WR1",
-      "trend": "up",
-      "note": "proj 75 / prod 78 / role 90"
+      "player": "Chuba Hubbard",
+      "pos": "RB",
+      "value": 88,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "START @ MIN dome. AO in."
+    },
+    {
+      "player": "Trey McBride",
+      "pos": "TE",
+      "value": 87,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "Must-start vs PHI. Klemm."
     },
     {
       "player": "Josh Allen",
       "pos": "QB",
-      "value": 80,
+      "value": 84,
       "tier": "QB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "Must-start @ NE. ZC in."
     },
     {
-      "player": "Tony Pollard",
+      "player": "Tee Higgins",
+      "pos": "WR",
+      "value": 84,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Taylor expected / FP Fri. Start-lean. QS in. Confirm ~11:30."
+    },
+    {
+      "player": "Javonte Williams",
       "pos": "RB",
-      "value": 80,
+      "value": 82,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 82 / prod 76 / role 94"
+      "note": "START vs? DAL is MNF \u2014 Javonte is MNF @ SEA. ADW in. Monday."
     },
     {
-      "player": "DeVonta Smith",
-      "pos": "WR",
-      "value": 79,
-      "tier": "WR1",
+      "player": "George Kittle",
+      "pos": "TE",
+      "value": 80,
+      "tier": "TE1",
       "trend": "flat",
-      "note": "Questionable x0.95"
+      "note": "Must-start @ NYG Purdy confirmed. AO."
     },
     {
-      "player": "Drake London",
-      "pos": "WR",
-      "value": 79,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Matthew Golden",
-      "pos": "WR",
+      "player": "Dak Prescott",
+      "pos": "QB",
       "value": 78,
-      "tier": "WR2",
+      "tier": "QB1",
       "trend": "flat",
-      "note": "Questionable x0.95"
-    },
-    {
-      "player": "Christian Watson",
-      "pos": "WR",
-      "value": 77,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "Questionable x0.95"
+      "note": "MNF @ SEA. WP in. Monday."
     },
     {
       "player": "Patrick Mahomes",
       "pos": "QB",
-      "value": 77,
+      "value": 78,
       "tier": "QB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "TNF 15.2 ZC locked."
+    },
+    {
+      "player": "D'Andre Swift",
+      "pos": "RB",
+      "value": 78,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "vs JAX rain volume. ZC in."
+    },
+    {
+      "player": "Kenneth Walker III",
+      "pos": "RB",
+      "value": 78,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "TNF 17.5 ADW BENCH miss locked."
+    },
+    {
+      "player": "Malik Nabers",
+      "pos": "WR",
+      "value": 78,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "DNP\u00d73 Q heel. Duggan no-elevation vs sit-lean CONFLICT. Conservative sit until 11:30. AO starting. HOLD."
+    },
+    {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "value": 76,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "LANDED Sat ~6pm ET. Q removed. START vs NYG. Klemm in. Flying MISSING STALE."
+    },
+    {
+      "player": "Ashton Jeanty",
+      "pos": "RB",
+      "value": 76,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "LV bye. Klemm benched (correct). Not a dump."
     },
     {
       "player": "Derrick Henry",
@@ -383,71 +353,31 @@
       "value": 76,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 62 / prod 78 / role 90; bye this week"
+      "note": "BAL bye. Sit. Not a dump."
     },
     {
-      "player": "D'Andre Swift",
-      "pos": "RB",
-      "value": 75,
-      "tier": "RB1-split",
-      "trend": "flat",
-      "note": "proj 84 / prod 82 / role 54"
-    },
-    {
-      "player": "Malik Nabers",
+      "player": "Chris Olave",
       "pos": "WR",
-      "value": 75,
+      "value": 76,
       "tier": "WR1",
       "trend": "flat",
-      "note": "Questionable x0.95; buy-low: volume > points"
-    },
-    {
-      "player": "Tee Higgins",
-      "pos": "WR",
-      "value": 75,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "Questionable x0.95"
-    },
-    {
-      "player": "Tetairoa McMillan",
-      "pos": "WR",
-      "value": 75,
-      "tier": "WR1",
-      "trend": "up",
-      "note": "proj 71 / prod 71 / role 77"
+      "note": "MrB BENCHED. vs GB / Rattler. START."
     },
     {
       "player": "Zay Flowers",
       "pos": "WR",
-      "value": 75,
-      "tier": "WR1",
-      "trend": "up",
-      "note": "proj 67 / prod 75 / role 85; bye this week"
-    },
-    {
-      "player": "Trevor Lawrence",
-      "pos": "QB",
       "value": 74,
-      "tier": "QB1",
+      "tier": "WR1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "BAL bye. AO benched (correct). Not a dump."
     },
     {
-      "player": "C.J. Stroud",
-      "pos": "QB",
+      "player": "Justin Jefferson",
+      "pos": "WR",
       "value": 72,
-      "tier": "QB1",
+      "tier": "WR1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
-    },
-    {
-      "player": "Jordan Love",
-      "pos": "QB",
-      "value": 72,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "Must-start vs CAR. Chaos in."
     },
     {
       "player": "Nico Collins",
@@ -455,23 +385,15 @@
       "value": 72,
       "tier": "WR1",
       "trend": "flat",
-      "note": "proj 81 / prod 82 / role 44"
+      "note": "SNF rain start not smash. WP in."
     },
     {
-      "player": "Dak Prescott",
-      "pos": "QB",
+      "player": "Jaylen Warren",
+      "pos": "RB",
       "value": 71,
-      "tier": "QB1",
+      "tier": "RB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
-    },
-    {
-      "player": "George Pickens",
-      "pos": "WR",
-      "value": 70,
-      "tier": "WR2",
-      "trend": "up",
-      "note": "proj 56 / prod 84 / role 68"
+      "note": "START vs HOU SNF rain. ZC in."
     },
     {
       "player": "Jared Goff",
@@ -479,119 +401,71 @@
       "value": 70,
       "tier": "QB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "Must-start @ ATL 53.5 smash. WP in. Overlay HOLD 70."
     },
     {
-      "player": "Ashton Jeanty",
+      "player": "Jordan Love",
+      "pos": "QB",
+      "value": 70,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "START @ NO dome. TH in."
+    },
+    {
+      "player": "Jonathan Taylor",
       "pos": "RB",
-      "value": 68,
+      "value": 70,
       "tier": "RB1",
-      "trend": "down",
-      "note": "proj 58 / prod 70 / role 60; bye this week"
+      "trend": "flat",
+      "note": "IND bye. RE bench. Not a dump."
+    },
+    {
+      "player": "Drake London",
+      "pos": "WR",
+      "value": 69,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "QS BENCHED. vs DET 53.5 smash. START."
+    },
+    {
+      "player": "DeVonta Smith",
+      "pos": "WR",
+      "value": 68,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Q glute/elbow LP. Kubena expects to play. Start-lean over Bernard. RE benched."
+    },
+    {
+      "player": "C.J. Stroud",
+      "pos": "QB",
+      "value": 66,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SNF @ PIT 36.5 rain/wind. Start not smash. Chaos in."
+    },
+    {
+      "player": "Trevor Lawrence",
+      "pos": "QB",
+      "value": 66,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "START @ CHI rain not smash. RE in."
     },
     {
       "player": "Caleb Williams",
       "pos": "QB",
-      "value": 68,
+      "value": 64,
       "tier": "QB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
-    },
-    {
-      "player": "Jaylen Warren",
-      "pos": "RB",
-      "value": 68,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 66 / prod 68 / role 74"
-    },
-    {
-      "player": "Rhamondre Stevenson",
-      "pos": "RB",
-      "value": 68,
-      "tier": "RB1-split",
-      "trend": "flat",
-      "note": "proj 76 / prod 66 / role 52"
-    },
-    {
-      "player": "Blake Corum",
-      "pos": "RB",
-      "value": 67,
-      "tier": "RB1-split",
-      "trend": "flat",
-      "note": "proj 80 / prod 62 / role 46"
-    },
-    {
-      "player": "Kyren Williams",
-      "pos": "RB",
-      "value": 67,
-      "tier": "RB1-split",
-      "trend": "flat",
-      "note": "proj 70 / prod 72 / role 50"
+      "note": "vs JAX rain. ADW in. Start not smash."
     },
     {
       "player": "Ollie Gordon II",
       "pos": "RB",
-      "value": 67,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "proj 72 / prod 60 / role 76"
-    },
-    {
-      "player": "Travis Kelce",
-      "pos": "TE",
-      "value": 67,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 78 / prod 78 / role 44"
-    },
-    {
-      "player": "Luther Burden III",
-      "pos": "WR",
-      "value": 66,
-      "tier": "WR1",
-      "trend": "up",
-      "note": "proj 73 / prod 59 / role 57"
-    },
-    {
-      "player": "Harold Fannin Jr.",
-      "pos": "TE",
-      "value": 65,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Quinshon Judkins",
-      "pos": "RB",
-      "value": 65,
-      "tier": "RB1",
-      "trend": "down",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Sam LaPorta",
-      "pos": "TE",
-      "value": 65,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 72 / prod 61 / role 61"
-    },
-    {
-      "player": "T.J. Hockenson",
-      "pos": "TE",
-      "value": 65,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 67 / prod 67 / role 67"
-    },
-    {
-      "player": "Chase Brown",
-      "pos": "RB",
       "value": 63,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 56 / prod 54 / role 72"
+      "note": "Off report. QS BENCHED. START @ DEN 36.5 volume."
     },
     {
       "player": "Jayden Daniels",
@@ -599,399 +473,311 @@
       "value": 62,
       "tier": "QB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "START @ TEN storms / deep-ball down. TH in."
     },
     {
-      "player": "Mike Evans",
-      "pos": "WR",
-      "value": 62,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "Questionable x0.95"
-    },
-    {
-      "player": "Garrett Wilson",
-      "pos": "WR",
-      "value": 61,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "buy-low: volume > points; bye this week"
-    },
-    {
-      "player": "Jameson Williams",
-      "pos": "WR",
-      "value": 61,
-      "tier": "WR2",
-      "trend": "up",
-      "note": "proj 69 / prod 65 / role 38"
-    },
-    {
-      "player": "Kirk Cousins",
+      "player": "Justin Herbert",
       "pos": "QB",
-      "value": 61,
+      "value": 62,
       "tier": "QB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "Cleared protocol (Pelissero/Rapoport/Schefter). Sleeper Q LAG. START @ TB. AO BENCHED behind Young. McConkey up."
     },
     {
-      "player": "Omarion Hampton",
+      "player": "Rhamondre Stevenson",
       "pos": "RB",
-      "value": 59,
+      "value": 62,
       "tier": "RB1",
       "trend": "flat",
-      "note": "proj 48 / prod 44 / role 64"
+      "note": "vs BUF. ADW in."
+    },
+    {
+      "player": "Brock Bowers",
+      "pos": "TE",
+      "value": 62,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "Out + LV bye. ZC. Sit. Not a dump."
+    },
+    {
+      "player": "T.J. Hockenson",
+      "pos": "TE",
+      "value": 62,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "vs CAR dome. ZC in."
     },
     {
       "player": "Stefon Diggs",
       "pos": "WR",
       "value": 59,
       "tier": "WR1",
-      "trend": "up",
-      "note": "proj 60 / prod 61 / role 63"
-    },
-    {
-      "player": "Brock Bowers",
-      "pos": "TE",
-      "value": 58,
-      "tier": "TE",
       "trend": "flat",
-      "note": "Out x0.65; bye this week"
+      "note": "NIR-rest DNP Friday. START @ TEN. AO in."
     },
     {
-      "player": "Tyler Warren",
+      "player": "Drake Maye",
+      "pos": "QB",
+      "value": 58,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "Out fibula 6+ weeks. QS cannot IR (Out not IR). HOLD. Do not dump."
+    },
+    {
+      "player": "Sam LaPorta",
       "pos": "TE",
       "value": 58,
       "tier": "TE1",
       "trend": "flat",
-      "note": "buy-low: volume > points; bye this week"
+      "note": "Must-start @ ATL 53.5 smash. WP in."
     },
     {
-      "player": "Bryce Young",
-      "pos": "QB",
-      "value": 57,
-      "tier": "QB1",
+      "player": "Mike Evans",
+      "pos": "WR",
+      "value": 58,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "SF QB1 floor 45"
+      "note": "Q Achilles LP. Expected but sit-lean vs Coleman smash. ZC starting. Lamb is MNF \u2014 swap Coleman."
     },
     {
-      "player": "Cam Ward",
-      "pos": "QB",
-      "value": 56,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45"
-    },
-    {
-      "player": "Aaron Jones Sr.",
-      "pos": "RB",
+      "player": "Tetairoa McMillan",
+      "pos": "WR",
       "value": 55,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "START @ MIN. QS in."
+    },
+    {
+      "player": "Blake Corum",
+      "pos": "RB",
+      "value": 52,
       "tier": "RB1",
       "trend": "flat",
-      "note": "buy-low: volume > points"
+      "note": "TNF 12.0 lead. HOLD. MrB."
     },
     {
-      "player": "Emeka Egbuka",
-      "pos": "WR",
-      "value": 55,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Shedeur Sanders",
-      "pos": "QB",
-      "value": 55,
-      "tier": "QB2",
-      "trend": "flat",
-      "note": "proj 52 / prod 91 / role 0"
-    },
-    {
-      "player": "DJ Moore",
-      "pos": "WR",
-      "value": 53,
-      "tier": "WR1",
-      "trend": "up",
-      "note": "proj 63 / prod 47 / role 34"
-    },
-    {
-      "player": "Carnell Tate",
-      "pos": "WR",
+      "player": "Tony Pollard",
+      "pos": "RB",
       "value": 52,
-      "tier": "WR1",
-      "trend": "up",
-      "note": "Questionable x0.95"
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "START vs WAS storms volume. QS in."
     },
     {
       "player": "Jalen Coker",
       "pos": "WR",
       "value": 52,
-      "tier": "WR2",
-      "trend": "up",
-      "note": "proj 54 / prod 51 / role 42"
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Klemm BENCHED behind Golden. Safer 1pm lock @ MIN than Golden. START Coker."
+    },
+    {
+      "player": "Kirk Cousins",
+      "pos": "QB",
+      "value": 48,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "vs CAR dome startable SF2. QS in. GUESS."
+    },
+    {
+      "player": "Quinshon Judkins",
+      "pos": "RB",
+      "value": 48,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "vs CIN. Klemm in. GUESS."
     },
     {
       "player": "Saquon Barkley",
       "pos": "RB",
-      "value": 52,
-      "tier": "RB1-split",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "KC Concepcion Jr.",
-      "pos": "WR",
-      "value": 51,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "proj 44 / prod 49 / role 57"
-    },
-    {
-      "player": "DK Metcalf",
-      "pos": "WR",
-      "value": 49,
-      "tier": "WR1",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Jacory Croskey-Merritt",
-      "pos": "RB",
       "value": 48,
-      "tier": "RB1-split",
+      "tier": "RB1",
       "trend": "flat",
-      "note": "proj 44 / prod 42 / role 44"
+      "note": "Off report. START @ ARI. ADW in."
     },
     {
-      "player": "Jaylen Waddle",
+      "player": "Travis Kelce",
+      "pos": "TE",
+      "value": 48,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "TNF 4.9 Chaos locked. HOLD."
+    },
+    {
+      "player": "Tyler Warren",
+      "pos": "TE",
+      "value": 48,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "IND bye. MrB bench. Sit."
+    },
+    {
+      "player": "Christian Watson",
       "pos": "WR",
       "value": 48,
       "tier": "WR1",
       "trend": "flat",
-      "note": "buy-low: volume > points"
+      "note": "Pelissero cleared protocol Sat. Official Q. START @ NO. ADW in. Confirm ~11:30."
+    },
+    {
+      "player": "Emeka Egbuka",
+      "pos": "WR",
+      "value": 48,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "vs LAC. TH in."
+    },
+    {
+      "player": "Garrett Wilson",
+      "pos": "WR",
+      "value": 48,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "NYJ bye. ZC bench. Not a dump."
     },
     {
       "player": "Rome Odunze",
       "pos": "WR",
       "value": 48,
-      "tier": "WR2",
+      "tier": "WR1",
       "trend": "flat",
-      "note": "proj 50 / prod 45 / role 31"
+      "note": "vs JAX rain. RE in."
+    },
+    {
+      "player": "Jaylen Waddle",
+      "pos": "WR",
+      "value": 46,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "AO in @ DEN 36.5. Volume not smash."
+    },
+    {
+      "player": "Omarion Hampton",
+      "pos": "RB",
+      "value": 44,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Vidal Out. MrB BENCHED. vs TB. START."
     },
     {
       "player": "Tucker Kraft",
       "pos": "TE",
-      "value": 48,
+      "value": 44,
       "tier": "TE1",
       "trend": "flat",
-      "note": "proj 56 / prod 39 / role 39"
+      "note": "vs NO dome. QS in."
     },
     {
-      "player": "Drake Maye",
+      "player": "DK Metcalf",
+      "pos": "WR",
+      "value": 44,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "SNF rain start not smash. WP in."
+    },
+    {
+      "player": "Jameson Williams",
+      "pos": "WR",
+      "value": 44,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "@ ATL 53.5. RE in."
+    },
+    {
+      "player": "Luther Burden III",
+      "pos": "WR",
+      "value": 44,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "vs JAX rain. Chaos in."
+    },
+    {
+      "player": "Bryce Young",
       "pos": "QB",
-      "value": 47,
+      "value": 42,
       "tier": "QB1",
       "trend": "flat",
-      "note": "Out x0.65; GUESS inputs"
-    },
-    {
-      "player": "Parker Washington",
-      "pos": "WR",
-      "value": 47,
-      "tier": "WR",
-      "trend": "up",
-      "note": "Out x0.65"
-    },
-    {
-      "player": "Braelon Allen",
-      "pos": "RB",
-      "value": 46,
-      "tier": "RB1",
-      "trend": "down",
-      "note": "proj 28 / prod 50 / role 58; bye this week"
+      "note": "@ MIN startable SF2. AO in. Prefer Herbert now that he's cleared."
     },
     {
       "player": "Matthew Stafford",
       "pos": "QB",
-      "value": 46,
+      "value": 42,
       "tier": "QB1",
       "trend": "flat",
-      "note": "Questionable x0.95"
+      "note": "TNF 12.24 ADW miss locked. Sleeper Q LAG."
     },
     {
-      "player": "Sam Darnold",
-      "pos": "QB",
-      "value": 46,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; buy-low: volume > points"
-    },
-    {
-      "player": "Anthony Richardson Sr.",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; bye this week"
-    },
-    {
-      "player": "Baker Mayfield",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; buy-low: volume > points"
-    },
-    {
-      "player": "Bhayshul Tuten",
+      "player": "Jonah Coleman",
       "pos": "RB",
-      "value": 45,
+      "value": 42,
       "tier": "RB1",
       "trend": "flat",
-      "note": "Out x0.65"
+      "note": "ZC still BENCHED. DEN \u221217 / 36.5 smash flex. MUST START."
     },
     {
-      "player": "Bo Nix",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
+      "player": "Kyren Williams",
+      "pos": "RB",
+      "value": 42,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "SF QB1 floor 45; buy-low: volume > points"
+      "note": "TNF 2.0 / 5 touches. QS correctly benched. Committee not a dump."
     },
     {
-      "player": "Carson Wentz",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; GUESS inputs"
-    },
-    {
-      "player": "Fernando Mendoza",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; bye this week"
-    },
-    {
-      "player": "Geno Smith",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; buy-low: volume > points; bye this week"
-    },
-    {
-      "player": "J.J. McCarthy",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; buy-low: volume > points"
-    },
-    {
-      "player": "Joe Milton",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45"
-    },
-    {
-      "player": "Kyler Murray",
-      "pos": "QB",
-      "value": 45,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "SF QB1 floor 45; buy-low: volume > points; GUESS inputs"
-    },
-    {
-      "player": "Khalil Shakir",
+      "player": "DJ Moore",
       "pos": "WR",
-      "value": 43,
-      "tier": "WR2",
+      "value": 42,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "proj 35 / prod 35 / role 54"
+      "note": "MrB in vs NE."
+    },
+    {
+      "player": "George Pickens",
+      "pos": "WR",
+      "value": 42,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "MNF @ SEA. TH in. Monday."
+    },
+    {
+      "player": "Aaron Jones Sr.",
+      "pos": "RB",
+      "value": 40,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "vs CAR. RE in."
+    },
+    {
+      "player": "Lamar Jackson",
+      "pos": "QB",
+      "value": 38,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "IR + BAL bye. Chaos IR. HOLD."
+    },
+    {
+      "player": "Matthew Golden",
+      "pos": "WR",
+      "value": 38,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Pelissero good to go. Sit-lean STALE \u2192 start-lean. Watson back so not WR1. Klemm in; Coker still safer 1pm lock."
     },
     {
       "player": "Rashee Rice",
       "pos": "WR",
-      "value": 43,
-      "tier": "WR1",
-      "trend": "down",
-      "note": "proj 52 / prod 39 / role 12"
-    },
-    {
-      "player": "Michael Wilson",
-      "pos": "WR",
-      "value": 42,
-      "tier": "WR",
-      "trend": "up",
-      "note": "IR x0.67; GUESS inputs"
-    },
-    {
-      "player": "Dalton Kincaid",
-      "pos": "TE",
-      "value": 41,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 50 / prod 50 / role 6"
-    },
-    {
-      "player": "Ladd McConkey",
-      "pos": "WR",
-      "value": 41,
+      "value": 38,
       "tier": "WR1",
       "trend": "flat",
-      "note": "proj 42 / prod 37 / role 14"
+      "note": "TNF 7.2 Klemm locked."
     },
     {
-      "player": "Drew Lock",
+      "player": "J.J. McCarthy",
       "pos": "QB",
-      "value": 38,
+      "value": 36,
       "tier": "QB1",
       "trend": "flat",
-      "note": "IR x0.67; GUESS inputs"
-    },
-    {
-      "player": "Michael Mayer",
-      "pos": "TE",
-      "value": 38,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 11 / prod 72 / role 33; bye this week"
-    },
-    {
-      "player": "Justin Herbert",
-      "pos": "QB",
-      "value": 37,
-      "tier": "QB1",
-      "trend": "up",
-      "note": "Questionable x0.95; buy-low: volume > points"
-    },
-    {
-      "player": "Tyler Allgeier",
-      "pos": "RB",
-      "value": 37,
-      "tier": "RB1-split",
-      "trend": "flat",
-      "note": "proj 22 / prod 34 / role 48"
-    },
-    {
-      "player": "Cam Skattebo",
-      "pos": "RB",
-      "value": 36,
-      "tier": "RB1",
-      "trend": "flat",
-      "note": "Out x0.65; buy-low: volume > points"
-    },
-    {
-      "player": "Chig Okonkwo",
-      "pos": "TE",
-      "value": 36,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 44 / prod 28 / role 17"
+      "note": "vs SF. TH bench. Startable only in a hole. GUESS."
     },
     {
       "player": "Michael Penix Jr.",
@@ -999,135 +785,119 @@
       "value": 36,
       "tier": "QB1",
       "trend": "flat",
-      "note": "Questionable x0.95; buy-low: volume > points"
+      "note": "Fri DNP back Q. Sit. TH bench. DET/ATL still smash for skill."
     },
     {
-      "player": "Denzel Boston",
-      "pos": "WR",
-      "value": 34,
-      "tier": "WR2",
+      "player": "Sam Darnold",
+      "pos": "QB",
+      "value": 36,
+      "tier": "QB1",
       "trend": "flat",
-      "note": "Questionable x0.95"
+      "note": "MNF vs DAL 51.5 smash SF2. ZC does not need him (Allen+Mahomes)."
+    },
+    {
+      "player": "Cam Skattebo",
+      "pos": "RB",
+      "value": 36,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Official Out calf. Chaos benched. Singletary is the dart."
+    },
+    {
+      "player": "Khalil Shakir",
+      "pos": "WR",
+      "value": 36,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "ADW in @ NE."
+    },
+    {
+      "player": "Tyler Allgeier",
+      "pos": "RB",
+      "value": 34,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Knight Out. Chaos in vs PHI. Keep until Jacobs 11:30 then swap if Jacobs active."
     },
     {
       "player": "Makai Lemon",
       "pos": "WR",
       "value": 34,
-      "tier": "WR2",
+      "tier": "WR1",
       "trend": "flat",
-      "note": "buy-low: volume > points"
+      "note": "Klemm. PHI WR3. GUESS."
     },
     {
-      "player": "Josh Downs",
-      "pos": "WR",
-      "value": 33,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "proj 27 / prod 25 / role 37"
-    },
-    {
-      "player": "Kyle Pitts Sr.",
-      "pos": "TE",
-      "value": 33,
-      "tier": "TE1",
-      "trend": "flat",
-      "note": "proj 33 / prod 17 / role 28"
-    },
-    {
-      "player": "Lamar Jackson",
+      "player": "Bo Nix",
       "pos": "QB",
       "value": 32,
       "tier": "QB1",
       "trend": "flat",
-      "note": "IR x0.67; GUESS inputs; bye this week"
+      "note": "vs MIA DEN \u221217 run script SF2. Chaos in."
+    },
+    {
+      "player": "Fernando Mendoza",
+      "pos": "QB",
+      "value": 32,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "LV bye. AO bench. Sit."
+    },
+    {
+      "player": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "value": 32,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Tuten Out. CHI rain volume. ADW in."
+    },
+    {
+      "player": "Harold Fannin Jr.",
+      "pos": "TE",
+      "value": 32,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "Sleeper tag CLEARED. NFL.com LP no designation = PLAYS. WP bench (LaPorta in)."
+    },
+    {
+      "player": "KC Concepcion Jr.",
+      "pos": "WR",
+      "value": 32,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "QS. CLE WR2 vs CIN. GUESS."
+    },
+    {
+      "player": "Braelon Allen",
+      "pos": "RB",
+      "value": 30,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "NYJ bye. Chaos bench."
     },
     {
       "player": "Breece Hall",
       "pos": "RB",
       "value": 30,
-      "tier": "committee",
+      "tier": "RB1",
       "trend": "flat",
-      "note": "committee RB 38% cap 30; bye this week"
+      "note": "NYJ bye. Chaos bench."
     },
     {
-      "player": "Chris Rodriguez Jr.",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
+      "player": "Cam Ward",
+      "pos": "QB",
+      "value": 28,
+      "tier": "QB1",
       "trend": "flat",
-      "note": "committee RB 28% cap 30"
+      "note": "Klemm BENCHED. vs WAS storms still startable SF2. Purdy is the lock now."
     },
     {
-      "player": "David Montgomery",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
+      "player": "Geno Smith",
+      "pos": "QB",
+      "value": 28,
+      "tier": "QB1",
       "trend": "flat",
-      "note": "committee RB 39% cap 30"
-    },
-    {
-      "player": "Emmett Johnson",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 34% cap 30"
-    },
-    {
-      "player": "Jordan Mason",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 35% cap 30"
-    },
-    {
-      "player": "Josh Jacobs",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "Questionable x0.95; committee RB 18% cap 30"
-    },
-    {
-      "player": "RJ Harvey",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "Questionable x0.95; committee RB 19% cap 30"
-    },
-    {
-      "player": "Travis Etienne Jr.",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 39% cap 30"
-    },
-    {
-      "player": "Zach Charbonnet",
-      "pos": "RB",
-      "value": 30,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 21% cap 30"
-    },
-    {
-      "player": "Alvin Kamara",
-      "pos": "RB",
-      "value": 29,
-      "tier": "committee",
-      "trend": "up",
-      "note": "committee RB 29% cap 30"
-    },
-    {
-      "player": "Germie Bernard",
-      "pos": "WR",
-      "value": 29,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "proj 19 / prod 27 / role 27"
+      "note": "NYJ bye. MrB still STARTING. MUST SIT."
     },
     {
       "player": "Jalen Hurts",
@@ -1135,199 +905,231 @@
       "value": 28,
       "tier": "QB1",
       "trend": "flat",
-      "note": "IR x0.50; GUESS inputs"
+      "note": "IR season. RE IR. Milton is the starter."
     },
     {
-      "player": "DeMario Douglas",
-      "pos": "WR",
-      "value": 27,
-      "tier": "WR2",
-      "trend": "up",
-      "note": "proj 21 / prod 24 / role 29"
-    },
-    {
-      "player": "Jordan Addison",
-      "pos": "WR",
-      "value": 27,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "Questionable x0.95"
-    },
-    {
-      "player": "Tre Tucker",
-      "pos": "WR",
-      "value": 27,
-      "tier": "WR1",
-      "trend": "down",
-      "note": "buy-low: volume > points; bye this week"
-    },
-    {
-      "player": "Davante Adams",
-      "pos": "WR",
-      "value": 26,
-      "tier": "WR",
-      "trend": "down",
-      "note": "IR x0.50; GUESS inputs"
-    },
-    {
-      "player": "Deshaun Watson",
-      "pos": "QB",
-      "value": 26,
-      "tier": "QB1",
-      "trend": "flat",
-      "note": "IR x0.67; buy-low: volume > points; GUESS inputs"
-    },
-    {
-      "player": "Rico Dowdle",
+      "player": "Chase Brown",
       "pos": "RB",
-      "value": 26,
-      "tier": "committee",
+      "value": 28,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "committee RB 28% cap 30"
+      "note": "vs CLE rain. AO in."
+    },
+    {
+      "player": "Zach Charbonnet",
+      "pos": "RB",
+      "value": 28,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "MNF vs DAL. MrB. Monday committee."
     },
     {
       "player": "Colston Loveland",
       "pos": "TE",
-      "value": 25,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "Out x0.65"
-    },
-    {
-      "player": "Malachi Fields",
-      "pos": "WR",
-      "value": 23,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Malik Washington",
-      "pos": "WR",
-      "value": 23,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "IR x0.67; GUESS inputs"
-    },
-    {
-      "player": "Rachaad White",
-      "pos": "RB",
-      "value": 23,
-      "tier": "committee",
-      "trend": "down",
-      "note": "committee RB 32% cap 30"
-    },
-    {
-      "player": "Will Shipley",
-      "pos": "RB",
-      "value": 23,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 20% cap 30"
-    },
-    {
-      "player": "Adonai Mitchell",
-      "pos": "WR",
-      "value": 22,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "proj 12 / prod 18 / role 21; bye this week"
-    },
-    {
-      "player": "J.K. Dobbins",
-      "pos": "RB",
-      "value": 22,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 20% cap 30; GUESS inputs"
-    },
-    {
-      "player": "Jeremiyah Love",
-      "pos": "RB",
-      "value": 22,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "IR x0.67; committee RB 31% cap 30; GUESS inputs"
-    },
-    {
-      "player": "Mark Andrews",
-      "pos": "TE",
-      "value": 22,
+      "value": 28,
       "tier": "TE1",
       "trend": "flat",
-      "note": "buy-low: volume > points; bye this week"
+      "note": "Out knee. Chaos. Roush is the CHI dart."
+    },
+    {
+      "player": "Josh Downs",
+      "pos": "WR",
+      "value": 28,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "TNF 12.6 RE BENCH miss locked."
+    },
+    {
+      "player": "Ladd McConkey",
+      "pos": "WR",
+      "value": 28,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Herbert back. MrB bench. Flex if you need LAC. HOLD 22\u219228 Sat."
+    },
+    {
+      "player": "Parker Washington",
+      "pos": "WR",
+      "value": 28,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Out shoulder. Klemm. Meyers FA dart."
+    },
+    {
+      "player": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "value": 25,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "RE bench. Safer than Freiermuth until inactives. vs DET smash-adjacent."
+    },
+    {
+      "player": "Shedeur Sanders",
+      "pos": "QB",
+      "value": 24,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "Named CLE ROS. vs CIN rain/wind streamer. RE in."
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "pos": "RB",
+      "value": 24,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Official Out ankle/foot. RE. Rodriguez is the start."
+    },
+    {
+      "player": "David Montgomery",
+      "pos": "RB",
+      "value": 24,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Committee. Klemm. Bye-week RB2 only."
+    },
+    {
+      "player": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "value": 24,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "vs TEN storms. RE in. White lost the job."
+    },
+    {
+      "player": "Josh Jacobs",
+      "pos": "RB",
+      "value": 24,
+      "tier": "RB1",
+      "trend": "up",
+      "note": "Pelissero/Schefter expected. Official Q finger/glove. 16\u219224 GUESS. Chaos bench \u2014 start-lean, confirm 11:30."
+    },
+    {
+      "player": "Dalton Kincaid",
+      "pos": "TE",
+      "value": 24,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "ADW bench. Prefer over Watson only if Watson sits. START-lean vs NE."
+    },
+    {
+      "player": "Isaiah Likely",
+      "pos": "TE",
+      "value": 24,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "MrB starting vs SF. Streamer TE. HOLD week-12 recut."
     },
     {
       "player": "Deebo Samuel Sr.",
       "pos": "WR",
-      "value": 21,
-      "tier": "WR",
+      "value": 24,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "Out x0.65"
-    },
-    {
-      "player": "Courtland Sutton",
-      "pos": "WR",
-      "value": 20,
-      "tier": "WR2",
-      "trend": "flat",
-      "note": "buy-low: volume > points"
-    },
-    {
-      "player": "Brenton Strange",
-      "pos": "TE",
-      "value": 19,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "Out x0.65"
-    },
-    {
-      "player": "Jadarian Price",
-      "pos": "RB",
-      "value": 18,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "Out x0.65; committee RB 24% cap 30; GUESS inputs"
+      "note": "Official Out shoulder. ADW."
     },
     {
       "player": "Xavier Worthy",
       "pos": "WR",
-      "value": 18,
-      "tier": "WR",
+      "value": 24,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "proj 6 / prod 8 / role 19"
+      "note": "TNF 7.0 WP BENCH. HOLD."
     },
     {
-      "player": "Devin Singletary",
+      "player": "Anthony Richardson Sr.",
+      "pos": "QB",
+      "value": 22,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "IND bye. RE bench. Sit."
+    },
+    {
+      "player": "Joe Milton",
+      "pos": "QB",
+      "value": 22,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "Klemm STARTING as SF2 @ ARI 38.0 roof. Fine now that Purdy is in."
+    },
+    {
+      "player": "RJ Harvey",
       "pos": "RB",
-      "value": 17,
-      "tier": "committee",
+      "value": 22,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "committee RB 23% cap 30"
+      "note": "Club Q / Sleeper Q. Coleman is the DEN back. MrB. Skip W13."
     },
     {
-      "player": "Marvin Harrison Jr.",
-      "pos": "WR",
-      "value": 17,
-      "tier": "WR",
+      "player": "Chig Okonkwo",
+      "pos": "TE",
+      "value": 22,
+      "tier": "TE1",
       "trend": "flat",
-      "note": "Questionable x0.95"
-    },
-    {
-      "player": "Kaleb Johnson",
-      "pos": "RB",
-      "value": 16,
-      "tier": "committee",
-      "trend": "flat",
-      "note": "committee RB 30% cap 30; buy-low: volume > points"
+      "note": "ADW in vs TEN. Fine TE2."
     },
     {
       "player": "Keon Coleman",
       "pos": "WR",
-      "value": 16,
-      "tier": "WR",
+      "value": 22,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "proj 10 / prod 2 / role 17"
+      "note": "ZC in @ NE. WR3 dart."
+    },
+    {
+      "player": "Baker Mayfield",
+      "pos": "QB",
+      "value": 20,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "vs LAC startable SF2. QS in."
+    },
+    {
+      "player": "Jordan Mason",
+      "pos": "RB",
+      "value": 20,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Committee. Klemm."
+    },
+    {
+      "player": "Travis Etienne Jr.",
+      "pos": "RB",
+      "value": 18,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Prefer over Kamara. WP bench."
+    },
+    {
+      "player": "Tre Tucker",
+      "pos": "WR",
+      "value": 18,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "LV bye. MrB still STARTING. MUST SIT."
+    },
+    {
+      "player": "Carson Wentz",
+      "pos": "QB",
+      "value": 16,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "MIN QB2. Chaos. Skip."
+    },
+    {
+      "player": "Jacoby Brissett",
+      "pos": "QB",
+      "value": 16,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "FA. WP dropped. BAL bye. Revisit W14."
+    },
+    {
+      "player": "Kyler Murray",
+      "pos": "QB",
+      "value": 16,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "MIN QB3. WP. Skip W13."
     },
     {
       "player": "Malik Willis",
@@ -1335,79 +1137,343 @@
       "value": 16,
       "tier": "QB1",
       "trend": "flat",
-      "note": "IR x0.67; buy-low: volume > points; GUESS inputs"
+      "note": "IR. AO."
     },
     {
-      "player": "De'Von Achane",
+      "player": "Alvin Kamara",
       "pos": "RB",
-      "value": 15,
-      "tier": "committee",
-      "trend": "up",
-      "note": "IR x0.50; committee RB 14% cap 30; GUESS inputs"
-    },
-    {
-      "player": "Tank Dell",
-      "pos": "WR",
-      "value": 15,
-      "tier": "WR2",
-      "trend": "down",
-      "note": "Questionable x0.95"
-    },
-    {
-      "player": "Dallas Goedert",
-      "pos": "TE",
-      "value": 14,
-      "tier": "TE",
+      "value": 16,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "Out x0.65"
+      "note": "WP starting. Prefer Etienne. Trap."
+    },
+    {
+      "player": "Devin Singletary",
+      "pos": "RB",
+      "value": 16,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "OWNED WP leftover $2. Skattebo Out / Tracy Doubtful. Volume RB3 vs SF not a smash."
+    },
+    {
+      "player": "Emmett Johnson",
+      "pos": "RB",
+      "value": 16,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "TNF 4.5 TH trap locked. Walker played."
+    },
+    {
+      "player": "Rico Dowdle",
+      "pos": "RB",
+      "value": 16,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "ADW. Warren is the PIT lock."
+    },
+    {
+      "player": "Michael Mayer",
+      "pos": "TE",
+      "value": 16,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "LV bye. ZC. Sit. Not Bowers."
+    },
+    {
+      "player": "Adonai Mitchell",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "NYJ bye. QS. Sit."
     },
     {
       "player": "Brian Thomas Jr.",
       "pos": "WR",
-      "value": 13,
-      "tier": "WR",
+      "value": 16,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "proj 0 / prod 0 / role 5"
+      "note": "WP starting. Not a WR1. Sit / trap."
+    },
+    {
+      "player": "Davante Adams",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "IR. ADW. Season path thin."
+    },
+    {
+      "player": "DeMario Douglas",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "ZC. NE dart vs BUF."
+    },
+    {
+      "player": "Denzel Boston",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Q quad DNP. ADW. Sit."
     },
     {
       "player": "Jerry Jeudy",
       "pos": "WR",
-      "value": 13,
-      "tier": "WR",
+      "value": 16,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "proj 2 / prod 6 / role 10"
+      "note": "Chaos starting. WR3 dart vs CIN rain/wind."
     },
     {
-      "player": "TreVeyon Henderson",
-      "pos": "RB",
-      "value": 13,
-      "tier": "committee",
+      "player": "Marvin Harrison Jr.",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "IR x0.67; committee RB 21% cap 30; GUESS inputs"
+      "note": "Q hamstring FP. WP. Sit-lean."
     },
     {
-      "player": "Brian Robinson Jr.",
-      "pos": "RB",
-      "value": 9,
-      "tier": "committee",
+      "player": "Michael Wilson",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "IR x0.67; committee RB 19% cap 30; GUESS inputs"
+      "note": "IR. Chaos."
     },
     {
-      "player": "Kimani Vidal",
-      "pos": "RB",
-      "value": 9,
-      "tier": "committee",
+      "player": "Tank Dell",
+      "pos": "WR",
+      "value": 16,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "Out x0.65; committee RB 18% cap 30"
+      "note": "Q shoulder. AO. Sit."
+    },
+    {
+      "player": "Jordan Addison",
+      "pos": "WR",
+      "value": 15,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Q thumb LP. TH. Sit."
+    },
+    {
+      "player": "De'Von Achane",
+      "pos": "RB",
+      "value": 14,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "IR. TH."
+    },
+    {
+      "player": "Spencer Rattler",
+      "pos": "QB",
+      "value": 12,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "FA. Named vs GB. MrB's lockable Sunday QB (Geno bye + Watson IR). leftover $0."
+    },
+    {
+      "player": "Rachaad White",
+      "pos": "RB",
+      "value": 12,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "TH starting. Croskey took the job. SIT."
+    },
+    {
+      "player": "Will Shipley",
+      "pos": "RB",
+      "value": 12,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "WP stash. Saquon plays."
+    },
+    {
+      "player": "Dallas Goedert",
+      "pos": "TE",
+      "value": 12,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "Official Out. TH."
+    },
+    {
+      "player": "Mark Andrews",
+      "pos": "TE",
+      "value": 12,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "BAL bye. QS bench."
     },
     {
       "player": "Pat Freiermuth",
       "pos": "TE",
-      "value": 9,
+      "value": 12,
       "tier": "TE1",
       "trend": "flat",
-      "note": "Questionable x0.95"
+      "note": "Q illness FP Fri. RE starting. Start-lean; Pitts safer until 11:30."
+    },
+    {
+      "player": "Carnell Tate",
+      "pos": "WR",
+      "value": 12,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Q shoulder/neck. AO. Sit-lean."
+    },
+    {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "value": 12,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "QS starting @ DEN 36.5. Trap. 0.9 last meeting."
+    },
+    {
+      "player": "Germie Bernard",
+      "pos": "WR",
+      "value": 12,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "RE starting over DeVonta. Sit / trap. Start DeVonta."
+    },
+    {
+      "player": "Jakobi Meyers",
+      "pos": "WR",
+      "value": 12,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "FA. Parker Out. FP no designation. JAX WR dart @ CHI rain."
+    },
+    {
+      "player": "Malachi Fields",
+      "pos": "WR",
+      "value": 12,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "ADW $1 leftover. NYG WR dart if Nabers sits. Not a WR1."
+    },
+    {
+      "player": "Deshaun Watson",
+      "pos": "QB",
+      "value": 8,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "IR season-ending. MrB still STARTING. MUST SIT / IR him."
+    },
+    {
+      "player": "Drew Lock",
+      "pos": "QB",
+      "value": 8,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "IR. Macdonald unlikely 2026. MrB."
+    },
+    {
+      "player": "Mac Jones",
+      "pos": "QB",
+      "value": 8,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "FA. Q ankle. Purdy START path closed. ROS stash only. MrB leftover #1. Not a W13 start."
+    },
+    {
+      "player": "Tyler Shough",
+      "pos": "QB",
+      "value": 8,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "FA. Indefinite AC. Skip."
+    },
+    {
+      "player": "Brian Robinson Jr.",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "IR. ZC."
+    },
+    {
+      "player": "J.K. Dobbins",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "FA/unsigned. ZC. Skip."
+    },
+    {
+      "player": "Jadarian Price",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Out ACL. AO."
+    },
+    {
+      "player": "Jeremiyah Love",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "WP IR stash. Not a W13 start."
+    },
+    {
+      "player": "Kaleb Johnson",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "GB RB2. AO. Skip unless Jacobs inactive."
+    },
+    {
+      "player": "Kimani Vidal",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "Out MCL 2+ weeks. TH."
+    },
+    {
+      "player": "TreVeyon Henderson",
+      "pos": "RB",
+      "value": 8,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "IR. TH."
+    },
+    {
+      "player": "Brenton Strange",
+      "pos": "TE",
+      "value": 8,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "Official Out concussion. TH still STARTING. MUST SIT. Add Roush."
+    },
+    {
+      "player": "Sam Roush",
+      "pos": "TE",
+      "value": 8,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "FA. Loveland Out. TH leftover #3 $0. CHI TE dart vs JAX."
+    },
+    {
+      "player": "Ryan Flournoy",
+      "pos": "WR",
+      "value": 8,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "FA. ADW dropped for Fields. Skip."
+    },
+    {
+      "player": "Malik Washington",
+      "pos": "WR",
+      "value": 6,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "IR ACL. TH. Drop/IR only."
     }
   ],
   "players": [
@@ -6122,109 +6188,158 @@
       "target_share": 0.125
     }
   ],
+  "packet_kind": "curated_overlay",
   "must_act_today": [
-    "TNF CLOSED KC 17 @ LAR 10. ADW Walker 17.5 + Stafford 12.24 BENCH miss LOCKED. TH Johnson 4.5 trap. QS Kyren 2.0 correctly benched. Next kick Sun 1:00.",
-    "Sit every BAL/IND/LV/NYJ bye. Stale bye starters still up: MrB Geno+Tucker+Watson IR.",
-    "leftover last_ran=4 processed 8:05 AM 12-04. WP Love IR $0 / drop Brissett. Mac Jones STILL FA. Roush STILL FA. Singletary STILL FA. FCFS OPEN. leftover MrB #1 / Chaos #2 / TH #3 / ADW #4.",
-    "MrB Superflex hole: still starting Geno (bye) + Watson IR + Tucker (bye). IR Watson NOW. Add Mac Jones $0 (Purdy personal path) AND Rattler $0 (named vs GB \u2014 only lockable Sunday QB if Purdy plays). Start Olave + Hampton. Sit Tucker.",
-    "Klemm SF hole CLOSED (Purdy + Milton in). START WARD over Milton. Purdy start-lean only if he lands Saturday; travel MISSING. Start Coker over Golden. Sit Jeanty.",
-    "TradeHurricane: Strange official OUT and still in the lineup. Add Roush $0 leftover #3. Sit Johnson/White/Vidal/Washington. Drop Washington ACL.",
-    "AustinDoingWork: Walker/Stafford miss locked. Sit Christian Watson (still protocol). Saquon START (off report). Rodriguez START (Tuten Out) \u2014 already in. Kincaid over Watson.",
-    "AnalyticsOverlord: Nabers DNP\u00d73 GTD \u2014 sit-lean until Sunday inactives ~11:30. Herbert sit until Saturday protocol. Burrow START (rain, not smash). Diggs START.",
-    "QuietSniper: Higgins start-lean (Taylor). START Gordon + London. Sit Sutton trap. Kyren TNF miss locked (correct).",
-    "ZeroChill: START Coleman vs MIA (still benched). Sit Evans sit-lean (Q Achilles). Sit Bowers/Mayer/G. Wilson bye. Darnold is a trade chip, not a W13 start (Allen+Mahomes in).",
-    "ChaosGoblin: Irving is in (fixed). Skattebo official Out \u2014 sit. Jacobs sit until inactives. Allgeier start. Jeudy is a dart not a WR1.",
-    "RivalryEngine: Shedeur in. Freiermuth start-lean after FP Friday; Pitts is the safer floor. DeVonta start-lean over Bernard. Sit Tuten Out / Taylor / Henry / Richardson.",
-    "WaiverPredator: Metcalf START (cleared). Sit BTJ / Kamara / Fannin. Prefer Etienne over Kamara. Love is an IR stash.",
-    "Trade deadline CLOSED. Play FCFS, fix byes, set Sunday 1:00. Inactives ~11:30 ET. Herbert protocol Saturday MISSING. Purdy landing Saturday MISSING."
+    "TNF CLOSED KC 17 @ LAR 10. Next kick Sun 1:00. Inactives ~11:30 ET. Trade deadline CLOSED.",
+    "Purdy LANDED Saturday ~6pm ET / Q removed / START vs NYG. Klemm started him. Mac Jones is NOT a W13 start.",
+    "Sit every BAL/IND/LV/NYJ bye. Stale bye/IR starters still up: MrB Geno + Watson IR + Tucker.",
+    "leftover last_ran STILL 5 (Sat 8:05 AM: ADW Fields $1 / drop Flournoy; WP Singletary $2; WP Rattler $0 failed roster-full). Sunday leftover NOT YET RUN (W12 Sunday skipped). FCFS after ~8:05 if it ticks. Mac Jones / Rattler / Roush / Meyers STILL FA.",
+    "MrB vs Chaos: IR Watson NOW. Sit Geno/Tucker/Watson. Start Olave + Hampton + Cook. Add Rattler $0 (only lockable Sunday QB). Corum 12.0 locked.",
+    "ZeroChill vs Klemm: START Coleman (still benched) over Evans Q. Lamb is MNF \u2014 you need Sunday points. ZC leads 15.2\u20137.2 (Mahomes vs Rice).",
+    "TradeHurricane vs QuietSniper: sit Strange (Out) / White. Add Roush $0 leftover #3. Johnson 4.5 trap locked.",
+    "QuietSniper: START Gordon + London. Sit Sutton trap. Higgins start-lean. Kyren TNF miss locked (correct).",
+    "AnalyticsOverlord vs ADW: START Herbert (cleared; Sleeper Q LAG). Sit-lean Nabers until 11:30 (DNP\u00d73 vs no-elevation CONFLICT). Burrow/Diggs/Hubbard/Kittle hold.",
+    "AustinDoingWork: Watson START (cleared). Saquon START. Rodriguez START. Walker/Stafford miss locked. Fields is a Nabers-sit dart not a WR1.",
+    "Klemm vs ZC: Purdy START lock. Milton SF2 fine. Prefer Coker 1pm lock over Golden start-lean (JSN is MNF).",
+    "ChaosGoblin vs MrB: Irving/Allgeier hold. Jacobs start-lean \u2014 keep Allgeier until 11:30 then swap if Jacobs is active. Sit Skattebo Out.",
+    "RivalryEngine vs WP: DeVonta start-lean over Bernard. Freiermuth start-lean / Pitts safer. Sit Tuten/Taylor/Henry/Richardson.",
+    "WaiverPredator: Metcalf START not smash. Sit BTJ / Kamara (prefer Etienne). Singletary is a dart not a smash vs SF. Goff Sunday smash; Dak is MNF."
   ],
   "injuries": [
     {
       "player": "Brock Purdy",
       "pos": "QB",
       "team": "SF",
-      "status": "Q personal / ankle cleared / travel MISSING",
-      "note": "Shanahan Friday: starter, good to go, no injury designation. Club then listed Q \u2014 did not travel (wife due any time). Charter-after-birth plan. Saturday landing MISSING. Klemm STARTING him. HOLD 76 GUESS.",
-      "replacement": "START Ward until he lands. Mac Jones Q ankle is the emergency if Purdy sits AND Jones is up. Rourke skip."
+      "status": "Healthy / START",
+      "note": "Landed Newark ~6pm ET Saturday (Wagoner/49ers). Q personal removed. Ankle cleared Friday. Klemm STARTING him. HOLD 76.",
+      "replacement": "Mac Jones Q ankle is emergency only. Rourke skip. Not a dump."
     },
     {
       "player": "Mac Jones",
       "pos": "QB",
       "team": "SF",
       "status": "Questionable ankle / FA",
-      "note": "LP all week. Still FA after leftover last_ran=4. CBS: could start if Purdy personal holds. HOLD 12 GUESS FA.",
-      "replacement": "MrB leftover #1. Only a W13 start if Purdy sits AND Jones is up. Not Purdy 76."
+      "note": "Still FA. W13 start path closed. ROS stash if Purdy ankle flares. HOLD 8 GUESS FA.",
+      "replacement": "MrB leftover #1 insurance only. Rattler is the Sunday start."
     },
     {
       "player": "Justin Herbert",
       "pos": "QB",
       "team": "LAC",
-      "status": "Q concussion / FP\u00d72 / protocol Saturday MISSING",
-      "note": "FP Thu+Fri. NFL.com trending. Independent consultant required. Not cleared Friday. HOLD 36. AO has Young.",
-      "replacement": "Sit until cleared. Uiagalelei skip 10-team."
+      "status": "Q concussion / CLEARED / START",
+      "note": "Pelissero/Rapoport/Schefter cleared Saturday. NFL.com still Q FP. Sleeper Q LAG. HOLD 62. AO BENCHED.",
+      "replacement": "START @ TB. Young covers as extra. Uiagalelei skip."
     },
     {
       "player": "Joe Burrow",
       "pos": "QB",
       "team": "CIN",
-      "status": "Q ankle / LP Fri planned / START",
-      "note": "LP Wed, FP Thu, LP Fri (Taylor: planned). Dehner: feels good. 97% rain / 40.5. HOLD 88.",
-      "replacement": "START, not smash. Do not dump."
+      "status": "Q ankle / expected / START",
+      "note": "Taylor Friday expected. LP Fri planned. Rain easing 64\u201377% / wind gusts ~42 / 40.0. HOLD 88.",
+      "replacement": "START not smash. Do not dump."
     },
     {
       "player": "Tee Higgins",
       "pos": "WR",
       "team": "CIN",
       "status": "Q hamstring / FP Fri / start-lean",
-      "note": "DNP Wed, LP Thu, FP Fri. Taylor feels good. Still Q. QS STARTING him. HOLD 84.",
-      "replacement": "Start-lean. Chase is the WR1. One sit leftover is not a dump."
+      "note": "Taylor expected. Still official Q. QS STARTING. HOLD 84. Confirm ~11:30.",
+      "replacement": "Start-lean. Chase is the WR1."
     },
     {
-      "player": "Saquon Barkley",
+      "player": "Josh Jacobs",
       "pos": "RB",
+      "team": "GB",
+      "status": "Q finger / expected / start-lean",
+      "note": "Pelissero/Schefter Sunday AM good to go. Official Q. Glove. Missed 2. Chaos BENCHED (Allgeier in). 16\u219224 GUESS.",
+      "replacement": "Keep Allgeier until 11:30. Swap Jacobs if active. Kaleb skip."
+    },
+    {
+      "player": "Matthew Golden",
+      "pos": "WR",
+      "team": "GB",
+      "status": "Q ankle / expected / start-lean",
+      "note": "Pelissero Sunday AM good to go. Sit-lean STALE. Watson also back. Klemm STARTING. HOLD 38.",
+      "replacement": "Coker 52 is the safer 1pm lock @ MIN. JSN is MNF."
+    },
+    {
+      "player": "Christian Watson",
+      "pos": "WR",
+      "team": "GB",
+      "status": "Q concussion-rib / CLEARED / START",
+      "note": "Pelissero Saturday cleared protocol. Official Q. ADW STARTING. HOLD 48. Confirm ~11:30.",
+      "replacement": "START @ NO dome. Shakir/Kincaid if he sits."
+    },
+    {
+      "player": "Malik Nabers",
+      "pos": "WR",
+      "team": "NYG",
+      "status": "Q heel / DNP\u00d73 / GTD",
+      "note": "Warmup decision. Duggan no WR elevation vs DNP\u00d73 CONFLICT. AO STARTING. HOLD 78. Conservative sit until 11:30.",
+      "replacement": "If inactive: Fields (ADW) is the dart. AO fill is thin (Tate Q / Dell Q / Kaleb)."
+    },
+    {
+      "player": "Mike Evans",
+      "pos": "WR",
+      "team": "SF",
+      "status": "Q Achilles / LP Fri / sit-lean",
+      "note": "Expected in some reports. ZC STARTING. HOLD 58 GUESS. Coleman is the better Sunday play (Lamb MNF).",
+      "replacement": "MUST START Coleman. Evans is a toss-up if you already started Coleman."
+    },
+    {
+      "player": "DeVonta Smith",
+      "pos": "WR",
       "team": "PHI",
-      "status": "Healthy / off report / START",
-      "note": "FP Friday after LP\u00d72 stinger. No designation. ADW STARTING him. HOLD 48 GUESS.",
-      "replacement": "START @ ARI. Shipley stash only."
+      "status": "Q glute-elbow / LP\u00d72 / start-lean",
+      "note": "Kubena: expects to play. RE BENCHED behind Bernard. HOLD 68.",
+      "replacement": "Start-lean over Bernard @ ARI 38.0."
     },
     {
-      "player": "Ollie Gordon II",
-      "pos": "RB",
-      "team": "MIA",
-      "status": "Healthy / off report / START",
-      "note": "FP Friday, no designation. Thursday Q sit-lean STALE. QS BENCHED. HOLD 63.",
-      "replacement": "START @ DEN 36.5 volume, not a 20-point replay. Sutton is the trap."
+      "player": "Pat Freiermuth",
+      "pos": "TE",
+      "team": "PIT",
+      "status": "Q illness / FP Fri / start-lean",
+      "note": "Still Q. RE STARTING. HOLD 12 GUESS.",
+      "replacement": "Start-lean. Pitts is the safer floor until SNF inactives."
     },
     {
-      "player": "James Cook III",
-      "pos": "RB",
-      "team": "BUF",
-      "status": "Healthy / off report / START",
-      "note": "FP Friday after DNP illness. No designation. MrB STARTING him. HOLD 94.",
-      "replacement": "START @ NE. Not a dump."
+      "player": "Harold Fannin Jr.",
+      "pos": "TE",
+      "team": "CLE",
+      "status": "Healthy / off report / PLAYS",
+      "note": "Sleeper tag CLEARED. NFL.com LP no game status. HOLD 32. WP has LaPorta in.",
+      "replacement": "Startable TE2 vs CIN. Not LaPorta."
+    },
+    {
+      "player": "Michael Penix Jr.",
+      "pos": "QB",
+      "team": "ATL",
+      "status": "Q back / Fri DNP / SIT",
+      "note": "TH bench. HOLD 36 GUESS.",
+      "replacement": "Sit. Kirk Cousins is not the fill. Skill smash still on (Gibbs/ARSB/Bijan/London/Goff)."
     },
     {
       "player": "Bhayshul Tuten",
       "pos": "RB",
       "team": "JAX",
       "status": "OUT ankle/foot",
-      "note": "DNP\u00d73 official Out. RE owns. HOLD 24 GUESS.",
-      "replacement": "Rodriguez 32 is the start (ADW already in). Abdullah skip."
+      "note": "Official Out. RE. HOLD 24 GUESS.",
+      "replacement": "Rodriguez 32 is the start (ADW already in)."
     },
     {
       "player": "Cam Skattebo",
       "pos": "RB",
       "team": "NYG",
       "status": "OUT calf",
-      "note": "DNP\u00d73 official Out. Chaos benched. HOLD 36 GUESS.",
-      "replacement": "Tracy Doubtful. Singletary FA volume vs SF. Not a smash."
+      "note": "Official Out. Chaos benched. HOLD 36 GUESS.",
+      "replacement": "Tracy Doubtful. Singletary OWNED WP volume vs SF. Not a smash."
     },
     {
       "player": "Deebo Samuel Sr.",
       "pos": "WR",
       "team": "SF",
       "status": "OUT shoulder",
-      "note": "DNP\u00d73 official Out. ADW bench. HOLD 24 GUESS.",
+      "note": "Official Out. ADW. HOLD 24 GUESS.",
       "replacement": "CMC / Kittle / Evans Q. Sit Deebo."
     },
     {
@@ -6232,7 +6347,7 @@
       "pos": "WR",
       "team": "JAX",
       "status": "OUT shoulder",
-      "note": "DNP\u00d73 official Out. Klemm. HOLD 28.",
+      "note": "Official Out. Klemm. HOLD 28.",
       "replacement": "Meyers FA dart. BTJ is not a WR1."
     },
     {
@@ -6240,7 +6355,7 @@
       "pos": "TE",
       "team": "JAX",
       "status": "OUT concussion",
-      "note": "DNP\u00d73 official Out. TH still STARTING him. HOLD 8 GUESS.",
+      "note": "Official Out. TH still STARTING. HOLD 8 GUESS.",
       "replacement": "MUST SIT. Add Roush leftover #3. Goedert also Out."
     },
     {
@@ -6248,7 +6363,7 @@
       "pos": "TE",
       "team": "PHI",
       "status": "OUT shoulder",
-      "note": "DNP\u00d73 official Out. HOLD 12 GUESS.",
+      "note": "Official Out. HOLD 12 GUESS.",
       "replacement": "Sit. Shipley is not the TE fill."
     },
     {
@@ -6256,176 +6371,48 @@
       "pos": "RB",
       "team": "LAC",
       "status": "OUT MCL",
-      "note": "Official Out. Harbaugh 2+ weeks. TH benched. HOLD 8.",
+      "note": "Official Out. Harbaugh 2+ weeks. HOLD 8.",
       "replacement": "Hampton 44 is the backfield."
-    },
-    {
-      "player": "Malik Nabers",
-      "pos": "WR",
-      "team": "NYG",
-      "status": "Q heel / DNP\u00d73 / GTD",
-      "note": "Warmup decision. AO STARTING him. HOLD 78.",
-      "replacement": "Sit-lean until Sunday inactives ~11:30. Conservative sit."
-    },
-    {
-      "player": "Christian Watson",
-      "pos": "WR",
-      "team": "GB",
-      "status": "Q concussion/rib / LP\u00d73",
-      "note": "Still protocol. ADW STARTING him. HOLD 48.",
-      "replacement": "Sit until cleared. Kincaid / Shakir are the fills."
-    },
-    {
-      "player": "Matthew Golden",
-      "pos": "WR",
-      "team": "GB",
-      "status": "Q ankle / LP\u00d73",
-      "note": "Klemm STARTING him over Coker. HOLD 38.",
-      "replacement": "Sit-lean. Start Coker 52."
-    },
-    {
-      "player": "Josh Jacobs",
-      "pos": "RB",
-      "team": "GB",
-      "status": "Q finger / LP\u00d73",
-      "note": "Sit until Sunday inactives. Chaos has Allgeier in. HOLD 16.",
-      "replacement": "Allgeier is the start. Kaleb Johnson skip."
-    },
-    {
-      "player": "Mike Evans",
-      "pos": "WR",
-      "team": "SF",
-      "status": "Q Achilles / LP Fri",
-      "note": "DNP Wed+Thu, LP Fri. ZC STARTING him. HOLD 58 GUESS.",
-      "replacement": "Sit-lean. Worse if Purdy sits."
-    },
-    {
-      "player": "DeVonta Smith",
-      "pos": "WR",
-      "team": "PHI",
-      "status": "Q glute/elbow / LP Thu+Fri",
-      "note": "RE BENCHED. HOLD 68.",
-      "replacement": "Start-lean over Bernard. Not a lock."
-    },
-    {
-      "player": "Harold Fannin Jr.",
-      "pos": "TE",
-      "team": "CLE",
-      "status": "Q concussion / LP Thu+Fri",
-      "note": "Still protocol. WP bench (LaPorta in). HOLD 28 GUESS.",
-      "replacement": "Sit until cleared."
-    },
-    {
-      "player": "Pat Freiermuth",
-      "pos": "TE",
-      "team": "PIT",
-      "status": "Q illness / FP Fri",
-      "note": "DNP Thu, FP Fri, still Q. RE STARTING him. HOLD 12 GUESS.",
-      "replacement": "Start-lean. Pitts is the safer floor until Sunday inactives."
-    },
-    {
-      "player": "Michael Penix Jr.",
-      "pos": "QB",
-      "team": "ATL",
-      "status": "Q back / Fri DNP",
-      "note": "Added Friday. TH owns, starting Love+Daniels. HOLD 36 GUESS.",
-      "replacement": "Sit. Dalton/Jones skip 10-team."
-    },
-    {
-      "player": "Denzel Boston",
-      "pos": "WR",
-      "team": "CLE",
-      "status": "Q quad / DNP\u00d73",
-      "note": "ADW bench. HOLD 38.",
-      "replacement": "Sit. Concepcion is the CLE WR dart (QS)."
-    },
-    {
-      "player": "Carnell Tate",
-      "pos": "WR",
-      "team": "TEN",
-      "status": "Q shoulder/neck / FP Fri",
-      "note": "AO dart. HOLD 12 GUESS.",
-      "replacement": "Start-lean WR3 only. Pollard/Diggs/Croskey are the volume."
-    },
-    {
-      "player": "Drake Maye",
-      "pos": "QB",
-      "team": "NE",
-      "status": "OUT fibula",
-      "note": "Official Out. 6+ weeks. QS cannot IR until NE IRs. HOLD 58.",
-      "replacement": "HOLD. Stevenson is the offense."
-    },
-    {
-      "player": "Brock Bowers",
-      "pos": "TE",
-      "team": "LV",
-      "status": "OUT + bye",
-      "note": "Ankle. W13 LV bye. ZC. HOLD 62.",
-      "replacement": "Mayer also bye. Do not smash-sell."
-    },
-    {
-      "player": "Deshaun Watson",
-      "pos": "QB",
-      "team": "CLE",
-      "status": "IR season-ending",
-      "note": "Tibial plateau. MrB still STARTING him. HOLD 8 GUESS.",
-      "replacement": "IR him NOW. Shedeur is gone. Add Mac Jones / Rattler."
-    },
-    {
-      "player": "Kenneth Walker III",
-      "pos": "RB",
-      "team": "KC",
-      "status": "PLAYED TNF",
-      "note": "17.5 ADW BENCH miss locked. HOLD 78.",
-      "replacement": "Johnson 16 is committee. Miss locked."
-    },
-    {
-      "player": "Matthew Stafford",
-      "pos": "QB",
-      "team": "LAR",
-      "status": "PLAYED TNF",
-      "note": "12.24 ADW BENCH miss locked. Sleeper Q is LAG. HOLD 42 GUESS.",
-      "replacement": "Miss locked. Not Rodriguez."
-    },
-    {
-      "player": "Bucky Irving",
-      "pos": "RB",
-      "team": "TB",
-      "status": "Healthy / STARTING",
-      "note": "Chaos put him in (Thu bench STALE). vs LAC must-start. HOLD 88.",
-      "replacement": "Gainwell IR. Start him."
-    },
-    {
-      "player": "Malik Washington",
-      "pos": "WR",
-      "team": "MIA",
-      "status": "IR ACL",
-      "note": "TH benched (Thu start STALE). HOLD 6 GUESS.",
-      "replacement": "Drop. Not a stash in 10-team."
-    },
-    {
-      "player": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "status": "Doubtful hamstring / IR tag",
-      "note": "LP\u00d73 Doubtful. Sleeper IR. Skip.",
-      "replacement": "Singletary FA if you need a dart."
     },
     {
       "player": "Bam Knight",
       "pos": "RB",
       "team": "ARI",
       "status": "OUT back",
-      "note": "DNP\u00d73 Out. Allgeier dc=1.",
-      "replacement": "Chaos start Allgeier vs PHI."
+      "note": "Official Out. Allgeier dc=1.",
+      "replacement": "Chaos start Allgeier vs PHI until Jacobs 11:30."
     },
     {
       "player": "Colston Loveland",
       "pos": "TE",
       "team": "CHI",
       "status": "OUT knee",
-      "note": "DNP\u00d73 Out. Chaos. HOLD 28.",
+      "note": "Official Out. Chaos. HOLD 28.",
       "replacement": "Roush FA streamer."
+    },
+    {
+      "player": "Drake Maye",
+      "pos": "QB",
+      "team": "NE",
+      "status": "OUT fibula",
+      "note": "6+ weeks. QS cannot IR until NE IRs (reserve_allow_out=0). HOLD 58.",
+      "replacement": "DeVito skip 10-team. Do not dump Maye."
+    },
+    {
+      "player": "Brock Bowers",
+      "pos": "TE",
+      "team": "LV",
+      "status": "OUT ankle + bye",
+      "note": "ZC. HOLD 62.",
+      "replacement": "Sit. Mayer is not Bowers."
+    },
+    {
+      "player": "Deshaun Watson",
+      "pos": "QB",
+      "team": "CLE",
+      "status": "IR season",
+      "note": "MrB still STARTING. HOLD 8 GUESS.",
+      "replacement": "MUST SIT. IR him (empty slot). Rattler is the Sunday QB."
     },
     {
       "player": "Jalen Hurts",
@@ -6440,56 +6427,64 @@
       "pos": "QB",
       "team": "BAL",
       "status": "IR + bye",
-      "note": "Thumb. Chaos IR. HOLD 38.",
+      "note": "Chaos IR. HOLD 38.",
       "replacement": "Sit. Brissett FA skip this week."
     },
     {
       "player": "RJ Harvey",
       "pos": "RB",
       "team": "DEN",
-      "status": "IR / Q on report",
-      "note": "Club listed Q despite FP. Sleeper IR. MrB. HOLD 22.",
-      "replacement": "Coleman is the DEN back. Skip Harvey W13."
+      "status": "Q knee / FP / Sleeper Q",
+      "note": "Coleman is the DEN back. MrB. HOLD 22.",
+      "replacement": "Skip Harvey W13. Start Coleman."
     },
     {
-      "player": "Tank Bigsby",
+      "player": "Saquon Barkley",
       "pos": "RB",
       "team": "PHI",
-      "status": "Doubtful abdomen",
-      "note": "FA. Saquon plays. Skip.",
-      "replacement": "Shipley owned stash only."
+      "status": "Healthy / off report / START",
+      "note": "FP Friday no designation. ADW STARTING. HOLD 48 GUESS.",
+      "replacement": "START @ ARI. Shipley stash only."
     },
     {
-      "player": "David Montgomery",
+      "player": "Ollie Gordon II",
       "pos": "RB",
-      "team": "HOU",
-      "status": "Healthy / FP Fri",
-      "note": "No designation. Klemm. HOLD 24.",
-      "replacement": "Committee. Bye-week RB2 only."
+      "team": "MIA",
+      "status": "Healthy / off report / START",
+      "note": "QS BENCHED. HOLD 63.",
+      "replacement": "START @ DEN 36.5 volume. Sutton is the trap."
     },
     {
-      "player": "Jaylen Warren",
+      "player": "James Cook III",
       "pos": "RB",
-      "team": "PIT",
-      "status": "Healthy / FP Fri",
-      "note": "NIR-personal Thursday STALE. ZC STARTING. HOLD 71.",
-      "replacement": "START vs HOU rain."
+      "team": "BUF",
+      "status": "Healthy / off report / START",
+      "note": "MrB STARTING. HOLD 94.",
+      "replacement": "START @ NE."
     },
     {
-      "player": "DK Metcalf",
-      "pos": "WR",
-      "team": "PIT",
-      "status": "Healthy / FP Fri",
-      "note": "No designation. WP STARTING. HOLD 44.",
-      "replacement": "START SNF 100% rain, not smash."
+      "player": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
+      "status": "Doubtful hamstring / IR",
+      "note": "Skip.",
+      "replacement": "Singletary OWNED WP if you need the dart."
     },
     {
-      "player": "Jordan Addison",
+      "player": "Jake Ferguson",
+      "pos": "TE",
+      "team": "DAL",
+      "status": "OUT knee/ankle",
+      "note": "MNF Out. Saturday tag IN.",
+      "replacement": "Sit. Dak/Lamb still play Monday."
+    },
+    {
+      "player": "KaVontae Turpin",
       "pos": "WR",
-      "team": "MIN",
-      "status": "Q thumb / LP\u00d73",
-      "note": "TH. HOLD 15.",
-      "replacement": "Sit. Jefferson / Hockenson."
+      "team": "DAL",
+      "status": "OUT toe",
+      "note": "MNF Out.",
+      "replacement": "Sit. Pickens/Lamb still on."
     },
     {
       "player": "Tyler Shough",
@@ -6497,89 +6492,97 @@
       "team": "NO",
       "status": "OUT indefinite AC",
       "note": "Rattler named vs GB. HOLD 8 GUESS FA.",
-      "replacement": "Do not add Shough. Rattler only if you have nobody (MrB)."
+      "replacement": "Rattler only if you have nobody (MrB)."
+    },
+    {
+      "player": "Carnell Tate",
+      "pos": "WR",
+      "team": "TEN",
+      "status": "Q shoulder-neck / FP / sit-lean",
+      "note": "AO. HOLD 12 GUESS.",
+      "replacement": "Sit-lean. Diggs/Pollard/Ward are the TEN/WAS plays."
+    },
+    {
+      "player": "Jordan Addison",
+      "pos": "WR",
+      "team": "MIN",
+      "status": "Q thumb / LP\u00d73 / SIT",
+      "note": "TH. HOLD 15.",
+      "replacement": "Sit. Jefferson / Hockenson."
+    },
+    {
+      "player": "Denzel Boston",
+      "pos": "WR",
+      "team": "CLE",
+      "status": "Q quad / DNP / SIT",
+      "note": "ADW. HOLD 16.",
+      "replacement": "Sit. Concepcion / Fannin / Shedeur."
+    },
+    {
+      "player": "Marvin Harrison Jr.",
+      "pos": "WR",
+      "team": "HOU",
+      "status": "Q hamstring / FP / sit-lean",
+      "note": "WP. HOLD 16.",
+      "replacement": "Sit-lean. Nico/Stroud SNF not smash."
+    },
+    {
+      "player": "Tank Dell",
+      "pos": "WR",
+      "team": "HOU",
+      "status": "Q shoulder / LP / SIT",
+      "note": "AO. HOLD 16.",
+      "replacement": "Sit."
+    },
+    {
+      "player": "Stefon Diggs",
+      "pos": "WR",
+      "team": "WAS",
+      "status": "Healthy / Fri NIR-rest DNP / START",
+      "note": "No designation. AO STARTING. HOLD 59.",
+      "replacement": "START @ TEN volume."
     }
   ],
   "news": [
     {
       "player": "TNF KC @ LAR",
-      "note": "FINAL KC 17 @ LAR 10. Sleeper 6-pt pass TD: Walker 17.5 ADW BN miss / Stafford 12.24 ADW BN miss / Mahomes 15.2 ZC / Downs 12.6 RE BN miss / Corum 12.0 MrB / Rice 7.2 Klemm / Worthy 7.0 WP BN / Kelce 4.9 Chaos / Johnson 4.5 TH trap / Kyren 2.0 QS BN correct.",
-      "impact": "Misses locked. Corum 46\u219252. Kyren 52\u219242. Stafford 48\u219242. Johnson 24\u219216. Walker HOLD 78."
-    },
-    {
-      "player": "leftover last_ran=4",
-      "note": "Processed 8:05 AM ET 12-04. WP Jeremiyah Love IR $0 / drop Jacoby Brissett. W13 txs=2. Mac Jones still FA. Roush still FA. Singletary still FA.",
-      "impact": "FCFS OPEN. MrB #1 add Mac Jones + Rattler. TH #3 add Roush. Chaos #2 Singletary only if you want the NYG dart."
+      "note": "FINAL KC 17 @ LAR 10. Walker 17.5 ADW BN miss / Stafford 12.24 ADW BN miss / Mahomes 15.2 ZC / Downs 12.6 RE BN miss / Corum 12.0 MrB / Rice 7.2 Klemm / Worthy 7.0 WP BN / Kelce 4.9 Chaos / Johnson 4.5 TH trap / Kyren 2.0 QS BN correct.",
+      "impact": "Misses locked. Do not recut closed boxes."
     },
     {
       "player": "Brock Purdy",
-      "note": "Shanahan Friday afternoon: starter, good to go, no injury tag. Friday evening: did not travel, Q personal (wife due any time). Charter-after-birth. Saturday landing MISSING.",
-      "impact": "Klemm start Ward until he lands. Do not dump Purdy 76. Mac Jones path is real. Conservative lineup."
-    },
-    {
-      "player": "Friday Outs",
-      "note": "Tuten, Parker, Strange, Skattebo, Deebo, Goedert, Vidal, Loveland, Knight, Shough, Maye, Bowers (plus bye).",
-      "impact": "Rodriguez locked. Singletary FA dart. Roush FA. Meyers FA. TH must sit Strange."
-    },
-    {
-      "player": "Joe Burrow / Tee Higgins",
-      "note": "Taylor/Dehner Friday: both feel good. Burrow LP Friday planned. Higgins FP Friday. Still Q.",
-      "impact": "Burrow START not smash (97% rain / 40.5). Higgins start-lean. Do not dump Chase 95 / Higgins 84."
+      "note": "49ers/Wagoner Saturday night: landed Newark ~6pm ET, Q removed, will start. Ankle cleared Friday. Klemm started him overnight (Sat PM Ward STALE).",
+      "impact": "START. Mac Jones W13 path closed. HOLD 76. Do not dump."
     },
     {
       "player": "Justin Herbert",
-      "note": "FP Thu+Fri. NFL.com trending. Protocol not cleared Friday. Saturday consultant MISSING.",
-      "impact": "Sit until cleared. Young covers AO. McConkey wait. Uiagalelei skip."
+      "note": "Cleared protocol Saturday. Sleeper/NFL.com still Q. AO still has Young in, Herbert on bench.",
+      "impact": "START @ TB. McConkey 28 HOLD. Young is extra SF2 not the play over Herbert."
     },
     {
-      "player": "Saquon / Gordon / Cook",
-      "note": "All off Friday report (FP, no designation). Thursday sit-leans STALE.",
-      "impact": "START all three. Shipley is a stash. Sutton remains a trap."
+      "player": "Packers GTDs",
+      "note": "Pelissero Sunday AM: Jacobs + Golden good to go. Watson cleared Saturday. All still official Q. Confirm ~11:30.",
+      "impact": "Jacobs 16\u219224 GUESS start-lean. Golden sit-lean\u2192start-lean HOLD 38. Watson START HOLD 48."
     },
     {
       "player": "Malik Nabers",
-      "note": "DNP\u00d73 heel, Q, warmup GTD (SI). AO starting him.",
-      "impact": "Sit-lean until Sunday inactives ~11:30. Conservative sit."
+      "note": "DNP\u00d73 Q heel. Duggan: no WR elevation is a good sign. SI: expected but limited. Conservative: sit until inactives.",
+      "impact": "AO starting. Conservative sit-lean. Fields is the dart if he sits."
     },
     {
-      "player": "Chaos Irving",
-      "note": "Started Irving (Thu still-benched STALE). Skattebo now official Out on bench.",
-      "impact": "Irving 88 HOLD. Skattebo 71\u219236. Allgeier is the RB2 vs PHI."
+      "player": "leftover last_ran=5",
+      "note": "Processed Saturday 8:05 AM. ADW Malachi Fields $1 / drop Flournoy. WP Singletary $2. WP Rattler $0 failed roster-full. Sunday leftover not yet run.",
+      "impact": "FCFS after ~8:05 if leftover skips (W12 Sunday skipped). MrB #1 add Rattler then Mac Jones. TH #3 add Roush."
     },
     {
-      "player": "Klemm Superflex",
-      "note": "Now starting Purdy + Milton. Thursday empty-slot STALE. Ward and Coker still benched.",
-      "impact": "START WARD over Milton. Start Coker over Golden. Purdy only if he lands."
+      "player": "Joe Burrow / Tee Higgins",
+      "note": "Taylor expected both. CIN rain 97%\u219264\u201377% easing. Wind still 13\u201322 / gusts ~42. Total 40.0.",
+      "impact": "Burrow/Chase START not smash. Higgins start-lean. Do not dump 88/95/84."
     },
     {
-      "player": "JAX @ CHI weather",
-      "note": "Sat AM: ~52F / 10\u201315 mph / 99\u2013100% rain / 43.5. Thursday 20\u201325 mph is STALE (wind down).",
-      "impact": "Still not a passing smash. Swift/Rodriguez volume holds. Lawrence start not smash."
-    },
-    {
-      "player": "CIN @ CLE weather",
-      "note": "60F / 14 mph gusts 23 / 97% rain / 40.5 (Thu 42.5 STALE).",
-      "impact": "Burrow/Shedeur/Chase start, not smash. Higgins start-lean."
-    },
-    {
-      "player": "WAS @ TEN weather",
-      "note": "70F / 20 mph gusts ~31 / 93\u2013100% storms / ~42.5. WAS \u22123.5.",
-      "impact": "Ward/Daniels start with deep-ball downgrade. Croskey/Pollard/Diggs volume."
-    },
-    {
-      "player": "MIA @ DEN weather",
-      "note": "33F / snow ~42\u201354% / DEN \u221216.5 / 36.5.",
-      "impact": "Coleman smash HOLDS. Gordon START. Sit MIA passing as a smash. Nix SF2 run script."
-    },
-    {
-      "player": "HOU @ PIT SNF",
-      "note": "58F / 16 mph gusts 30 / 100% rain / 37.5.",
-      "impact": "Stroud/Nico/Warren/Metcalf start, not smash. Freiermuth start-lean."
-    },
-    {
-      "player": "Michael Penix Jr.",
-      "note": "Friday DNP back, Q. Was not on the report Wed/Thu.",
-      "impact": "Sit. DET/ATL is still a smash for Gibbs/ARSB/Bijan/London/Goff."
+      "player": "Week 13 byes",
+      "note": "BAL / IND / LV / NYJ.",
+      "impact": "Sit Henry, Flowers, Andrews, Lamar, Taylor, Richardson, Tyler Warren, Jeanty, Mendoza, Bowers, Mayer, Tucker, Geno, Hall, G. Wilson, Braelon, Adonai."
     },
     {
       "player": "Trade deadline",
@@ -6587,27 +6590,27 @@
       "impact": "CLOSED. Board is would-I-do-this sanity, not new processing trades."
     },
     {
-      "player": "Week 13 byes",
-      "note": "BAL / IND / LV / NYJ.",
-      "impact": "Sit Henry, Flowers, Andrews, Lamar, Taylor, Richardson, Warren TE, Jeanty, Mendoza, Bowers, Mayer, Tucker, Geno, Hall, G. Wilson, Braelon, Adonai Mitchell."
+      "player": "MNF DAL @ SEA",
+      "note": "SEA \u22127 / 51.5. Ferguson Out, Turpin Out. JSN/Lamb/Dak/Pickens/Javonte/Charbonnet Monday.",
+      "impact": "Do not treat Monday names as 1pm locks. Klemm JSN + ZC Lamb + WP Dak + TH Pickens + ADW Javonte are MNF."
     }
   ],
   "faab": [
-    {
-      "player": "Mac Jones",
-      "pos": "QB",
-      "priority": "Must-add",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "Still FA after last_ran=4. Q ankle. Purdy personal path. MrB leftover #1 Superflex hole. 12 GUESS. Not a QB1. Only starts if Purdy sits AND Jones is up."
-    },
     {
       "player": "Spencer Rattler",
       "pos": "QB",
       "priority": "Must-add",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "Named vs GB. Skip 10-team UNLESS you have nobody \u2014 MrB does (Geno bye + Watson IR). Only lockable Sunday QB if Purdy plays. leftover $0 after Jones."
+      "why": "Named vs GB. MrB Superflex hole (Geno bye + Watson IR). Only lockable Sunday QB. leftover $0. 12 GUESS FA. Skip unless you have nobody."
+    },
+    {
+      "player": "Mac Jones",
+      "pos": "QB",
+      "priority": "Speculative",
+      "bid_low": 0,
+      "bid_high": 0,
+      "why": "Still FA. Purdy START \u2014 not a W13 start. ROS stash only. MrB leftover #1 after Rattler. 8 GUESS. 0\u20133% / $0\u2013$3."
     },
     {
       "player": "Sam Roush",
@@ -6615,15 +6618,7 @@
       "priority": "Must-add",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "Loveland Out. TH starting Strange Out + Goedert Out. leftover #3 $0. Trending. 8 GUESS FA."
-    },
-    {
-      "player": "Devin Singletary",
-      "pos": "RB",
-      "priority": "Speculative",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "Skattebo Out, Tracy Doubtful. NYG dc=1 vs SF. Trending #1. 16 GUESS FA. Volume RB3, not a smash. Chaos leftover #2 if you want the dart."
+      "why": "Loveland Out. TH starting Strange Out. leftover #3 $0. 8 GUESS FA. 0\u20132% / $0\u2013$2."
     },
     {
       "player": "Jakobi Meyers",
@@ -6631,7 +6626,23 @@
       "priority": "Speculative",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "Parker Out. FP no designation. JAX WR1 dart @ CHI rain. 12 GUESS FA. 10-team only if you lost Parker/Strange."
+      "why": "Parker Out. FP no designation. JAX WR dart @ CHI rain. 12 GUESS FA. 0\u20133% / $0\u2013$3. 10-team only if you lost Parker."
+    },
+    {
+      "player": "Devin Singletary",
+      "pos": "RB",
+      "priority": "OWNED",
+      "bid_low": 0,
+      "bid_high": 0,
+      "why": "WP $2 Saturday. Skattebo Out. Volume RB3 vs SF not a smash. 16 GUESS OWNED. Do not bid."
+    },
+    {
+      "player": "Malachi Fields",
+      "pos": "WR",
+      "priority": "OWNED",
+      "bid_low": 0,
+      "bid_high": 0,
+      "why": "ADW $1 Saturday. Nabers-sit dart. 12 GUESS OWNED. Do not bid."
     },
     {
       "player": "Jacoby Brissett",
@@ -6639,7 +6650,7 @@
       "priority": "Skip",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "WP dropped him. BAL bye W13. 16 GUESS FA. Revisit W14. Not this week."
+      "why": "BAL bye W13. 16 GUESS FA. Revisit W14."
     },
     {
       "player": "Mason Rudolph",
@@ -6647,7 +6658,7 @@
       "priority": "Skip",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "SNF vs HOU 37.5 rain. Not a 10-team SF2. 6 HOLD."
+      "why": "SNF vs HOU 36.5 rain/gusts 43. Not a 10-team SF2."
     },
     {
       "player": "DJ Uiagalelei",
@@ -6655,7 +6666,7 @@
       "priority": "Skip",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "Herbert trending. Not a 10-team streamer."
+      "why": "Herbert cleared. Skip."
     },
     {
       "player": "Kurtis Rourke",
@@ -6663,7 +6674,7 @@
       "priority": "Skip",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "SF emergency #3. Zero regular-season snaps. Skip."
+      "why": "Purdy starting. Zero regular-season snaps. Skip."
     },
     {
       "player": "Tyler Shough",
@@ -6671,63 +6682,7 @@
       "priority": "Skip",
       "bid_low": 0,
       "bid_high": 0,
-      "why": "Indefinite AC. Already dropped. 8 GUESS FA."
-    },
-    {
-      "player": "Kyle McCord",
-      "pos": "QB",
-      "priority": "Skip",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "MIA @ DEN 36.5 snow. Skip 10-team."
-    },
-    {
-      "player": "Tommy DeVito",
-      "pos": "QB",
-      "priority": "Skip",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "vs BUF is not a 10-team SF1."
-    },
-    {
-      "player": "Will Shipley",
-      "pos": "RB",
-      "priority": "OWNED",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "WP leftover 12-03. Saquon plays. Stash. 12 GUESS OWNED."
-    },
-    {
-      "player": "Jeremiyah Love",
-      "pos": "RB",
-      "priority": "OWNED",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "WP leftover 12-04 IR stash. Not a W13 start. 8 GUESS OWNED."
-    },
-    {
-      "player": "Shedeur Sanders",
-      "pos": "QB",
-      "priority": "OWNED",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "RE $8 STARTING. 24 GUESS. Do not bid."
-    },
-    {
-      "player": "Joe Milton III",
-      "pos": "QB",
-      "priority": "OWNED",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "Klemm $55 STARTING. Prefer Ward this week. 22 GUESS. Do not bid."
-    },
-    {
-      "player": "Antonio Williams",
-      "pos": "WR",
-      "priority": "Skip",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "Out surgery. FA skip."
+      "why": "Indefinite AC. 8 GUESS FA."
     },
     {
       "player": "Sean Tucker",
@@ -6736,98 +6691,128 @@
       "bid_low": 0,
       "bid_high": 0,
       "why": "Trending. Irving is the TB lock. Skip 10-team."
+    },
+    {
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "priority": "Skip",
+      "bid_low": 0,
+      "bid_high": 0,
+      "why": "Trending. Charbonnet/JSN MNF committee. Skip 10-team."
+    },
+    {
+      "player": "Shedeur Sanders",
+      "pos": "QB",
+      "priority": "OWNED",
+      "bid_low": 0,
+      "bid_high": 0,
+      "why": "RE STARTING. 24 GUESS. Do not bid."
+    },
+    {
+      "player": "Joe Milton III",
+      "pos": "QB",
+      "priority": "OWNED",
+      "bid_low": 0,
+      "bid_high": 0,
+      "why": "Klemm STARTING as SF2. 22 GUESS. Do not bid."
     }
   ],
   "start_sit": [
     {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "call": "Must-start",
+      "note": "Landed / Q removed / START vs NYG. HOLD 76. Klemm in."
+    },
+    {
+      "player": "Justin Herbert",
+      "pos": "QB",
+      "call": "Must-start",
+      "note": "Cleared. Sleeper Q LAG. START @ TB. AO BENCHED. HOLD 62."
+    },
+    {
       "player": "Joe Burrow",
       "pos": "QB",
       "call": "Must-start",
-      "note": "Taylor feels good. 97% rain / 40.5 \u2014 start, not smash. HOLD 88."
+      "note": "Expected. Rain easing / wind. Start not smash. HOLD 88."
     },
     {
       "player": "Cam Ward",
       "pos": "QB",
-      "call": "Must-start",
-      "note": "Klemm still BENCHED. vs WAS storms is the SF lock over Milton/Purdy-until-landed. HOLD 28."
+      "call": "Strong start",
+      "note": "Klemm benched. vs WAS storms still SF2 if you have a hole. HOLD 28."
+    },
+    {
+      "player": "Joe Milton",
+      "pos": "QB",
+      "call": "Strong start",
+      "note": "Klemm in as SF2 @ ARI roof. Fine with Purdy locked. HOLD 22 GUESS."
     },
     {
       "player": "Shedeur Sanders",
       "pos": "QB",
       "call": "Strong start",
-      "note": "Named ROS. vs CIN rain streamer. RE in. HOLD 24 GUESS."
+      "note": "RE in. vs CIN rain/wind streamer not smash. HOLD 24 GUESS."
     },
     {
-      "player": "Brock Purdy",
+      "player": "Bryce Young",
       "pos": "QB",
       "call": "Toss-up",
-      "note": "Ankle cleared. Personal Q / did not travel. Saturday landing MISSING. Start-lean only if he lands. HOLD 76 GUESS."
+      "note": "AO in @ MIN. Prefer Herbert. HOLD 42 GUESS."
     },
     {
-      "player": "Justin Herbert",
-      "pos": "QB",
-      "call": "Sit / trap",
-      "note": "FP\u00d72 still protocol. Sit until Saturday clearance. HOLD 36."
-    },
-    {
-      "player": "Mac Jones",
-      "pos": "QB",
-      "call": "Toss-up",
-      "note": "FA. Only if Purdy sits AND Jones is up. HOLD 12 GUESS."
-    },
-    {
-      "player": "Spencer Rattler",
+      "player": "Baker Mayfield",
       "pos": "QB",
       "call": "Strong start",
-      "note": "Named vs GB. 10-team skip unless MrB hole. Then he is the lockable Sunday QB."
+      "note": "vs LAC SF2. QS in. HOLD 20."
+    },
+    {
+      "player": "Sam Darnold",
+      "pos": "QB",
+      "call": "Strong start",
+      "note": "MNF vs DAL smash SF2 if you have a hole. ZC does not. HOLD 36."
     },
     {
       "player": "Geno Smith",
       "pos": "QB",
       "call": "Sit / bye",
-      "note": "NYJ bye. MrB still STARTING him."
+      "note": "NYJ bye. MrB still starting. HOLD 28."
     },
     {
       "player": "Deshaun Watson",
       "pos": "QB",
       "call": "Sit / IR",
-      "note": "MrB still STARTING him. IR now."
+      "note": "MrB still starting. HOLD 8 GUESS."
     },
     {
-      "player": "Matthew Stafford",
+      "player": "Mac Jones",
       "pos": "QB",
-      "call": "Played TNF",
-      "note": "12.24 ADW miss locked. HOLD 42 GUESS."
+      "call": "Sit / FA",
+      "note": "Purdy starts. Not a W13 start. HOLD 8 GUESS FA."
     },
     {
-      "player": "Jahmyr Gibbs",
-      "pos": "RB",
-      "call": "Must-start",
-      "note": "@ ATL roof smash. HOLD 98."
-    },
-    {
-      "player": "Bucky Irving",
-      "pos": "RB",
-      "call": "Must-start",
-      "note": "Chaos in. vs LAC. HOLD 88."
+      "player": "Michael Penix Jr.",
+      "pos": "QB",
+      "call": "Sit / trap",
+      "note": "Fri DNP back. HOLD 36 GUESS."
     },
     {
       "player": "Jonah Coleman",
       "pos": "RB",
       "call": "Must-start",
-      "note": "ZC still BENCHED. DEN -16.5 / 36.5 smash flex. HOLD 42."
+      "note": "ZC still BENCHED. DEN \u221217 / 36.5 smash. HOLD 42."
     },
     {
       "player": "Ollie Gordon II",
       "pos": "RB",
       "call": "Strong start",
-      "note": "Off report. QS BENCHED. START @ DEN volume. HOLD 63."
+      "note": "QS BENCHED. START @ DEN volume. HOLD 63."
     },
     {
       "player": "Chris Rodriguez Jr.",
       "pos": "RB",
       "call": "Strong start",
-      "note": "Tuten Out. CHI rain volume. ADW in. HOLD 32 GUESS."
+      "note": "Tuten Out. ADW in. HOLD 32 GUESS."
     },
     {
       "player": "Saquon Barkley",
@@ -6842,40 +6827,22 @@
       "note": "Off report. HOLD 94."
     },
     {
-      "player": "Blake Corum",
+      "player": "Omarion Hampton",
       "pos": "RB",
-      "call": "Played TNF",
-      "note": "12.0 lead. HOLD 52."
+      "call": "Strong start",
+      "note": "Vidal Out. MrB BENCHED. HOLD 44 GUESS."
     },
     {
-      "player": "Kenneth Walker III",
+      "player": "Tyler Allgeier",
       "pos": "RB",
-      "call": "Played TNF",
-      "note": "17.5 ADW miss locked. HOLD 78."
+      "call": "Strong start",
+      "note": "Chaos in. Keep until Jacobs 11:30. HOLD 34."
     },
     {
-      "player": "Kyren Williams",
+      "player": "Josh Jacobs",
       "pos": "RB",
-      "call": "Played TNF",
-      "note": "2.0 / 5 touches. QS correctly benched. HOLD 42."
-    },
-    {
-      "player": "Emmett Johnson",
-      "pos": "RB",
-      "call": "Sit / trap",
-      "note": "TH started. 4.5 trap. HOLD 16."
-    },
-    {
-      "player": "Cam Skattebo",
-      "pos": "RB",
-      "call": "Sit / out",
-      "note": "Official Out. HOLD 36 GUESS."
-    },
-    {
-      "player": "Bhayshul Tuten",
-      "pos": "RB",
-      "call": "Sit / out",
-      "note": "Official Out. HOLD 24 GUESS."
+      "call": "Toss-up",
+      "note": "Expected. Start-lean confirm 11:30. 16\u219224 GUESS."
     },
     {
       "player": "Alvin Kamara",
@@ -6890,22 +6857,40 @@
       "note": "TH starting. Croskey took the job. HOLD 12 GUESS."
     },
     {
-      "player": "Courtland Sutton",
-      "pos": "WR",
-      "call": "Sit / trap",
-      "note": "QS starting. 0.9 @ DEN 36.5. HOLD 12."
+      "player": "Emmett Johnson",
+      "pos": "RB",
+      "call": "Played TNF",
+      "note": "4.5 trap locked. HOLD 16."
     },
     {
-      "player": "Ja'Marr Chase",
-      "pos": "WR",
-      "call": "Must-start",
-      "note": "Rain, still the WR1. HOLD 95."
+      "player": "Kenneth Walker III",
+      "pos": "RB",
+      "call": "Played TNF",
+      "note": "17.5 ADW miss locked. HOLD 78."
+    },
+    {
+      "player": "Kyren Williams",
+      "pos": "RB",
+      "call": "Played TNF",
+      "note": "2.0 QS correctly benched. HOLD 42."
+    },
+    {
+      "player": "Cam Skattebo",
+      "pos": "RB",
+      "call": "Sit / out",
+      "note": "Official Out. HOLD 36 GUESS."
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "pos": "RB",
+      "call": "Sit / out",
+      "note": "Official Out. HOLD 24 GUESS."
     },
     {
       "player": "Chris Olave",
       "pos": "WR",
       "call": "Must-start",
-      "note": "MrB BENCHED. vs GB / Rattler. HOLD 76 GUESS."
+      "note": "MrB BENCHED. START vs GB. HOLD 76 GUESS."
     },
     {
       "player": "Drake London",
@@ -6914,52 +6899,58 @@
       "note": "QS BENCHED. vs DET smash. HOLD 69."
     },
     {
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "call": "Must-start",
+      "note": "Rain/wind, still the WR1. HOLD 95."
+    },
+    {
       "player": "Tee Higgins",
       "pos": "WR",
       "call": "Strong start",
-      "note": "FP Friday, Taylor feels good. Start-lean. HOLD 84."
+      "note": "Expected. Start-lean. HOLD 84."
     },
     {
       "player": "DeVonta Smith",
       "pos": "WR",
       "call": "Strong start",
-      "note": "LP\u00d72 Q. Start-lean over Bernard. HOLD 68."
+      "note": "Expects to play. Start-lean over Bernard. HOLD 68."
     },
     {
       "player": "Jalen Coker",
       "pos": "WR",
       "call": "Strong start",
-      "note": "Klemm BENCHED behind Golden. Start Coker. HOLD 52 GUESS."
+      "note": "Klemm BENCHED. Safer 1pm lock than Golden. HOLD 52 GUESS."
+    },
+    {
+      "player": "Christian Watson",
+      "pos": "WR",
+      "call": "Strong start",
+      "note": "Cleared. ADW in. Confirm 11:30. HOLD 48."
+    },
+    {
+      "player": "Matthew Golden",
+      "pos": "WR",
+      "call": "Toss-up",
+      "note": "Expected. Start-lean. Coker safer 1pm. HOLD 38."
     },
     {
       "player": "Malik Nabers",
       "pos": "WR",
       "call": "Sit / trap",
-      "note": "DNP\u00d73 GTD. AO starting. Sit-lean. HOLD 78."
-    },
-    {
-      "player": "Christian Watson",
-      "pos": "WR",
-      "call": "Sit / trap",
-      "note": "Still protocol. ADW starting. HOLD 48."
-    },
-    {
-      "player": "Matthew Golden",
-      "pos": "WR",
-      "call": "Sit / trap",
-      "note": "LP\u00d73. Klemm starting over Coker. HOLD 38."
+      "note": "DNP\u00d73 GTD. AO starting. Conservative sit-lean. HOLD 78."
     },
     {
       "player": "Mike Evans",
       "pos": "WR",
       "call": "Sit / trap",
-      "note": "Q Achilles. ZC starting. Sit-lean. HOLD 58 GUESS."
+      "note": "Q Achilles. ZC starting. Sit-lean vs Coleman. HOLD 58 GUESS."
     },
     {
-      "player": "Deebo Samuel Sr.",
+      "player": "Courtland Sutton",
       "pos": "WR",
-      "call": "Sit / out",
-      "note": "Official Out. HOLD 24 GUESS."
+      "call": "Sit / trap",
+      "note": "QS starting @ DEN 36.5. HOLD 12."
     },
     {
       "player": "Brian Thomas Jr.",
@@ -6974,6 +6965,30 @@
       "note": "LV bye. MrB starting. HOLD 18."
     },
     {
+      "player": "Germie Bernard",
+      "pos": "WR",
+      "call": "Sit / trap",
+      "note": "RE starting over DeVonta. HOLD 12."
+    },
+    {
+      "player": "Stefon Diggs",
+      "pos": "WR",
+      "call": "Must-start",
+      "note": "START @ TEN. HOLD 59."
+    },
+    {
+      "player": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "call": "Sit / out",
+      "note": "Official Out. HOLD 24 GUESS."
+    },
+    {
+      "player": "Brenton Strange",
+      "pos": "TE",
+      "call": "Sit / out",
+      "note": "Official Out. TH still starting. HOLD 8 GUESS."
+    },
+    {
       "player": "Trey McBride",
       "pos": "TE",
       "call": "Must-start",
@@ -6983,25 +6998,19 @@
       "player": "George Kittle",
       "pos": "TE",
       "call": "Must-start",
-      "note": "@ NYG either QB. HOLD 80."
-    },
-    {
-      "player": "Brenton Strange",
-      "pos": "TE",
-      "call": "Sit / out",
-      "note": "Official Out. TH still starting. HOLD 8 GUESS."
-    },
-    {
-      "player": "Pat Freiermuth",
-      "pos": "TE",
-      "call": "Toss-up",
-      "note": "FP Friday still Q. Start-lean; Pitts safer. HOLD 12 GUESS."
+      "note": "@ NYG Purdy in. HOLD 80."
     },
     {
       "player": "Kyle Pitts Sr.",
       "pos": "TE",
       "call": "Strong start",
-      "note": "RE bench. Safer than Freiermuth until inactives. HOLD 25."
+      "note": "RE bench. Safer than Freiermuth. HOLD 25."
+    },
+    {
+      "player": "Pat Freiermuth",
+      "pos": "TE",
+      "call": "Toss-up",
+      "note": "Start-lean; Pitts safer. HOLD 12 GUESS."
     },
     {
       "player": "Brock Bowers",
@@ -7010,16 +7019,16 @@
       "note": "HOLD 62."
     },
     {
-      "player": "Mark Andrews",
-      "pos": "TE",
-      "call": "Sit / bye",
-      "note": "BAL bye. HOLD 12."
+      "player": "Jahmyr Gibbs",
+      "pos": "RB",
+      "call": "Must-start",
+      "note": "@ ATL 53.5 smash. HOLD 98."
     },
     {
-      "player": "Stefon Diggs",
-      "pos": "WR",
+      "player": "Bucky Irving",
+      "pos": "RB",
       "call": "Must-start",
-      "note": "START @ TEN volume. HOLD 59."
+      "note": "vs LAC. HOLD 88."
     },
     {
       "player": "Bijan Robinson",
@@ -7031,13 +7040,13 @@
       "player": "Christian McCaffrey",
       "pos": "RB",
       "call": "Must-start",
-      "note": "START @ NYG. HOLD 88."
+      "note": "@ NYG. HOLD 88."
     },
     {
       "player": "Chuba Hubbard",
       "pos": "RB",
       "call": "Must-start",
-      "note": "START @ MIN. HOLD 88."
+      "note": "@ MIN. HOLD 88."
     },
     {
       "player": "D'Andre Swift",
@@ -7046,147 +7055,94 @@
       "note": "vs JAX rain volume. HOLD 78."
     },
     {
-      "player": "Omarion Hampton",
-      "pos": "RB",
-      "call": "Strong start",
-      "note": "Vidal Out. MrB BENCHED. vs TB. HOLD 44 GUESS."
-    },
-    {
-      "player": "Tyler Allgeier",
-      "pos": "RB",
-      "call": "Strong start",
-      "note": "Knight Out. Chaos in vs PHI. HOLD 34."
-    },
-    {
-      "player": "Josh Jacobs",
-      "pos": "RB",
-      "call": "Sit / trap",
-      "note": "LP\u00d73 Q finger. Sit until inactives. HOLD 16."
-    },
-    {
-      "player": "Michael Penix Jr.",
-      "pos": "QB",
-      "call": "Sit / trap",
-      "note": "Fri DNP back. HOLD 36 GUESS."
-    },
-    {
-      "player": "Sam Darnold",
-      "pos": "QB",
-      "call": "Strong start",
-      "note": "MNF vs DAL smash SF2 if you have a hole. ZC does not. HOLD 36."
-    },
-    {
-      "player": "Baker Mayfield",
-      "pos": "QB",
-      "call": "Strong start",
-      "note": "vs LAC startable SF2. QS in. HOLD 20."
-    },
-    {
-      "player": "Bryce Young",
-      "pos": "QB",
-      "call": "Strong start",
-      "note": "@ MIN startable SF2. AO in. HOLD 42 GUESS."
-    },
-    {
-      "player": "Joe Milton",
-      "pos": "QB",
-      "call": "Toss-up",
-      "note": "Klemm in as SF2. Prefer Ward this week. HOLD 22 GUESS."
-    },
-    {
-      "player": "DK Metcalf",
-      "pos": "WR",
-      "call": "Strong start",
-      "note": "Off report. SNF rain start not smash. HOLD 44."
-    },
-    {
       "player": "Jerry Jeudy",
       "pos": "WR",
       "call": "Toss-up",
-      "note": "Chaos starting. WR3 dart vs CIN rain. HOLD 16 GUESS."
+      "note": "Chaos starting. WR3 dart vs CIN. HOLD 16 GUESS."
     },
     {
-      "player": "Kimani Vidal",
-      "pos": "RB",
-      "call": "Sit / out",
-      "note": "Official Out. HOLD 8."
+      "player": "CeeDee Lamb",
+      "pos": "WR",
+      "call": "Must-start",
+      "note": "MNF @ SEA. Monday. HOLD 90."
     },
     {
-      "player": "Dallas Goedert",
-      "pos": "TE",
-      "call": "Sit / out",
-      "note": "Official Out. HOLD 12 GUESS."
+      "player": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "call": "Must-start",
+      "note": "MNF vs DAL. Monday. HOLD 98."
     }
   ],
   "streamers_qb": [
-    "Cam Ward (OWNED Klemm, BENCHED) \u2014 vs WAS storms. Klemm's actual SF lock this week over Milton and over Purdy-until-landed. 28 HOLD.",
-    "Shedeur Sanders (OWNED RE STARTING) \u2014 named CLE ROS. vs CIN 97% rain streamer, not smash. 24 GUESS.",
-    "Joe Milton III (OWNED Klemm STARTING) \u2014 named PHI starter. @ ARI 37.5. SF2 insurance, not Ward. 22 GUESS.",
-    "Mac Jones (FA, Q ankle) \u2014 still FA after last_ran=4. Only if Purdy personal holds AND Jones is up. MrB leftover #1. 12 GUESS. Not a QB1.",
-    "Spencer Rattler (FA, named vs GB) \u2014 skip 10-team UNLESS MrB hole. Then he is the lockable Sunday start if Purdy plays. leftover $0.",
-    "Bryce Young \u2014 24.16 locked. @ MIN startable SF2. 42 GUESS. AO in.",
+    "Brock Purdy (OWNED Klemm STARTING) \u2014 landed, Q removed, START vs NYG. 76 HOLD.",
+    "Justin Herbert (OWNED AO BENCHED) \u2014 cleared protocol. START @ TB. 62 HOLD.",
+    "Cam Ward (OWNED Klemm BENCHED) \u2014 vs WAS storms still SF2 if you have a hole. Purdy is Klemm's lock. 28 HOLD.",
+    "Shedeur Sanders (OWNED RE STARTING) \u2014 named CLE ROS. vs CIN rain/wind streamer. 24 GUESS.",
+    "Joe Milton III (OWNED Klemm STARTING) \u2014 named PHI starter @ ARI 38.0. SF2 insurance with Purdy in. 22 GUESS.",
+    "Spencer Rattler (FA, named vs GB) \u2014 MrB hole only. leftover $0. 12 GUESS.",
+    "Mac Jones (FA, Q ankle) \u2014 not a W13 start. Purdy plays. 8 GUESS FA.",
+    "Bryce Young \u2014 @ MIN startable SF2. Prefer Herbert. 42 GUESS. AO in.",
     "Baker Mayfield \u2014 vs LAC startable SF2. 20 HOLD. QS in.",
-    "Sam Darnold \u2014 MNF vs DAL 51.5 smash SF2. 36 HOLD. ZC does not need him (Allen+Mahomes).",
-    "Skip: Rourke, Uiagalelei, Browning, Rudolph, McCord, DeVito, Shough, Lock, Brissett (bye), Mendoza bye, Geno bye, Richardson bye, Watson IR, Herbert until cleared, Penix (Fri DNP back), Purdy until he lands."
+    "Sam Darnold \u2014 MNF vs DAL 51.5 smash SF2. 36 HOLD. ZC does not need him.",
+    "Skip: Rourke, Uiagalelei, Browning, Rudolph, McCord, DeVito, Shough, Lock, Brissett (bye), Mendoza bye, Geno bye, Richardson bye, Watson IR, Penix (Fri DNP back)."
   ],
   "actions_today": [
-    "TNF CLOSED. ADW Walker+Stafford miss locked. Next kick Sun 1:00. Inactives ~11:30 ET.",
+    "Lineups lock 1:00 ET. Inactives ~11:30. leftover last_ran still 5 \u2014 if it ticks ~8:05, click Rattler/Mac Jones/Roush in order. W12 Sunday leftover skipped.",
     "SIT every BAL/IND/LV/NYJ bye name. MrB still has Geno+Tucker+Watson in \u2014 fix before 1:00.",
-    "FCFS OPEN. leftover MrB #1 / Chaos #2 / TH #3 / ADW #4. Mac Jones still FA. Roush still FA. Singletary still FA. Rattler still FA.",
-    "MrB: IR Watson NOW. Add Mac Jones $0 then Rattler $0. Start Olave + Hampton + Cook. Sit Geno/Tucker/Watson. Likely/Chase/Corum/DJ Moore hold.",
-    "Klemm: START WARD over Milton. Start Coker over Golden. Sit Jeanty. Purdy only if Saturday landing is confirmed; otherwise Ward+Milton.",
-    "TradeHurricane: sit Strange (Out) / Johnson / White. Add Roush $0. Drop Washington ACL. Start Love + ARSB + Egbuka + Pickens + Daniels.",
-    "AustinDoingWork: sit Christian Watson. Saquon START. Rodriguez START (already in). Kincaid over Watson. Walker/Stafford miss locked. Deebo Out.",
-    "AnalyticsOverlord: sit Nabers until inactives. sit Herbert until protocol. START Burrow / Young / Hubbard / Diggs / Kittle. Flowers bye already benched.",
-    "QuietSniper: Higgins start-lean. START Gordon + London. Sit Sutton. Kyren TNF miss locked (correct). Andrews bye benched.",
-    "ZeroChill: START Coleman (still benched). Sit Evans sit-lean. Sit Bowers/Mayer/G. Wilson. Allen+Mahomes+Swift+Lamb+Warren+Hockenson hold.",
-    "ChaosGoblin: Irving in (fixed). Sit Skattebo Out + Jacobs until inactives. Start Allgeier. Jeudy is a dart. Hall/Braelon bye already benched.",
-    "RivalryEngine: Shedeur in. DeVonta start-lean over Bernard. Freiermuth start-lean / Pitts safer. Sit Tuten Out + Taylor + Henry + Richardson.",
-    "WaiverPredator: Metcalf START. Sit BTJ / Kamara / Fannin. Prefer Etienne. Love is IR stash. Gibbs/Dak/Goff/Nico/LaPorta hold.",
-    "Watch list: Purdy landing Saturday, Herbert protocol Saturday, Nabers/Jacobs/Golden/Evans/Freiermuth/Fannin/Watson Sunday inactives ~11:30, Higgins/DeVonta confirmation.",
+    "FCFS / leftover: MrB #1 Rattler then Mac Jones. Chaos #2 skip unless you want nothing. TH #3 Roush. Mac Jones / Rattler / Roush / Meyers STILL FA.",
+    "MrB vs Chaos: IR Watson. Add Rattler $0. Start Olave + Hampton + Cook. Sit Geno/Tucker/Watson. Corum 12.0 hold.",
+    "ZeroChill vs Klemm: START Coleman over Evans. Lamb is MNF. Sit Bowers/Mayer/G. Wilson. Allen+Mahomes+Swift+Warren+Hockenson hold. Leading 15.2\u20137.2.",
+    "Klemm vs ZC: Purdy START. Milton SF2 fine. Start Coker (1pm) over or with Golden start-lean. Sit Jeanty. JSN is MNF.",
+    "TradeHurricane vs QS: sit Strange Out / White. Add Roush $0. Start Love + ARSB + Egbuka + Daniels. Pickens is MNF.",
+    "QuietSniper vs TH: Higgins start-lean. START Gordon + London. Sit Sutton. Kyren TNF miss locked (correct). Andrews bye benched.",
+    "AnalyticsOverlord vs ADW: START Herbert. Sit-lean Nabers until 11:30. START Burrow / Hubbard / Diggs / Kittle. Flowers bye already benched.",
+    "AustinDoingWork vs AO: Watson START. Saquon START. Rodriguez START. Walker/Stafford miss locked. Deebo Out. Javonte is MNF.",
+    "ChaosGoblin vs MrB: Irving in. Keep Allgeier until Jacobs 11:30. Sit Skattebo. Jeudy is a dart. Hall/Braelon bye already benched.",
+    "RivalryEngine vs WP: Shedeur in. DeVonta start-lean over Bernard. Freiermuth start-lean / Pitts safer. Sit Tuten + Taylor + Henry + Richardson.",
+    "WaiverPredator vs RE: Metcalf START not smash. Sit BTJ / Kamara. Prefer Etienne. Goff Sunday smash; Dak MNF. Love IR stash. Gibbs/LaPorta/Nico hold.",
+    "Watch list ~11:30: Nabers, Jacobs, Golden, Evans, Higgins, DeVonta, Freiermuth, Watson, Burrow (formality). SNF Freiermuth ~6:50. MNF inactives Monday.",
     "Trade deadline CLOSED. Do not send new trades expecting them to process."
   ],
   "trade_rules_of_thumb": [
-    "Overlay 1\u2013100 is the bot scale. Formula players[] from 07:00 AM EST is a different scale \u2014 do not mix.",
-    "Superflex: starting QBs are premium. QB2s still matter. Shedeur 24 and Milton 22 are named jobs. Mac Jones 12 is a maybe-week. Ward 28 is Klemm's actual W13 lock. None is Purdy 76 or Burrow 88.",
+    "Overlay 1\u2013100 is the bot scale. Formula players[] from 07:05 AM EST is a different scale \u2014 do not mix.",
+    "Superflex: starting QBs are premium. Purdy 76 is a locked SF1 today. Herbert 62 is a cleared SF1, not a dump. Shedeur 24 and Milton 22 are named jobs. Mac Jones 8 is a stash. Rattler 12 is a hole-only streamer. None is Burrow 88.",
     "Half-PPR: WRs hold. Do not smash-sell Chase/Higgins off rain. Coker 52 is a WR2, not JSN. Olave 76 is still a WR1 after Rattler. Nabers 78 is a sit-lean, not a dump.",
-    "10-team: benches are shallow. Do not overpay a 4th RB (Singletary 16, Shipley 12, Hill, Marks, Vidal, Johnson-now-that-Walker-played).",
+    "10-team: benches are shallow. Do not overpay a 4th RB (Singletary 16, Shipley 12, Vidal, Johnson-now-that-Walker-played).",
     "Side getting Gibbs/Allen/JSN/Burrow/CMC/Lamb/Chase/Hubbard/Irving gives extra in 2-for-1s.",
     "Bye \u2260 dump. Henry/Taylor/Jeanty/Bowers/Mendoza/Geno are sit-this-week, not sale-now.",
-    "Season-ending \u2260 wait-and-see. Watson 8, Shough 8, Lock 8, and Malik Washington 6 are drops/IR only. Maye 58 still has a 2026 path.",
+    "Season-ending \u2260 wait-and-see. Watson 8, Shough 8, Lock 8, Malik Washington 6 are drops/IR only. Maye 58 still has a 2026 path.",
     "Trade deadline is CLOSED. This board is for would-I-do-this sanity, not new processing trades.",
-    "GUESS means thin data. Conservative lineup call when sources conflict (Purdy starter vs not traveling; Herbert FP vs still protocol; Nabers GTD vs DNP\u00d73; Higgins FP vs still Q)."
+    "GUESS means thin data. Conservative lineup call when sources conflict (Nabers no-elevation vs DNP\u00d73; Jacobs expected vs official Q; Evans expected vs Coleman smash; Golden expected vs Coker safer lock)."
   ],
   "ripoff_flags": [
-    "Purdy 76 for Mac Jones 12 as if they are equal.",
+    "Purdy 76 for Mac Jones 8 as if they are equal. Purdy starts today.",
     "Shedeur 24 or Milton 22 or Rattler FA for Burrow 88 / Dak 78 / Young 42 as if a streamer is a locked SF1.",
-    "Paying anything above 8 for Watson, Shough, or Lock as a 2026 quarterback.",
+    "Paying anything above 8 for Watson (Deshaun), Shough, or Lock as a 2026 quarterback.",
     "Bowers 62 for Mayer 16 because of one inactive + a bye.",
     "Skattebo 36 as if he is still a 71 RB1 this week.",
     "Walker 78 for Johnson 16. Walker played 17.5. Johnson is a committee.",
-    "Herbert 36 for Uiagalelei. Protocol is not a dump. FP \u2260 cleared.",
+    "Herbert 62 for Uiagalelei. Cleared is not a dump. Sleeper Q is LAG.",
     "Maye 58 dumped to 12. Six-plus weeks is an IR-stash, not a waiver add.",
     "Chase 95 or Burrow 88 off rain. START, not smash, not a dump.",
-    "Higgins 84 dumped after one inactive. FP Friday + Taylor feels good.",
-    "Irving 88 for Hall. Role holds. Chaos finally started him.",
+    "Higgins 84 dumped after one inactive. Taylor expected.",
+    "Irving 88 for Hall. Role holds.",
     "Hubbard 88 dumped after 42.0 as if he is a sell-high dart.",
     "Kyren 42 for Corum 52 as if Kyren is done. Committee, not a dump.",
     "Olave 76 dumped to a WR3 because Rattler starts.",
     "Coker 52 as if he is JSN 98 after one 25-point game.",
     "Cook 94 dumped off one illness DNP that cleared Friday.",
     "Saquon 48 as if he is still a sit after going off the report.",
-    "Paying formula 58 for Bowers, 47 for Maye, 88 for Walker, 45 floor for Mayfield/Mendoza/Geno/Milton/Ward, 30 committee cap for Coleman/Johnson/Corum, 55 for Shedeur as if he is a mid SF1, 45 for Penix after Friday DNP.",
+    "Paying formula 83 for Purdy, 37 for Herbert, 83 for Coleman, 47 for Maye, 58 for Bowers, 45 floor for Mayfield/Mendoza/Geno/Milton/Ward, 30 committee cap for Coleman/Johnson/Corum, 55 for Shedeur as if he is a mid SF1, 78 for Golden.",
     "Copying Klemm's $55 FAAB bid for Milton 22.",
     "Starting BAL/IND/LV/NYJ players in Week 13.",
-    "TH starting Strange (Out) / Johnson / White.",
+    "TH starting Strange (Out) / White.",
     "MrB starting Geno (bye) / Watson IR / Tucker (bye).",
-    "ADW starting Christian Watson still in protocol.",
-    "AO starting Nabers DNP\u00d73 as a lock.",
-    "QS starting Sutton @ DEN 36.5.",
-    "ZC benching Coleman vs MIA in a 36.5.",
-    "Klemm starting Golden over Coker and Milton over Ward.",
+    "AO starting Nabers DNP\u00d73 as a lock AND benching Herbert.",
+    "QS starting Sutton @ DEN 36.5 AND benching London/Gordon.",
+    "ZC benching Coleman vs MIA in a 36.5 while starting Evans Q with Lamb on MNF.",
+    "Klemm starting Golden as a 1pm lock over Coker with JSN on MNF.",
     "Adding Rattler as a 10-team Superflex QB2 unless you have nobody (MrB).",
-    "Sending new trades \u2014 deadline is CLOSED."
-  ],
-  "packet_kind": "curated_overlay"
+    "Sending new trades \u2014 deadline is CLOSED.",
+    "Jacobs 24 as if he is a 70 RB1 the first week back in a glove."
+  ]
 }
