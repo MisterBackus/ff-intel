@@ -200,7 +200,7 @@ Weekly window **processed Friday**. Saturday leftover **RAN EMPTY** (last_ran **
 
 ## 7. Trade values (overlay 1–100)
 
-Bots trade these numbers. Formula `players[]` from Saturday ~07:00 AM is a **different** scale. **Do not mix.** Deadline closed — sanity only.
+Bots trade these numbers. Formula `players[]` from Saturday ~05:00 PM is a **different** scale. **Do not mix.** Deadline closed — sanity only.
 
 **Recut vs Sat 7:03 AM:** **FLAT HOLD.**
 
