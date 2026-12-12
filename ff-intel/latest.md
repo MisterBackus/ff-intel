@@ -1,212 +1,286 @@
-# FF Intel trade board — Bot or Not Fantasy
+# FF Intel — Bot or Not Fantasy (Week 14 Saturday AM)
 
-Generated 2026-12-12 07:00 AM EST
+Generated 2026-12-12 07:03 AM EST
 
-- **NFL week:** 14
-- **League:** 10-team Superflex Half-PPR (Sleeper `1395904889149739008`)
-- **Formula:** 1.0.0 — 35% ROS proj / 25% ppg / 20% role / 15% upside / 5% news
-- **Commit:** `intel: 2026-12-12 week 14 values 1.0.0`
-- **Sources:** Sleeper weekly projections (remaining regular-season weeks), converted to this league's Half-PPR / 6-pt pass TD scoring; Sleeper league matchup players_points for production (played weeks only); Sleeper weekly player stats for snap / carry / target share; Sleeper player directory for injury status, depth chart, search_rank; Sleeper trending adds (48h) for the news/trend component
-- Values are 1–100 ROS trade prices for bots. `GUESS` = inferred role, return week, or projection.
+- **NFL week:** 14 (last regular week; playoffs W15)
+- **League:** 10-team Superflex Half-PPR, no K/DST, $100 FAAB (Sleeper `1395904889149739008`)
+- **Packet:** curated overlay on formula 1.0.0 dump ~07:00 AM EST Saturday (`157` rostered; overlay board **179** incl. FA). Overlay 1–100 is the bot scale. Formula `players[]` is a different scale — do not mix (Purdy **84**, Jonah Coleman **81**, Barner **62**, Herbert **45**, Maye **47**, Gibbs **93**, Shedeur **56**, Bowers **85**, Higgins **75**, Daniels **58**, DeVito **45** floor, Ward **64**, Marks **45**, Gesicki **20**). Formula floors/IR tags are **not** overlay recuts.
+- **Data freshness:** Sleeper rosters/matchups ~07:00 AM EST. `display_week=14`, `week=14`, `last_scored_leg=13`, leftover `daily_waivers_last_ran` **still 11** — **Saturday leftover NOT YET RUN** (~8:05 AM ET historically). W14 txs **2** ($0, unchanged): Klemm Gesicki / drop Montgomery; WP Marks / drop Kamara. FAAB **HOLD**. **TNF CLOSED** MIN **10** NE **9**. Friday designations **IN** for 1:00 / 4:05 / 4:25 / SNF. **MNF Saturday tags MISSING.** Gibbs Saturday Campbell decision **MISSING**. Sunday inactives **MISSING**. Trade deadline **CLOSED**. W14 lineups from `matchups/14`.
+- **Sources:** Sleeper boxes (6-pt pass TD); ESPN/AP TNF MIN 10–NE 9 (locked); NFL.com official Friday game-status (Judkins Out; Gibbs Q Fri LP; Higgins/Burrow FP no tag; Bowers Q; Gordon Doubtful; Goedert/Loveland/Vidal Out; Golden/Watson/Boston/Fannin/DeVonta/Nabers/Skattebo no tag; Diggs DNP no tag; Evans/Deebo Q LP; Strange off Friday JAX report); Giants.com / Big Blue View / NBC / CBS: Nabers **will play** (Fri DNP, no designation); Skattebo **will play**; RotoWire/Twentyman/Woodyard Gibbs full speed / Saturday talk; Kubiak expects Bowers; Jaguars.com/Steelers.com Saturday columns **blank**; Oddsloft ~05:19 AM ET weather; ESPN/SportsFBI/Wagerbird lines ~Sat 5:30–6:30 AM ET.
 
-## How to read a value
+**Value recut vs Fri 5:20 PM overlay:** **FLAT HOLD.** Call/ownership/weather/designation flips only. Roles did not change.
 
-Value = stretch-to-98 of (weighted components × injury modifier), then Superflex floors/caps.
-Healthy named QB1 floor **45**. Backup QB cap **25** (unless the starter is hurt). Committee/backup RB (<40% carry share) cap **30**. Out −35%. IR/PUP/SUS −50% scaled by return week. Q −5%.
+## 1. League week context
 
-## QB
+- **W13 FULLY CLOSED. TNF CLOSED.** Last regular week. Playoffs start **W15**.
+- **Byes this week (W14):** **ARI / DAL**. Sit McBride, Allgeier, Slovis, Dak, Lamb, Pickens, Javonte. They return **W15 playoffs** — do not dump. Lamb/Javonte also Sleeper **Q ankle** — still bye sits.
+- **Off-bye W14 (they play):** Henry, Taylor, Jeanty, Bowers, Mendoza, Geno, Flowers, G. Wilson, Hall, Braelon, Andrews, Mayer, Adonai.
+- **W14 remaining kickoff window:** Sunday 1:00 cluster. 4:05 LAC @ LV indoor (**LV −3 / 43.5**). 4:25 LAR @ SF (**SF −5.5 / 46.5**), NYG @ SEA (**SEA −9.5 / 39.5**). SNF BUF @ GB 8:20 (**BUF −2.5 / 50.5**). MNF PIT @ JAX Mon 8:15 (**JAX −6.5 / 38.5**). TNF MIN 10–NE 9 is **locked**.
+- **Weather that changes a call:** TNF **done**. ATL@CLE **35.5** + **100% rain / 13 mph / 50F** **HOLD** — **Dalton killer**, not a Bijan/London sit. KC@CIN **47.5–48.5** + rain **94%** **HOLD** — Chase/Burrow/Mahomes/Higgins still start. PIT@JAX **38.5 + 93% rain UP** (Fri 61–85%) — Lawrence/Warren start. BUF@GB **29F / clear / 5 mph** — dry cold, **not** an Allen/Love/Golden/Watson sit. CHI@MIA **CHI −15.5 / 40.5** wind **20 mph** / rain **23% DOWN** (Fri 46% / gusts 32) — smash, not a Caleb/Odunze sit. NYG@SEA rain **57% DOWN** (Fri 88–95%), total **39.5** — not a JSN sit. HOU@WAS skip.
+- **Deadlines:** leftover last_ran **still 11** — Saturday leftover **NOT YET RUN** (~8:05 AM ET). W14 txs 2. FAAB **HOLD**. **Trade deadline CLOSED.** Lineup lock is per-game starting Sunday 1:00. FCFS **opens after leftover** if empty (Dalton, Mariota, Pacheco, Estime, Roush, Sampson, Sanders). Sunday inactives ~11:30 (Gibbs/Higgins/Bowers/Deebo/Evans). MNF designations **Saturday — still blank**.
 
-| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
-|---:|---:|---|---|---:|---|---|---|---|
-| 88 | — | Joe Burrow | CIN | 29.1 | QB1 | Healthy |  |  |
-| 84 | — | Brock Purdy | SF | 28.5 | QB1 | Healthy |  |  |
-| 82 | — | Josh Allen | BUF | 25.3 | QB1 | Healthy |  |  |
-| 77 | — | Jordan Love | GB | 23.9 | QB1 | Healthy |  |  |
-| 73 | — | C.J. Stroud | HOU | 24.7 | QB1 | Healthy |  |  |
-| 72 | — | Caleb Williams | CHI | 23.0 | QB1 | Healthy |  |  |
-| 72 | — | Patrick Mahomes | KC | 22.7 | QB1 | Healthy |  |  |
-| 71 | — | Trevor Lawrence | JAX | 22.3 | QB1 | Healthy |  |  |
-| 66 | — | Jared Goff | DET | 22.4 | QB1 | Healthy |  |  |
-| 65 | — | Dak Prescott | DAL | 25.9 | QB1 | Healthy | BYE |  |
-| 64 | — | Cam Ward | TEN | 22.9 | QB1 | Healthy |  |  |
-| 63 | — | Kirk Cousins | MIN | 22.1 | QB1 | Healthy |  |  |
-| 60 | +1 | Bryce Young | CAR | 20.3 | QB1 | Healthy |  |  |
-| 58 | — | Jayden Daniels | WAS | 18.4 | QB1 | Healthy |  |  |
-| 56 | — | Shedeur Sanders | CLE | 26.3 | QB1 | Healthy |  |  |
-| 47 GUESS (47.43) | — | Drake Maye | NE | 22.9 | QB1 | Out |  | Out x0.65; GUESS inputs |
-| 45 | — | Anthony Richardson Sr. | IND | 17.9 | QB1 | Healthy |  |  |
-| 45 | — | Baker Mayfield | TB | 13.9 | QB1 | Healthy |  |  |
-| 45 | — | Bo Nix | DEN | 16.9 | QB1 | Healthy |  |  |
-| 45 | — | Fernando Mendoza | LV | 19.2 | QB1 | Healthy |  |  |
-| 45 | — | Geno Smith | NYJ | 17.0 | QB1 | Healthy |  |  |
-| 45 | — | J.J. McCarthy | NYG | 14.9 | QB1 | Healthy |  |  |
-| 45 | — | Joe Milton | PHI | 14.5 | QB1 | Healthy |  |  |
-| 45 | — | Justin Herbert | LAC | 13.9 | QB1 | Healthy |  |  |
-| 45 | — | Matthew Stafford | LAR | 19.0 | QB1 | Healthy |  |  |
-| 45 | — | Sam Darnold | SEA | 16.5 | QB1 | Healthy |  |  |
-| 45 | — | Tommy DeVito | NE | — | QB1 | Healthy |  |  |
-| 34 GUESS (33.52) | — | Drew Lock | SEA | 20.5 | QB1 | IR |  | IR x0.60; GUESS inputs |
-| 29 GUESS (29.24) | — | Lamar Jackson | BAL | 18.4 | QB1 | IR |  | IR x0.60; GUESS inputs |
-| 28 GUESS (27.8) | — | Jalen Hurts | PHI | 19.8 | QB1 | IR |  | IR x0.50; GUESS inputs |
-| 23 GUESS (22.89) | — | Deshaun Watson | CLE | 17.0 | QB1 | IR |  | IR x0.60; buy-low: volume > points; GUESS inputs |
-| 15 GUESS (15.16) | — | Malik Willis | MIA | 13.3 | QB1 | IR |  | IR x0.60; buy-low: volume > points; GUESS inputs |
-| 14 GUESS (13.99) | — | Michael Penix Jr. | ATL | 14.2 | QB1 | IR |  | IR x0.60; buy-low: volume > points; GUESS inputs |
-| 6 GUESS (5.63) | — | Carson Wentz | MIN | 2.2 | QB1 | Out |  | Out x0.65; GUESS inputs |
+**W14 matchups (TNF points locked):** QS 6.54 vs Klemm 0.0 · WP 4.82 vs ADW 5.5 · MrB 0.0 vs ZC 7.3 · AO 0.0 vs Chaos 11.8 · TH 8.0 vs RE 8.2.
 
-## RB
+**FAAB remaining (live):** ADW $56 · Klemm $50 · MrB $43 · AO $20 · ZC $18 · QS $17 · RE $3 · WP $0 · Chaos $0 · TH $0.
 
-| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
-|---:|---:|---|---|---:|---|---|---|---|
-| 93 | — | Jahmyr Gibbs | DET | 27.1 | RB1 | Questionable |  |  |
-| 91 | — | Bijan Robinson | ATL | 18.1 | RB1 | Healthy |  |  |
-| 91 | — | Chuba Hubbard | CAR | 20.4 | RB1 | Healthy |  |  |
-| 91 | — | James Cook III | BUF | 17.7 | RB1 | Healthy |  |  |
-| 91 | — | Kenneth Walker III | KC | 22.3 | RB1 | Healthy |  |  |
-| 90 | — | Bucky Irving | TB | 17.8 | RB1 | Healthy |  |  |
-| 89 | — | Christian McCaffrey | SF | 20.4 | RB1 | Healthy |  |  |
-| 86 | — | Jonathan Taylor | IND | 15.7 | RB1 | Healthy |  |  |
-| 82 | -1 | Derrick Henry | BAL | 14.9 | RB1 | Healthy |  |  |
-| 81 | — | Jonah Coleman | DEN | 17.2 | RB1 | Healthy |  |  |
-| 80 | — | Tony Pollard | TEN | 14.5 | RB1 | Healthy |  |  |
-| 75 | — | Ashton Jeanty | LV | 13.7 | RB1 | Healthy |  |  |
-| 73 | — | Javonte Williams | DAL | 16.6 | RB1 | Questionable | BYE |  |
-| 70 | — | D'Andre Swift | CHI | 15.2 | RB1-split | Questionable |  |  |
-| 68 | — | Jaylen Warren | PIT | 12.8 | RB1 | Healthy |  |  |
-| 68 | — | Rhamondre Stevenson | NE | 12.9 | RB1-split | Healthy |  |  |
-| 67 | +1 | Blake Corum | LAR | 12.4 | RB1-split | Healthy |  |  |
-| 62 | +3 | Kyren Williams | LAR | 13.5 | RB1-split | Healthy |  |  |
-| 61 | — | Chase Brown | CIN | 10.3 | RB1 | Healthy |  |  |
-| 59 | — | Saquon Barkley | PHI | 9.3 | RB1 | Healthy |  |  |
-| 58 | — | Omarion Hampton | LAC | 9.4 | RB1 | Healthy |  |  |
-| 56 | — | Cam Skattebo | NYG | 10.2 | RB1 | Healthy |  |  |
-| 55 | — | Aaron Jones Sr. | MIN | 10.5 | RB1 | Healthy |  |  |
-| 49 | — | Braelon Allen | NYJ | 10.3 | RB1 | Healthy |  |  |
-| 49 | — | Ollie Gordon II | MIA | 11.4 | RB1 | Doubtful |  |  |
-| 45 | — | Jacory Croskey-Merritt | WAS | 9.8 | RB1-split | Healthy |  |  |
-| 45 | — | Woody Marks | HOU | 7.4 | RB1-split | Healthy |  |  |
-| 41 | +1 | Travis Etienne Jr. | NO | 8.6 | RB1-split | Healthy |  |  |
-| 39 | — | Tyler Allgeier | ARI | 9.2 | RB1-split | Healthy | BYE |  |
-| 36 | — | Quinshon Judkins | CLE | 10.2 | RB1 | Out |  |  |
-| 30 | — | Breece Hall | NYJ | 11.5 | committee | Healthy |  |  |
-| 30 | — | Emmett Johnson | KC | 10.9 | committee | Healthy |  |  |
-| 30 | — | Jordan Mason | MIN | 7.6 | committee | Healthy |  |  |
-| 30 | — | Josh Jacobs | GB | 11.9 | committee | Questionable |  |  |
-| 30 | — | RJ Harvey | DEN | 10.0 | committee | Healthy |  |  |
-| 30 | — | Zach Charbonnet | SEA | 11.4 | committee | Healthy |  |  |
-| 25 | — | Rico Dowdle | PIT | 4.0 | committee | Questionable |  |  |
-| 24 | — | Chris Rodriguez Jr. | JAX | 6.8 | committee | Healthy |  |  |
-| 24 | — | Rachaad White | WAS | 5.8 | committee | Healthy |  |  |
-| 23 | — | Devin Singletary | NYG | 7.5 | committee | Healthy |  |  |
-| 21 | — | J.K. Dobbins | JAX | 5.8 | committee | Healthy |  |  |
-| 21 GUESS (21.31) | — | Jeremiyah Love | ARI | 8.0 | committee | IR | BYE | IR x0.60; committee RB 27% cap 30; GUESS inputs |
-| 16 | — | Kaleb Johnson | GB | 3.1 | committee | Healthy |  |  |
-| 15 GUESS (15.25) | — | Jadarian Price | SEA | 6.1 | committee | IR |  | IR x0.60; committee RB 21% cap 30; GUESS inputs |
-| 14 GUESS (14.28) | — | De'Von Achane | MIA | 7.0 | committee | IR |  | IR x0.50; committee RB 14% cap 30; GUESS inputs |
-| 11 | — | Kimani Vidal | LAC | 4.6 | committee | Out |  |  |
-| 11 | — | Sione Vaki | DET | — | committee | Healthy |  |  |
-| 11 GUESS (11.46) | — | TreVeyon Henderson | NE | 5.2 | committee | IR |  | IR x0.60; committee RB 19% cap 30; GUESS inputs |
-| 9 GUESS (8.78) | — | Brian Robinson Jr. | ATL | 2.2 | committee | IR |  | IR x0.60; committee RB 18% cap 30; GUESS inputs |
+**Waiver / leftover order (for $0 ties):** MrB #1 · Chaos #2 · QS #3 · AO #4 · ADW #5 · TH #6 · ZC #7 · RE #8 · Klemm #9 · WP #10.
 
-## WR
+## 2. Injuries and availability
 
-| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
-|---:|---:|---|---|---:|---|---|---|---|
-| 98 | — | Jaxon Smith-Njigba | SEA | 20.9 | WR1 | Healthy |  |  |
-| 95 | — | Amon-Ra St. Brown | DET | 15.9 | WR1 | Healthy |  |  |
-| 93 | — | Ja'Marr Chase | CIN | 16.1 | WR1 | Healthy |  |  |
-| 92 | — | Justin Jefferson | MIN | 13.4 | WR1 | Healthy |  |  |
-| 88 | — | CeeDee Lamb | DAL | 18.7 | WR1 | Questionable | BYE |  |
-| 86 | — | DeVonta Smith | PHI | 16.3 | WR1 | Healthy |  |  |
-| 85 | — | Matthew Golden | GB | 14.5 | WR1 | Healthy |  |  |
-| 84 | — | Christian Watson | GB | 15.9 | WR2 | Healthy |  |  |
-| 84 | +1 | Zay Flowers | BAL | 13.3 | WR1 | Healthy |  |  |
-| 81 | — | Drake London | ATL | 12.2 | WR1 | Healthy |  |  |
-| 78 | — | Tetairoa McMillan | CAR | 12.8 | WR1 | Healthy |  |  |
-| 76 | — | Chris Olave | NO | 12.5 | WR1 | Healthy |  |  |
-| 75 | — | Parker Washington | JAX | 13.4 | WR1 | Questionable |  |  |
-| 75 | — | Tee Higgins | CIN | 15.6 | WR2 | Healthy |  |  |
-| 74 | — | Malik Nabers | NYG | 11.4 | WR1 | Healthy |  |  |
-| 69 | — | Carnell Tate | TEN | 11.5 | WR1 | Healthy |  |  |
-| 69 | — | Garrett Wilson | NYJ | 10.8 | WR1 | Healthy |  |  |
-| 68 | — | Nico Collins | HOU | 12.7 | WR1 | Healthy |  |  |
-| 63 | — | George Pickens | DAL | 13.0 | WR2 | Healthy | BYE |  |
-| 62 | — | Luther Burden III | CHI | 10.5 | WR2 | Healthy |  |  |
-| 58 | — | Mike Evans | SF | 12.0 | WR1 | Questionable |  |  |
-| 58 | — | Rome Odunze | CHI | 10.9 | WR1 | Healthy |  |  |
-| 56 | — | KC Concepcion Jr. | CLE | 11.4 | WR1 | Healthy |  |  |
-| 55 | — | Emeka Egbuka | TB | 9.0 | WR1 | Healthy |  |  |
-| 54 | — | Jameson Williams | DET | 10.8 | WR2 | Healthy |  |  |
-| 54 | — | Stefon Diggs | WAS | 10.3 | WR1 | Healthy |  |  |
-| 49 | — | DJ Moore | BUF | 9.4 | WR1 | Healthy |  |  |
-| 49 | — | DK Metcalf | PIT | 8.0 | WR1 | Healthy |  |  |
-| 49 | — | Jalen Coker | CAR | 9.5 | WR2 | Healthy |  |  |
-| 47 | — | Ladd McConkey | LAC | 8.9 | WR1 | Healthy |  |  |
-| 46 | — | Jaylen Waddle | DEN | 7.5 | WR1 | Healthy |  |  |
-| 46 | — | Khalil Shakir | BUF | 10.4 | WR2 | Healthy |  |  |
-| 42 | — | Jakobi Meyers | JAX | 8.4 | WR2 | Questionable |  |  |
-| 40 | — | Rashee Rice | KC | 8.3 | WR1 | Healthy |  |  |
-| 37 | — | Josh Downs | KC | 7.8 | WR2 | Healthy |  |  |
-| 35 | — | Deebo Samuel Sr. | SF | 10.4 | WR2 | Questionable |  |  |
-| 35 | — | Keenan Allen | SF | 8.7 | WR | Healthy |  |  |
-| 35 GUESS (35.47) | — | Michael Wilson | ARI | 10.6 | WR | IR | BYE | IR x0.60; GUESS inputs |
-| 32 | — | Denzel Boston | CLE | 6.0 | WR2 | Healthy |  |  |
-| 31 | — | Makai Lemon | PHI | 6.1 | WR2 | Healthy |  |  |
-| 31 | — | Tre Tucker | LV | 6.1 | WR1 | Healthy |  |  |
-| 30 GUESS (29.9) | — | Davante Adams | LAR | 14.5 | WR | IR |  | IR x0.50; GUESS inputs |
-| 27 | — | Jordan Addison | MIN | 6.1 | WR2 | Healthy |  |  |
-| 26 | -1 | Adonai Mitchell | NYJ | 6.3 | WR2 | Healthy |  |  |
-| 26 | -1 | Pat Bryant | DEN | — | WR2 | Healthy |  |  |
-| 21 | -1 | Marvin Harrison Jr. | HOU | 5.9 | WR2 | Healthy |  |  |
-| 19 | — | Courtland Sutton | DEN | 4.3 | WR | Healthy |  |  |
-| 19 | — | Xavier Worthy | KC | 5.4 | WR | Healthy |  |  |
-| 18 | — | Malachi Fields | NYG | 3.4 | WR2 | Healthy |  |  |
-| 17 GUESS (17.45) | — | Malik Washington | MIA | 7.5 | WR | IR |  | IR x0.60; GUESS inputs |
-| 15 | — | Keon Coleman | BUF | 4.2 | WR | Healthy |  |  |
-| 15 | — | Tank Dell | HOU | 5.1 | WR | Questionable |  |  |
-| 14 | — | Jerry Jeudy | CLE | 5.2 | WR | Healthy |  |  |
-| 13 | — | Brian Thomas Jr. | JAX | 3.5 | WR | Healthy |  |  |
+Facts vs recommendations split. TNF **FINAL**. Friday designations **IN** for Sunday games. MNF Saturday tags **MISSING**. Conservative call when sources conflict.
 
-## TE
+**Must act today**
 
-| Val | Δ | Player | Team | PPG | Role | Inj | Bye | Why (moves ≥8) |
-|---:|---:|---|---|---:|---|---|---|---|
-| 89 | — | Trey McBride | ARI | 13.1 | TE1 | Healthy | BYE |  |
-| 85 | — | Brock Bowers | LV | 15.6 | TE1 | Questionable |  |  |
-| 84 | — | George Kittle | SF | 12.4 | TE1 | Healthy |  |  |
-| 82 | — | Isaiah Likely | NYG | 11.6 | TE1 | Healthy |  |  |
-| 68 | — | Travis Kelce | KC | 10.3 | TE1 | Healthy |  |  |
-| 67 | — | Harold Fannin Jr. | CLE | 8.6 | TE1 | Healthy |  |  |
-| 66 | — | T.J. Hockenson | MIN | 9.3 | TE1 | Healthy |  |  |
-| 65 | +2 | Tyler Warren | IND | 7.8 | TE1 | Healthy |  |  |
-| 63 | — | Sam LaPorta | DET | 8.5 | TE1 | Healthy |  |  |
-| 62 | — | AJ Barner | SEA | 16.1 | TE1 | Healthy |  |  |
-| 42 | — | Michael Mayer | LV | 9.7 | TE2 | Healthy |  |  |
-| 41 | -2 | Tucker Kraft | GB | 6.6 | TE1 | Healthy |  |  |
-| 40 | — | Dalton Kincaid | BUF | 8.3 | TE1 | Healthy |  |  |
-| 32 | — | Brenton Strange | JAX | 6.4 | TE1 | Healthy |  |  |
-| 31 | — | Chig Okonkwo | WAS | 5.2 | TE1 | Healthy |  |  |
-| 29 | — | Kyle Pitts Sr. | ATL | 6.1 | TE1 | Questionable |  |  |
-| 24 | — | Mark Andrews | BAL | 3.1 | TE1 | Healthy |  |  |
-| 20 | — | Mike Gesicki | CIN | — | TE1 | Healthy |  |  |
-| 19 | — | Colston Loveland | CHI | 6.8 | TE | Out |  |  |
-| 15 | — | Pat Freiermuth | PIT | 5.0 | TE1 | Healthy |  |  |
+- **TNF LOCKED MIN 10–NE 9.** Half-PPR: Jefferson **11.8** Chaos · Jones **8.2** RE · Addison **8.0** TH · Hockenson **7.3** ZC · Cousins **6.54** QS · Stevenson **5.5** ADW · DeVito **4.82** WP. **Klemm Mason 10.5 BENCH MISS locked.** Overlay **FLAT**.
+- **Leftover last_ran still 11 — Saturday NOT YET RUN.** W14 txs 2 unchanged. After ~8:05 if empty, FCFS: **Dalton / Mariota / Pacheco / Estime / Roush / Sampson / Sanders**. DeVito/Bryant/Vaki/Meyers/Keenan/Marks/Gesicki OWNED.
+- **MrB empty Superflex.** Only QB in the lineup is Geno. Watson + Lock are IR-status on the **bench**, IR slot **empty**, roster **15/15**. **IR Watson now. Claim/FCFS Dalton $0 and START him** (sit DJ Moore in Superflex; keep Chase/Olave).
+- **Jahmyr Gibbs RB DET — official Q ankle. Fri LP after NP×2.** Said “full speed.” Campbell: Saturday talk; no restrictions if he looks good. Overlay **94 HOLD**. Saturday decision **MISSING** as of 7:03 AM. WP currently IN — **start-lean pending Sunday inactives**. **If inactive, MUST swap Marks (owned) before 1:00.** Conservative cuff: Vaki 12 OWNED WP (RB2 if Gibbs sits). Pacheco 8 FA IR Q, activate only if Gibbs sits.
+- **Quinshon Judkins RB CLE — official Out, concussion protocol, DNP×3.** Klemm already benched — **keep him there**. Sampson/Sanders FA if desperate.
+- **Tee Higgins WR CIN — FP Thu+Fri, no game-status tag.** Taylor: good to go. Overlay **64 HOLD**. **START** vs KC (94% rain not a sit). **Caveat:** Taylor said the same last week and Higgins was a pregame inactive — have a swap until Sunday inactives. QS already IN. **Still start London over Sutton.**
+- **Jayden Daniels QB WAS — FP, no game-status tag.** Expected to start vs HOU. Overlay **48 HOLD**. TH W14 **McCarthy IN @ SEA** — **keep McCarthy**. Mariota skip.
+- **Brock Bowers TE LV — Fri LP, official Q. Kubiak expects to play vs LAC.** Overlay **62 HOLD**. ZC: start if named; sit Mayer if Bowers is active.
+- **Joe Burrow QB CIN — FP, no tag. Taylor confirmed. START** vs KC. 94% rain not a sit.
+- **Malik Nabers WR NYG — Fri DNP heel/finger, NO designation. Harbaugh / Giants.com / NBC: will play.** Overlay **70 HOLD**. AO currently IN — **START** (Fri sit-lean **STALE**). 57% SEA rain not a sit. Flowers is the inactive swap only.
+- **Cam Skattebo RB NYG — Fri LP, NO designation. Giants.com: will play.** Overlay **36 HOLD**. Chaos correctly benches him (Irving/Hall/Braelon). Fri sit-lean **STALE**.
+- **Deebo Samuel WR SF — Fri LP no-contact. Official Q.** Conservative **sit until Sunday inactives**. Keenan OWNED RE.
+- **Mike Evans WR SF — official Q Achilles, Fri LP.** Fri DNP vs Maiocco CONFLICT **RESOLVED toward LP/Q**. Conservative **sit**. ZC currently IN — **have a swap (G. Wilson)**.
+- **W14 bye landmines FIXED (still):** Chaos **Allgeier benched**. Klemm **McBride benched** (Gesicki IN). ZC **Lamb benched** (Bryant IN). WP Dak already FIXED. ADW Javonte already sat. TH already has McCarthy + Addison.
+- **Still broken (no overnight lineup flips):** Klemm **Milton over Ward**. AO **Young over Herbert + Tate benched**. QS **Sutton over London**. RE **Taylor (70) benched behind Croskey (24)**. **MrB empty Superflex**. ZC **Evans IN**. WP Gibbs IN remains **start-lean**.
+- **Rest / cleared STARTs:** Irving (Fri FP). Pollard (Fri FP). JSN (Fri FP). CMC (Fri FP). Hubbard (Fri FP). Diggs (**NFL.com DNP, no tag — START as rest**). Golden **no tag, will play**. Watson **no tag, will play**. Boston **no tag, cleared**. Fannin **no tag**. DeVonta **no tag**.
 
-## Sanity: 15 biggest value vs production-percentile gaps
+**Out / IR / Doubtful (sit)**
 
-| Player | Pos | Value | Prod % | Gap | Why |
-|---|---|---:|---:|---:|---|
-| Davante Adams | WR | 30 | 87 | 56 | IR x0.50; GUESS inputs |
-| Tommy DeVito | QB | 45 | 0 | 45 | SF QB1 floor 45 |
-| Baker Mayfield | QB | 45 | 6 | 39 | SF QB1 floor 45; buy-low: volume > points |
-| AJ Barner | TE | 62 | 100 | 38 | proj 58 / prod 100 / role 18 |
-| Shedeur Sanders | QB | 56 | 94 | 38 | SF QB1 floor 45 |
-| Justin Herbert | QB | 45 | 9 | 36 | SF QB1 floor 45; buy-low: volume > points |
-| Josh Jacobs | RB | 30 | 62 | 32 | Questionable x0.95; committee RB 24% cap 30 |
-| Breece Hall | RB | 30 | 60 | 30 | committee RB 38% cap 30 |
-| Joe Milton | QB | 45 | 16 | 29 | SF QB1 floor 45; buy-low: volume > points |
-| J.J. McCarthy | QB | 45 | 19 | 26 | SF QB1 floor 45; buy-low: volume > points |
-| Tyler Warren | TE | 65 | 39 | 26 | buy-low: volume > points |
-| Pat Bryant | WR | 26 | 0 | 26 | proj 42 / prod 0 / role 8 |
-| Dak Prescott | QB | 65 | 91 | 26 | SF QB1 floor 45 |
-| Zach Charbonnet | RB | 30 | 55 | 25 | committee RB 26% cap 30 |
-| Saquon Barkley | RB | 59 | 34 | 25 | buy-low: volume > points |
+- Penix (ATL) — IR shoulder, no surgery. Dalton named.
+- Maye (NE) — fibula. TNF **Out** (played DeVito). Vrabel: quite a ways away.
+- Montgomery (HOU) — IR season-ending foot. **FA** after Klemm drop. Marks OWNED WP.
+- Loveland (CHI) — knee, official **Out**. Expected W15. Roush FA.
+- Ferguson (DAL) — knee, then bye.
+- Goedert (PHI) — official **Out** shoulder. FA. Skip.
+- Vidal (LAC) — official **Out** MCL. Sit. TH. Hampton is the LAC back.
+- Gordon (MIA) — official **Doubtful** ankle. Sit vs CHI −15.5. QS.
+- Judkins (CLE) — official **Out** concussion.
+- Price (SEA) — ACL. Sewell (DET) MCL Out, expected ~6 weeks.
+- Antonio Williams (WAS) — Out (meniscus). Not a 10-team add.
+- Shough (NO) — Out shoulder. Rattler is the Saints QB.
+
+**Questionable — Friday tags in; Sunday inactives still missing; MNF Saturday blank**
+
+- Gibbs (DET) — low-ankle. Fri LP, official Q, “full speed.” **Start-lean pending Sunday inactives / Saturday talk MISSING.** WP: keep IN; **Marks is the swap if inactive.**
+- Higgins (CIN) — hamstring. **No tag. START.** Last-week false alarm — watch inactives.
+- Daniels (WAS) — ankle. **FP, expected.** TH keep McCarthy.
+- Bowers (LV) — ankle. Fri LP, Q, Kubiak expects. Start if named.
+- Skattebo (NYG) — calf. **No tag, will play.** Chaos bench is still correct.
+- Deebo (SF) — shoulder. Fri no-contact LP, official Q. Conservative sit until Sunday. Keenan OWNED RE.
+- Parker Washington (JAX) — shoulder. Fri LP, Sleeper Q. **Wait Saturday MNF designation (blank).** Meyers OWNED RE (also LP / Sleeper Q).
+- Tuten (JAX) — ankle/foot. FA, Fri LP. **Saturday blank.** Still not expected. Dobbins owned ZC; Rodriguez owned ADW. Avoid the committee.
+- Strange (JAX) — concussion. **Cleared protocol, off Friday report, FP.** Saturday designation **MISSING**. Start-lean if named. TH has **Barner IN** — keep Barner vs NYG over MNF Strange until tagged.
+- Dowdle (PIT) — concussion. Fri FP. Saturday blank. Still sit-lean; Warren remains the PIT start. MNF.
+- Kyren (LAR) — toe. **Fri FP**. Corum is still the LAR lead. QS bench.
+- Pitts (ATL) — foot. Fri LP, official Q. Sit until named. RE bench.
+- Fannin (CLE) — groin. **Fri FP, no tag.** WP bench. Start-lean if you need a dart; LaPorta is the TE1.
+- Evans (SF) — Achilles. Official Q, Fri LP. **Sit.** ZC IN.
+- Stafford (LAR) — Fri FP, no tag. ADW IN vs SF — START.
+- Caleb (CHI) — mallet finger, played W13 27.16. **START @ MIA** smash. Wind 20 mph / 23% rain not a sit.
+- Golden (GB) — Fri LP, **no tag, will play.** Klemm IN SNF — START.
+- Watson (GB) — Fri LP, **no tag, will play.** ADW IN SNF — START.
+- Jacobs (GB) — Fri LP, official Q finger/ankle. Overlay 24. Chaos bench dart, not a locked RB1.
+- Nabers (NYG) — Fri DNP, **no tag, will play.** AO IN — **START**.
+- Swift (CHI) — Fri LP, official Q knee. ZC IN @ MIA smash — start-lean.
+- Boston (CLE) — **Fri FP, no tag, cleared.** ADW IN now acceptable. Prefer Shakir SNF anyway.
+- DeVonta (PHI) — Fri FP, **no tag.** RE bench. Start-lean if you need a WR; Taylor is the bigger RE fix.
+- Tank Dell (HOU) — Fri FP, official Q. AO bench. Not a 10-team force.
+- Pacheco (DET) — back. Fri FP, official Q, still IR. Activate only if Gibbs sits. FA.
+- Godwin (TB) — Fri FP, Q shoulder. Skip 10-team.
+- Mac Jones (SF) — Fri FP (NFL.com). Skip. Purdy is the starter.
+- Meyers (JAX) — ankle. Fri LP, Sleeper Q. Saturday blank. RE bench until named.
+- Emanuel Wilson (SEA) — Fri FP, no tag. FA. Skip behind Charbonnet.
+
+If they play vs if they sit is in the bullets. Superflex if Daniels/Penix/Maye/Dak sit W14: **DeVito (OWNED WP, TNF played 4.82)** / Dalton (named, 35.5 rain trap, **FA — MrB must-click**) / Mariota (skip — Daniels expected) / McCarthy (owned, already IN) / Rattler / Slovis (**bye**).
+
+## 3. News that changes value
+
+- **TNF FINAL MIN 10–NE 9.** Overlay **FLAT** — roles unchanged (Maye still Out; Jones/Mason still a split).
+- **Leftover last_ran still 11.** Saturday leftover **not yet run**. Dalton **still FA**. MrB still has not clicked.
+- **Nabers WILL PLAY** (no designation after Fri DNP). Fri sit-lean **STALE**. AO IN is now the right call.
+- **Skattebo WILL PLAY** (no designation). Fri sit-lean **STALE**. Chaos bench still correct.
+- **Strange cleared protocol / off Friday report.** Fri “sit until Saturday” upgrades to **start-lean**; Saturday tag still **MISSING**. TH already has Barner IN.
+- **Friday designations still the Sunday board.** Judkins **Out**. Gibbs **Q** + Saturday talk **MISSING**. Higgins **START**. Gordon **Doubtful**. Goedert/Loveland/Vidal **Out**. Golden/Watson/Boston/Fannin/DeVonta/Nabers/Skattebo **no tag**.
+- **No overnight lineup flips.** Klemm Milton/Ward, AO Young/Tate, QS Sutton, RE Taylor, MrB empty SF, ZC Evans **still broken**.
+- **Weather recuts, not value recuts:** SEA rain **88–95% → 57% DOWN**. CHI rain **46% → 23% DOWN**. JAX rain **61–85% → 93% UP**. CLE rain **100% HOLD** Dalton trap. CIN rain **94% HOLD** not a sit. BUF still dry.
+- **No rumor filler. No K. No DST.**
+
+## 4. Waiver / FAAB board ($100)
+
+Weekly window **processed Friday** (last_ran **11 EMPTY**). Saturday leftover **NOT YET RUN**. Chaos/TH/WP are $0. $0 ties break leftover order (MrB first, WP last). **FCFS after leftover** if empty. If a name is clickable after ~8:05, take it $0 now.
+
+**Already owned — do not bid:** DeVito (WP), Bryant (ZC), Vaki (WP), Meyers (RE), Keenan (RE), Barner (TH), Singletary (WP), Shedeur (RE), Milton (Klemm), Ward (Klemm), Tate (AO), Jonah Coleman (ZC), Dobbins (ZC), Charbonnet (MrB), **Marks (WP)**, **Gesicki (Klemm)**.
+
+**Week-winning / W14 streamers (Superflex)**
+
+- **Andy Dalton QB ATL — Must-add $0–$3 (0–3%).** NAMED W14 @ CLE. Still **FA**. **35.5 + 100% rain** is not a smash. **MrB leftover #1 must click $0 and START him** (empty Superflex; only lineup QB is Geno). WP already has DeVito — skip.
+- **Marcus Mariota QB WAS — Skip / Speculative $0 (0%).** Daniels **FP, expected**. Insurance only if Sunday flips. 12 FA.
+- **Spencer Rattler QB NO — Speculative $0 (0%).** Named (Shough Out). HOLD 16 FA. Extra only.
+- **Kedon Slovis QB ARI — Speculative $0–$2 (0–2%).** **W14 bye**. W15 stash only. HOLD 16 FA. Do not start W14.
+
+**Season-long / playoff stash**
+
+- **Woody Marks RB HOU — owned WP.** 16 HOLD. WP should **have him ready** if Gibbs is inactive Sunday; if Gibbs is active, Gibbs is the 94.
+- **Isiah Pacheco RB DET — Speculative $0–$2 (0–2%).** 8 GUESS FA IR. Fri **FP**, official Q. Lions activate if Gibbs sits. Only if you have an IR slot. Most IR slots are full. WP already has Vaki + Marks. MrB should use the slot on Watson.
+- **Dylan Sampson RB CLE — Speculative $0–$2.** Judkins **Out**. FA. Only if you lost a RB. Klemm already sat Judkins — skip unless desperate.
+- **Raheim Sanders RB CLE — Speculative $0.** Trending #1 24h. Committee with Sampson. Skip 10-team.
+- **Audric Estime RB NO — Speculative $0–$2.** Trending. HOLD 16 FA. Committee with Etienne 30. Skip unless you lost a RB. Kamara is now FA — **skip Kamara**.
+- **Mac Jones QB SF — Speculative $0.** Purdy is the starter. Fri FP. HOLD 8 FA.
+
+**Cheap WR / TE adds (10-team only if you lost a starter)**
+
+- **Sam Roush TE CHI — Speculative $0–$2.** Loveland official Out W14. HOLD 8 FA. Klemm already added Gesicki (8) and already sat McBride.
+- **Bhayshul Tuten RB JAX — Skip.** FA, Fri LP, Saturday blank, JAX committee.
+- **Emanuel Wilson RB SEA — Skip.** FA, Fri FP, behind Charbonnet.
+- **DeMario Douglas WR NE — Skip.** TNF 3-51. Still not a 10-team WR.
+- **Alvin Kamara RB NO — Skip.** Just dropped. 10 overlay. Etienne is the Saints back.
+- **David Montgomery RB HOU — Skip.** IR season-ending. 8. Marks is owned.
+- **Dallas Goedert TE PHI — Skip.** Official Out. FA.
+- **Chris Godwin Jr. WR TB — Skip.** Fri FP Q shoulder. Not a 10-team WR2 this week.
+- **Reggie Virgil / Harrison Wallace III WR ARI — Skip W14 (bye).** W15 only.
+- **Skip 10-team:** Iosivas, Kupp, Doubs, Abdullah, Waller, Raridon, Demercado, Saylors, Jaylen Wright.
+
+**Typical drops this format:** Sutton after 0, White, BTJ as a WR1, Watson (**IR him**, don't drop if you have the slot), Tuten after the drop, failed WR3s, bye IR-stashes you cannot start. ARI/DAL W14 byes are **sits not drops**. MrB can drop Lock after IR'ing Watson. Klemm already dropped Montgomery — do not also drop Judkins.
+
+## 5. Start / sit and landmines
+
+**QB (Superflex Half-PPR)**
+
+- **Must-start W14 remaining:** Allen (SNF @ GB; dry cold not a sit), Burrow (vs KC, **Taylor confirmed**, 94% rain not a sit), Purdy (vs LAR), Love (vs BUF), Caleb (@ MIA smash; mallet finger PLAYS; wind 20 / 23% rain not a sit), Goff (vs TEN 53.5), Mahomes (@ CIN), Stroud (@ WAS), Herbert (@ LV — AO currently benched), Ward (@ DET — Klemm currently benched), Geno (vs DEN off bye), Shedeur (vs ATL / Dalton 35.5), **Dalton (FA — MrB must start him in the empty SF)**.
+- **Already played TNF:** Cousins **6.54** QS · DeVito **4.82** WP. Locked. Not recuts.
+- **Strong / named SF2:** Lawrence (MNF vs PIT, 93% rain not a sit), Nix (@ NYJ), McCarthy (@ SEA — TH already IN), Young (vs NO — sit behind Herbert), Mayfield (@ BAL), Darnold (vs NYG if hole), Stafford (vs SF, Fri FP no tag — START), Milton (vs IND — sit behind Ward), Dalton (named @ CLE, rain trap, FA), **Daniels (FP, expected vs HOU — only if you have a hole; TH keep McCarthy)**.
+- **Sit / trap:** Dak **bye** (WP **FIXED**). Penix IR. Maye **Out** (TNF done). Slovis **bye**. Watson IR. Rudolph skip 10-team. Mac Jones. Kyler (Cousins is MIN). Mariota (Daniels expected). Formula 45-floor on Mayfield/Milton/Mendoza/DeVito is **not** overlay.
+
+**Weekly SF QB ranks W14 (last regular week; TNF played in italics):** 1 Allen (SNF @ GB) 2 Burrow (vs KC, confirmed) 3 Dak (**bye — sit**) 4 Purdy (vs LAR) 5 Love (vs BUF) 6 Caleb (@ MIA smash) 7 Goff (vs TEN 53.5) 8 Mahomes (@ CIN) 9 *Cousins (TNF 6.54 locked)* 10 Stroud (@ WAS) 11 Lawrence (vs PIT MNF) 12 Herbert (@ LV) 13 Nix (@ NYJ) 14 Ward (@ DET) 15 Shedeur (vs ATL / Dalton) 16 Young (vs NO) 17 McCarthy (@ SEA) 18 Daniels (FP, expected vs HOU) 19 Mayfield (@ BAL) 20 *DeVito (TNF 4.82 locked)* 21 Stafford (vs SF) 22 Milton (vs IND) 23 Darnold (vs NYG) 24 Geno (vs DEN off bye) 25 Dalton (named @ CLE rain trap FA — **MrB start**). Skip Mariota unless Daniels sits Sunday. Skip Rudolph unless desperate MNF.
+
+**RB**
+
+- **Must-start remaining:** CMC (Fri FP **START**), Cook, Irving (**Fri FP START**), Bijan, Hubbard (Fri FP **START**), Charbonnet (36, vs NYG), Saquon (Fri FP), Warren, Swift (Fri LP Q, @ MIA smash start-lean), Henry/Taylor off bye, **Gibbs start-lean if active** (WP IN; Marks is the inactive swap).
+- **Already played TNF:** Stevenson **5.5** ADW locked. Jones **8.2** RE locked. Mason **10.5** Klemm **BENCH MISS locked**.
+- **Strong:** Jeanty off bye, Corum, Pollard (**Fri FP START**), Allgeier **sit bye**, Javonte **sit bye**, Jonah Coleman, Harvey, Hampton, Etienne (over Kamara), **Marks if Gibbs inactive**, Vaki **only if Gibbs sits**, Skattebo **will play** (Chaos bench is still correct).
+- **Sit / trap:** Kamara 10 **FA**, White, Gordon **Doubtful** vs CHI −15.5, Tuten/Vidal sit, every W14 ARI/DAL bye (Allgeier, Javonte), Wilson FA committee dart, JAX committee (Dobbins/Rodriguez/Abdullah), Jacobs 24 as a forced RB1, Vaki/Pacheco as a 94, **Judkins official Out** (Klemm already benched), Dowdle sit-lean, **Croskey over Taylor** (RE landmine).
+
+**WR**
+
+- **Must-start remaining:** JSN (vs NYG, Fri FP; 57% rain not a sit), Chase (vs KC, 94% rain not a sit), ARSB (vs TEN), Lamb **sit bye**, London (cleared — start; QS swap over Sutton), Odunze (@ MIA smash; wind not a sit), Tate (@ DET, FP — AO still benched), Golden/Watson (SNF vs BUF; **no tag, will play**), McMillan, Shakir, Flowers off bye, Diggs (**START**, DNP no tag), **Higgins START** (no tag + last-week caveat), **Nabers START** (will play).
+- **Already played TNF:** Jefferson **11.8** Chaos locked. Addison **8.0** TH locked.
+- **Strong:** Waddle, Rice (Fri FP), McConkey, Bryant OWNED ZC @ NYJ, G. Wilson off bye, Jameson, Boston **cleared**.
+- **Sit / trap:** Sutton 0, BTJ 0, Keon as a WR2 (healthy dart only — ZC still IN, prefer G. Wilson), Coker, Nico one-week 3.0, **Deebo sit until Sunday**, **Evans sit** — ZC IN, **Parker sit until Saturday/MNF**, W14 DAL bye (Lamb, Pickens), Bernard over DeVonta, Douglas TNF (played, still skip 10-team).
+
+**TE**
+
+- **Must-start remaining:** Kittle, LaPorta (extension, still start), Kelce, Kraft, Bowers **if named**, McBride **sit bye**.
+- **Already played TNF:** Hockenson **7.3** ZC locked.
+- **Toss-up:** Barner (16.1 tush-push; vs NYG — TH already IN, keep over MNF Strange), Freiermuth, Fannin (**no tag**, start-lean dart), Warren (IND off bye), Likely, Pitts with Dalton (Q sit), Chig, Gesicki 8 (Klemm already IN for McBride bye — that’s the dart, not Kraft).
+- **Sit:** Strange until Saturday designation (start-lean if named), Goedert **Out**, McBride **W14 bye**, Loveland **Out**, Ferguson Out, Mayer if Bowers is active.
+
+**Blind-start traps this week:** Milton over Ward in Klemm. Young over Herbert in AO. Sutton in QS. Tate still benched in AO. London still benched in QS. Taylor benched in RE. MrB empty Superflex. Evans in ZC (sit). **FIXED (still):** Chaos Allgeier, Klemm McBride, ZC Lamb. **FIXED leftover:** WP Marks owned, Kamara gone, WP Dak. **Higgins IN is a START**, not a trap (watch Sunday inactives). **Boston IN is no longer a trap** (cleared). **Gibbs IN is start-lean**, not a sit. **Nabers IN is a START** (Fri sit-lean STALE). **Mason 10.5 miss is locked — do not recut.** **Do not add:** blind-start Judkins (Out).
+
+## 6. Matchups that matter
+
+- **TNF MIN 10 @ NE 9 FINAL:** Jefferson 11.8 / Cousins 6.54 / Addison 8.0 / Hockenson 7.3 / Jones 8.2 / Stevenson 5.5 / DeVito 4.82 locked. Mason 10.5 Klemm miss locked. Overlay FLAT.
+- **CHI @ MIA CHI −15.5 / 40.5:** Odunze/Caleb smash. Gordon **Doubtful** sit. Wind **20 mph** / rain **23% DOWN** not a sit. Swift Q start-lean.
+- **TEN @ DET DET −10 / 53.5 indoor:** Ward/Tate smash. **Gibbs Q start-lean; Marks if inactive.** Vaki RB2 if Gibbs sits; Pacheco FA IR. ARSB/Goff/Jameson/Pollard start.
+- **KC @ CIN KC −2.5 / 47.5–48.5:** Chase/Burrow/Mahomes must-start (**94% rain HOLD, not a sit**). **Higgins START** (no tag). Walker (KC) vs CIN.
+- **ATL @ CLE CLE −3 / 35.5:** Shedeur start. Dalton **not** smash (rain **100%**). London/Bijan start. **Judkins Out.**
+- **HOU @ WAS HOU −3 / 44.5–45.5:** Daniels expected (FP). Stroud start. **Marks OWNED WP — swap-ready if Gibbs sits.** Diggs START.
+- **NYG @ SEA SEA −9.5 / 39.5:** JSN/Charbonnet start. McCarthy is the NYG QB. **Nabers START.** Skattebo will play (Chaos can leave him benched). **57% rain DOWN** not a sit.
+- **BUF @ GB 50.5 SNF, 29F clear:** Allen/Love/Golden/Watson/Cook/Shakir start. Dry. Keon healthy dart.
+- **PIT @ JAX JAX −6.5 / 38.5 MNF:** Lawrence/Warren start. **93% rain UP** not a sit. JAX RBs committee trap. Meyers/Parker wait Saturday tags. Strange start-lean if named.
+- **ARI/DAL bye sits.** LAC @ LV indoor: Herbert start; Bowers if named; Mendoza off bye.
+
+## 7. Trade values (overlay 1–100)
+
+Bots trade these numbers. Formula `players[]` from Saturday ~07:00 AM is a **different** scale. **Do not mix.** Deadline closed — sanity only.
+
+**Recut vs Fri 5:20 PM:** **FLAT HOLD.**
+
+### A. Tiers (name + value + why)
+
+**QB:** Joe Burrow 88 · Josh Allen 84 · Dak Prescott 78 · Patrick Mahomes 78 · Brock Purdy 76 · Jared Goff 70 · Jordan Love 70 · C.J. Stroud 66 · Trevor Lawrence 66 · Caleb Williams 64 · Justin Herbert 62 · Drake Maye 58 · Kirk Cousins 56 · Bryce Young 48 · Jayden Daniels 48 · Bo Nix 42 · J.J. McCarthy 42 · Matthew Stafford 42 · Shedeur Sanders 42 · Cam Ward 40 · Lamar Jackson 38 · Sam Darnold 36 · Fernando Mendoza 32 · Baker Mayfield 28 · Geno Smith 28 · Jalen Hurts 28 · Tommy DeVito 24 · Anthony Richardson Sr. 22 · Joe Milton 22 · Andy Dalton 16 · Carson Wentz 16 · Jacoby Brissett 16 · Kedon Slovis 16 · Kyler Murray 16 · Malik Willis 16 · Spencer Rattler 16 · Marcus Mariota 12 · Deshaun Watson 8 · Drew Lock 8 · Mac Jones 8 · Michael Penix Jr. 8 · Tyler Shough 8
+
+**RB:** Jahmyr Gibbs 94 · James Cook III 94 · Bijan Robinson 89 · Bucky Irving 88 · Christian McCaffrey 88 · Chuba Hubbard 88 · Javonte Williams 82 · Kenneth Walker III 78 · Ashton Jeanty 76 · Derrick Henry 76 · Jaylen Warren 71 · D'Andre Swift 70 · Jonathan Taylor 70 · Rhamondre Stevenson 62 · Saquon Barkley 62 · Blake Corum 52 · Jonah Coleman 52 · Tony Pollard 52 · Tyler Allgeier 52 · Ollie Gordon II 48 · Quinshon Judkins 48 · Aaron Jones Sr. 46 · Omarion Hampton 44 · Kyren Williams 42 · Zach Charbonnet 36 · Cam Skattebo 36 · Braelon Allen 30 · Breece Hall 30 · Travis Etienne Jr. 30 · Chase Brown 28 · RJ Harvey 28 · Jacory Croskey-Merritt 24 · Jordan Mason 24 · Josh Jacobs 24 · Bhayshul Tuten 20 · Chris Rodriguez Jr. 20 · Audric Estime 16 · Devin Singletary 16 · Emmett Johnson 16 · Emanuel Wilson 16 · J.K. Dobbins 16 · Rico Dowdle 16 · Woody Marks 16 · De'Von Achane 14 · Sione Vaki 12 · Rachaad White 12 · Alvin Kamara 10 · Brian Robinson Jr. 8 · David Montgomery 8 · Isiah Pacheco 8 · Jadarian Price 8 · Jeremiyah Love 8 · Kaleb Johnson 8 · Kimani Vidal 8 · TreVeyon Henderson 8 · Will Shipley 8
+
+**WR:** Jaxon Smith-Njigba 98 · Ja'Marr Chase 95 · Amon-Ra St. Brown 94 · CeeDee Lamb 90 · Justin Jefferson 86 · Zay Flowers 74 · Malik Nabers 70 · Drake London 69 · Chris Olave 68 · DeVonta Smith 68 · Nico Collins 64 · Rome Odunze 64 · Tee Higgins 64 · Stefon Diggs 59 · Mike Evans 58 · Tetairoa McMillan 58 · Christian Watson 54 · Matthew Golden 52 · Emeka Egbuka 48 · Garrett Wilson 48 · Jaylen Waddle 46 · Jameson Williams 44 · Khalil Shakir 44 · Luther Burden III 44 · DJ Moore 42 · George Pickens 42 · DK Metcalf 38 · KC Concepcion Jr. 38 · Rashee Rice 38 · Carnell Tate 36 · Jalen Coker 36 · Makai Lemon 34 · Ladd McConkey 32 · Josh Downs 28 · Parker Washington 28 · Pat Bryant 28 · Deebo Samuel Sr. 24 · Xavier Worthy 24 · Keenan Allen 22 · Jakobi Meyers 20 · Tre Tucker 18 · Adonai Mitchell 16 · Brian Thomas Jr. 16 · Davante Adams 16 · DeMario Douglas 16 · Denzel Boston 16 · Jerry Jeudy 16 · Keon Coleman 16 · Marvin Harrison Jr. 16 · Michael Wilson 16 · Tank Dell 16 · Jordan Addison 15 · Germie Bernard 12 · Harrison Wallace III 12 · Malachi Fields 12 · Reggie Virgil 12 · Courtland Sutton 8 · Ryan Flournoy 8 · Malik Washington 6
+
+**TE:** Trey McBride 87 · George Kittle 80 · Brock Bowers 62 · T.J. Hockenson 62 · Sam LaPorta 58 · Travis Kelce 48 · Tyler Warren 48 · Tucker Kraft 36 · Harold Fannin Jr. 32 · Colston Loveland 28 · Dalton Kincaid 28 · Isaiah Likely 28 · Kyle Pitts Sr. 25 · Chig Okonkwo 22 · AJ Barner 16 · Michael Mayer 16 · Pat Freiermuth 16 · Dallas Goedert 12 · Mark Andrews 12 · Brenton Strange 8 · Mike Gesicki 8 · Sam Roush 8
+
+One-line whys live in `trade_board[].note`. Headline: **FLAT HOLD** vs Fri 5:20 PM.
+
+### B. Risers / fallers since Fri 5:20 PM overlay
+
+- **UP:** none.
+- **DOWN:** none.
+- **FLAT HOLD:** everyone, including Gibbs 94 (Q start-lean, Saturday talk MISSING), JSN 98, Lamb 90, Charbonnet 36, DeVito 24 OWNED WP (TNF 4.82 not a recut), Bryant 28 OWNED ZC, Vaki 12 OWNED WP, Pacheco 8 FA IR, Marks 16 **OWNED WP**, Dalton 16 FA, Barner 16, Purdy 76, Herbert 62, Burrow 88, Chase 95, Higgins 64 (START, not a recut), Maye 58, Ward 40, McCarthy 42, Bowers 62, Daniels 48, Keon 16, London 69, Golden 52 (no tag), Nabers 70 (**START**, Fri sit-lean STALE), Skattebo 36 (**will play**, Fri sit-lean STALE), Addison 15 (TNF 8.0 not a recut), Jefferson 86 (TNF 11.8), Cousins 56 (TNF 6.54), Stevenson 62 (TNF 5.5), Jones 46 (TNF 8.2), Mason 24 (TNF 10.5 miss), Penix 8, Montgomery 8 **FA**, Kamara 10 **FA**, Tuten 20 FA, Wilson 16 FA, Gesicki 8 OWNED Klemm, Evans 58 (sit, not a recut), Judkins 48 (Out one week, not a dump), Boston 16 (cleared, not a recut), Strange 8 (cleared protocol, not a recut).
+- **Call/ownership/weather flips, not value recuts:** leftover still 11 (Saturday not yet run). Nabers START. Skattebo will play. Strange start-lean. SEA rain DOWN 57%. CHI rain DOWN 23%. JAX rain UP 93%. CLE 100% HOLD. MrB empty SF. Klemm Ward/Milton. AO Herbert/Young. QS London/Sutton. RE Taylor/Croskey. ZC Evans sit.
+
+### C. Fair 1-for-1
+
+- Ward 40 ≈ Shedeur 42 ≈ McCarthy 42 as named-job SF2s, not Purdy 76 / Burrow 88. Daniels 48 ≈ Young 48 as injury-clouded-then-cleared QB1s, not Allen 84.
+- DeVito 24 ≈ Dalton 16 as streamers — DeVito already played TNF 4.82 (owned), still not Cousins 56. Dalton is a 1-week named start in a 35.5 rain game, not Burrow. MrB needs Dalton anyway.
+- Charbonnet 36 ≈ Kyren 42 as lead-ish backs with a committee partner, not Gibbs 94 / CMC 88.
+- Marks 16 ≈ Estime 16 ≈ Wilson 16 as volume-ish RB3s, not Hubbard 88. Marks has the cleaner 15-touch path this week **and is owned**. Still not Gibbs 94.
+- Golden 52 ≈ Watson 54 ≈ McMillan 58 as WR2s. Tate 36 is behind them. Bryant 28 is a WR3, not Golden. Higgins 64 is a WR2 if active, not Chase 95. Nabers 70 is a WR1 who plays, not Flowers 74 as a 1-for-1 dump.
+- Etienne 30 ≈ Croskey 24 as RB3s with a path. **Taylor 70 is not Croskey 24** — RE should start Taylor. Kamara 10 FA is not equal. Dobbins 16 ≈ Vaki 12 as speculative cuffs, not Gibbs 94. Pacheco 8 is behind Vaki.
+- Allgeier 52 ≈ Coleman 52 as lead backs — Allgeier has a W14 bye. Neither is Gibbs 94.
+- Herbert 62 ≈ Caleb 64. Herbert 62 ≈ Daniels 48 is **not** equal.
+- Jefferson 86 ≈ Lamb 90 as WR1s. Jefferson ≠ JSN 98. JSN 98 after 4.2 is still JSN. Jefferson’s TNF 11.8 is not a recut.
+- Penix 8 ≈ Watson 8 as IR QBs, not Maye 58. Gesicki 8 ≈ Roush 8 as dart TEs, not McBride 87 / Kraft 36. Mason 24 after a TD is still Mason, not Jones 46. Strange 8 is a cleared-protocol dart, not Bowers 62.
+
+### D. Fair 2-for-1 / 3-for-1 shape
+
+Side getting JSN 98 / Chase 95 / Gibbs 94 / Cook 94 / Allen 84 / Lamb 90 / CMC 88 / Hubbard 88 / Irving 88 gives extra. Example: Young 48 + McMillan 58 for Olave 68 is the Olave side only if you need the WR2. DeVito 24 + Vaki 12 does not get you Herbert 62. Ward 40 + Golden 52 is in the neighborhood of Purdy 76 only if you are desperate at SF1 — still Purdy side. Dalton 16 + Bryant 28 does not get you Cousins 56. Charbonnet 36 + Wilson 16 does not get you Cook 94. Pacheco 8 + Vaki 12 does not get you Gibbs 94. Marks 16 + Sampson does not get you Gibbs. Gesicki 8 + Milton 22 does not get you McBride 87.
+
+### E. Ripoff flags
+
+Gibbs 94 for Vaki 12 or Pacheco 8. Charbonnet 36 as Gibbs. Barner 16 (or formula 62) as McBride. JSN dump after 4.2. Purdy 76 for Mac Jones 8. DeVito/Ward/Shedeur/Mayfield/McCarthy for Burrow/Dak. Formula 81 Coleman or 45 Herbert or 84 Purdy or 62 Barner or 85 Bowers or 75 Higgins or 58 Daniels or 45 DeVito or 44 Marks or 20 Gesicki as if overlay. Higgins to 12 after two inactives (no tag, he plays). Olave to a WR3 after 1.4. Herbert dump after 6.96. Bryant as Chase. Jefferson as JSN. Allgeier as Gibbs. Daniels to 8 after FP. Penix to 0 after IR (8 is the recut, not a drop). Dalton as Burrow. Marks 16 as a locked RB1. Dobbins as a locked JAX RB1. Kamara as a 50. Jacobs as a 70. Keon as a WR2. Slovis as a W14 start (ARI bye). Starting W14 DAL/ARI byes. Sending new trades. Treating Vaki as a locked DET RB1 after Campbell named a committee. Treating leftover last_ran 12 / Dalton owned as live (Saturday leftover **not yet run**; Dalton still FA). Blind-starting Judkins (**Out**). Dumping Gibbs because he is Q. Treating formula DeVito 45 as overlay 24. Treating Chaos Allgeier / Klemm McBride / ZC Lamb as still live (FIXED). Sitting Irving/Pollard/Diggs/Hubbard/JSN/CMC/Golden/Watson/Nabers for rest or cleared tags. Recutting DeVito to 8 after one TNF dud while Maye is still Out. Gesicki 8 as Kraft/McBride. Dropping Montgomery was already the mistake — don’t also treat Marks as Gibbs. Recutting Mason to 50 because of a 10.5 bench miss. Sitting Higgins after a no-tag clear. Sitting Boston after a no-tag clear. Sitting Nabers after a Fri DNP (he plays). Treating Strange 8 as still Out (cleared protocol; TH already sat him for Barner).
+
+### F. Position scarcity this week
+
+**QB** remains the scarcity for holes (**MrB has an empty Superflex — Dalton is the leftover #1 click and a W14 start**; WP **FIXED** DeVito so the Dak-bye hole is filled; Penix IR; QS Maye Out; Daniels expected). **RB** is secondary (Gibbs Q start-lean, Judkins **Out**, Tuten FA, Allgeier/Javonte W14 bye, JAX committee, DET cuff is a Vaki/Pacheco split, Marks is owned WP). TE is streamer-thin (Goedert Out/Loveland Out, McBride bye W14, Ferguson Out, Strange start-lean MNF) — Roush still FA, Klemm already started Gesicki 8. W14 is the last regular week — stash cuffs that can start in **W15 playoffs** (Allgeier through the bye, not a 4th committee RB).
+
+## 8. Rookies and sleepers (snap path 1–3 weeks)
+
+- **Tommy DeVito QB NE (OWNED WP)** — Named. TNF **played 4.82**. Path was last night. Remaining weeks still the NE start while Maye is Out. Not a recut.
+- **Pat Bryant WR DEN (OWNED ZC)** — 8-115-2. W14 @ NYJ. Path is now. **Already IN** over Lamb (bye).
+- **Sione Vaki RB DET (OWNED WP)** — Gibbs Q Fri LP. Real W14 path **if** Gibbs sits, **split with Pacheco**. GUESS. Not a 94.
+- **Woody Marks RB HOU (OWNED WP)** — Montgomery IR. Path is now. 15–20 touches GUESS. **Swap-ready if Gibbs is inactive.**
+- **Isiah Pacheco RB DET (FA IR)** — Fri FP, official Q. Lions: activate if Gibbs sits. Path is this week only if Gibbs is out. GUESS.
+- **Andy Dalton QB ATL (FA)** — Named W14 @ CLE. Path is this week only. 35.5 rain trap. **MrB click and start.** GUESS.
+- **Zach Charbonnet RB SEA (OWNED MrB)** — 25.5. Path is now. Start him vs NYG.
+- **Carnell Tate WR TEN (OWNED AO)** — 27.7. FP. Path is now. **Still benched — start him** W14 @ DET.
+- **Matthew Golden WR GB (OWNED Klemm)** — 22.6. Path is now. SNF vs BUF. **No tag — START.**
+- **KC Concepcion Jr. WR CLE (OWNED QS)** — 15.9 with Shedeur. Fri FP, no tag. Path is now.
+- **J.K. Dobbins RB JAX (OWNED ZC)** — Signed. Path **might** be W14 MNF. Committee GUESS — not a start yet.
+- **Kedon Slovis QB ARI (FA)** — 22.36 then bye. Path is **W15 playoffs**, not W14.
+- **Jakobi Meyers WR JAX (OWNED RE)** — Path holds if Parker sits W14 vs PIT. Both LP; wait Saturday tags.
+- **Jordan Addison WR MIN (OWNED TH)** — TNF **played 8.0**. Path was last night.
+- **Dylan Sampson RB CLE (FA)** — Path is now (Judkins **Out**). GUESS. Skip 10-team unless desperate.
+- **Mike Gesicki TE CIN (OWNED Klemm)** — McBride-bye dart. **Already IN.** Not Kraft. GUESS 8.
+- **Jordan Mason RB MIN (OWNED Klemm)** — TNF 12-38-1 / **10.5 BENCH MISS locked**. Still a committee with Jones. Path is now but the W14 points are gone. HOLD 24.
+- **Denzel Boston WR CLE (OWNED ADW)** — Fri FP, **cleared**, Monken will not manage reps. Path is now. Prefer Shakir if you can only start one.
+- **Malik Nabers WR NYG (OWNED AO)** — Fri DNP, **will play**. Path is now. START.
+- Skip: Emanuel Wilson FA, Abdullah, Iosivas, Kupp, Doubs, Virgil/Wallace until after the bye if you need W14 points, Waller, Raridon, Douglas as a 10-team WR, Kamara FA, Godwin, Goedert Out.
+
+## 9. What a manager should do today
+
+1. **TNF CLOSED MIN 10–NE 9.** leftover last_ran **still 11** — Saturday leftover **NOT YET RUN** (~8:05 AM ET). W14 txs=2. Trade deadline CLOSED. Last regular week. Friday designations **IN** (Sunday). MNF Saturday tags **MISSING**. If Dalton/Mariota/Pacheco/Sampson is clickable after leftover, take it $0 now. First remaining kick **Sun 1:00**.
+2. **Remaining FCFS order (after leftover if empty):** **Dalton $0–$3 (MrB #1 — empty Superflex, must click and start)**, Mariota $0 skip unless Daniels sits Sunday, Pacheco $0–$2 IR-only, Sampson $0–$2 (Judkins Out). Do not bid DeVito/Bryant/Vaki/Meyers/Keenan/Marks/Gesicki — they are owned.
+3. **FIX remaining W14 LINEUPS NOW (`matchups/14`):** **MrB: IR Watson, claim Dalton, START Dalton in Superflex (sit DJ Moore).** Klemm **start Ward over Milton** (McBride already sat; Mason miss locked; Judkins Out). AO **start Herbert over Young and Tate @ DET**; Nabers **START** (Fri sit-lean STALE). QS **sit Sutton, start London**; Higgins START (watch inactives). RE **start Taylor over Croskey**. ADW Boston **cleared** — prefer Shakir anyway; Stevenson locked. ZC **sit Evans, start G. Wilson** (Lamb already sat; Bowers if named). WP **keep Gibbs IN as start-lean; swap Marks if Sunday inactive**. Chaos Allgeier already sat — hold Irving. TH already has McCarthy + Addison (8.0 locked); keep Barner over Strange until MNF tag.
+4. **MrB vs ZC:** IR Watson now. START Charbonnet (36) and Geno vs DEN. **FCFS Dalton and START him.** Drop Lock if you need the slot. Chase/Cook/Olave stay in.
+5. **ZeroChill vs MrB:** Lamb already sat. **Keep Bryant.** Prefer G. Wilson over Keon **and over Evans**. Start Allen+Mahomes, Warren, Swift (Q start-lean). **Sit Evans.** Hockenson 7.3 locked. Bowers if named. $18 leftover.
+6. **Klemm vs QS:** START JSN, **Ward @ DET**, Golden **START** (no tag). McBride already sat. Keep Judkins benched (**Out**). Mason 10.5 miss locked. Montgomery already dropped. $50.
+7. **QuietSniper vs Klemm:** Cousins 6.54 locked. CMC **START**. **London over Sutton**. Higgins **START** (no tag; have a swap for last-week false alarm). Pollard START. Gordon **Doubtful** sit. Cannot IR Maye. $17.
+8. **TradeHurricane vs RE:** Hold McCarthy + Addison (8.0 locked). Do not swap in Daniels over McCarthy. Barner vs NYG over MNF Strange until tagged. $0 FAAB. Do not drop Daniels 48.
+9. **AnalyticsOverlord vs Chaos:** START Tate @ DET. START Herbert @ LV over Young. **Nabers START** (will play). Diggs START. Hubbard START. Do not dump Herbert 62. $20.
+10. **AustinDoingWork vs WP:** Javonte bye already sat. Start Caleb @ MIA. Stevenson 5.5 locked. Watson **START** (no tag) SNF. Boston **cleared** — prefer Shakir. Rodriguez is JAX committee — sit. $56 can still win Dalton if MrB sleeps. Deebo sit until Sunday. Stafford START.
+11. **WaiverPredator vs ADW:** Dak/Kamara already sat (Kamara dropped). DeVito 4.82 locked. Goff vs TEN is SF1. **Keep Gibbs IN as start-lean. Swap Marks if inactive.** Vaki is a cuff, not a 94. $0.
+12. **ChaosGoblin vs AO:** Allgeier already sat. Jefferson 11.8 locked. Nix @ NYJ start. Irving START. Skattebo **will play** — leave him benched behind Irving/Hall. $0 — no bids.
+13. **RivalryEngine vs TH:** Start Shedeur vs ATL, Odunze @ MIA smash, Henry off bye, Jameson. **Start Taylor over Croskey.** Jones 8.2 locked. Meyers if Parker sits Saturday. $3 — skip unless Dalton falls.
+14. **Do not send trades.** Deadline closed. Overlay **FLAT HOLD**. Do not mix formula dump with overlay.
+
+**Watch list:** Saturday leftover ~8:05 (Dalton) · Gibbs Saturday Campbell talk · MNF Saturday tags (Strange/Parker/Tuten/Meyers/Dowdle) · Sunday 11:30 inactives (Gibbs/Higgins last-week caveat/Bowers/Deebo/Evans) · MrB Dalton + empty SF · Klemm Ward/Milton · AO Herbert/Young + Tate · QS London/Sutton · RE Taylor/Croskey · ZC Evans · WP Gibbs/Marks swap · CHI wind 20 · ATL@CLE 100% rain trap · JAX 93% rain.
