@@ -12,7 +12,8 @@ Generated 2026-12-14 07:08 AM EST
 
 **Value recut vs Sun 05:15 PM overlay:** **Darnold 36→48. Herbert 62→72. Golden 52→60. Love 70→74. Charbonnet 36→44. Likely 28→36. McConkey 32→38. Jacobs 24→32. DJ Moore 42→48. Shakir 44→48. Tucker 18→24. Deebo 24→28. Rattler 24→32. Dalton 20→24. Brissett 16→24. Richardson 28→32. Johnston ADD 16. Otton ADD 12. Hurst ADD 12. Bowers 62→56. Evans 58→48. Barner 16→12. Jeanty 76→70. Stafford 42→36. Kyren 42→32. Kraft 36→32.** Olave JSON **68→72** (Sun md already had 72). Rest **HOLD.** **MNF not recut.**
 
-## 1. League week context
+Value = stretch-to-98 of (weighted components × injury modifier), then Superflex floors/caps.
+Healthy named QB1 floor **45**. Backup QB cap **25** (unless the starter is hurt). Committee/backup RB (<40% carry share) cap **30**. Out −35%. IR/PUP/SUS −50% scaled by return week. Q −5%.
 
 - **W13 FULLY CLOSED. TNF CLOSED. 1:00 ALL FINAL. Late FINAL. SNF FINAL.** Last regular week. **Playoffs start W15** (6 teams). **W15 byes: none.** ARI/DAL return Thursday–Sunday — start McBride, Lamb, Dak, Pickens, Javonte, Allgeier, Slovis if you roster them.
 - **Closed late:** LAC **41** LV **18**. SF **27** LAR **12** (SF clinched NFC West). SEA **38** NYG **10**. SNF BUF **40** GB **37** (Allen 1-yd sneak, 0:24).
@@ -27,11 +28,11 @@ Generated 2026-12-14 07:08 AM EST
 
 **Waiver / leftover order (after ~8:05, names still on waivers):** MrB #1 · Chaos #2 · QS #3 · AO #4 · ADW #5 · TH #6 · ZC #7 · RE #8 · Klemm #9 · WP #10. **Right now FCFS is click-speed.** MrB / QS / Klemm are at **15** — can add without a drop.
 
-## 2. Injuries and availability
+## WR
 
 Facts vs recommendations split. TNF/1:00/late/SNF **FINAL**. Conservative call when sources conflict. **MNF inactives MISSING ~6:45 PM.** **Vaki rib scan MISSING today.** Gibbs/Swift/Judkins **W15 practice reports MISSING** (first look Wednesday).
 
-**Must act today**
+## TE
 
 - **FCFS OPEN NOW** for W15 playoff stashes: **Monangai / Pacheco / Sanders / Rattler / Dalton / Sampson**. Click **$0** if the name is sitting there. Leftover ~8:05 is the backstop, not the plan.
 - **MNF START (8:15):** Lawrence, Warren. NWS **100% storms HOLD** — not a sit. Parker **Out**. Meyers **PLAYS**. Strange **PLAYS** — TH **keep Barner** (already 1.5 locked; Strange is a dart). Tuten **Q** / Dobbins / Rodriguez **committee sit**. Dowdle **Q sit-lean**. BTJ **not a WR1** in a 37.5 rain game.
@@ -43,7 +44,7 @@ Facts vs recommendations split. TNF/1:00/late/SNF **FINAL**. Conservative call w
 - **LOCKED misses (do not recut):** WP Gibbs 0 · ZC Swift 0 · QS Sutton 4.5 over London 22.6 · Klemm Milton 2.96 over Ward 25.54 · RE Croskey 13.9 over Taylor 21.5 + Richardson 32.5 · AO Tate 20.2 bench (Young 36.18 + Herbert 39.58 bench) · TH Daniels 16.66 bench · MrB empty SF (Dalton FA 22.0) · ZC Darnold **39.36 BENCH** · ADW Shakir **16.8 BENCH** (Boston 2.2).
 - **Bye landmines FIXED (W14):** Chaos Allgeier · Klemm McBride · ZC Lamb · WP Dak · ADW Javonte. **Start them W15.**
 
-**Out / IR / Doubtful (sit)**
+## Sanity: 15 biggest value vs production-percentile gaps
 
 - Gibbs (DET) — Inactive ankle W14. HOLD 94. W15 @ MIN watch.
 - Swift (CHI) — Inactive knee W14. HOLD 70. W15 @ BUF watch.
