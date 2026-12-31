@@ -1,6 +1,6 @@
 {
   "formula_version": "1.0.0",
-  "generated_at_et": "2026-12-30 05:15 PM EST",
+  "generated_at_et": "2026-12-30 05:00 PM EST",
   "nfl_week": "17",
   "league": {
     "id": "1395904889149739008",
@@ -23,13 +23,13 @@
     "news": 0.05
   },
   "sources": [
-    "Sleeper league/rosters/matchups/transactions/state ~05:06 PM EST Wednesday",
-    "Sleeper leftover daily_waivers_last_ran 30 (Wednesday leftover RAN). W17 txs 0. W16 leftover processed Winston (TH $0) and Perine (ZC $2)",
-    "Official NFL.com W17 REG17 practice reports Wednesday Dec 30 (BAL/CIN/WAS/JAX/KC/ATL/BUF/DET/SF/DAL/NYJ/TB/PIT/CHI/TEN + Shanahan/Stefanski/Brady/Glenn)",
-    "NWS / CLEATZ / MySportsWeather PHI@SF 99% rain; BAL@CIN 32\u00b0 light wind; DEN@NE 27\u201329\u00b0",
-    "Odds: Covers/ESPN/FanDuel ~Wed PM. Overlay 1\u2013100 is the bot scale \u2014 do not mix with formula 1.0.0 05:00 PM EST dump"
+    "Sleeper weekly projections (remaining regular-season weeks), converted to this league's Half-PPR / 6-pt pass TD scoring",
+    "Sleeper league matchup players_points for production (played weeks only)",
+    "Sleeper weekly player stats for snap / carry / target share",
+    "Sleeper player directory for injury status, depth chart, search_rank",
+    "Sleeper trending adds (48h) for the news/trend component"
   ],
-  "commit_message": "intel: 2026-12-30 week 17",
+  "commit_message": "intel: 2026-12-30 week 17 values 1.0.0",
   "sanity_gaps": [
     {
       "player": "Sean Tucker",
@@ -157,1041 +157,1193 @@
       "player": "Jaxon Smith-Njigba",
       "pos": "WR",
       "value": 98,
-      "tier": "WR",
+      "tier": "WR1",
       "trend": "flat",
-      "note": "W16 22.7 (Klemm). W17 SEA@CAR 45.5 must-start. Formula 98 is overlay-match."
+      "note": "proj 100 / prod 100 / role 100"
     },
     {
       "player": "Ja'Marr Chase",
       "pos": "WR",
-      "value": 95,
-      "tier": "WR",
+      "value": 94,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "W16 11.50 (MrB). TNF vs BAL 52 must-start. Formula 94 is not overlay."
+      "note": "proj 96 / prod 94 / role 92"
+    },
+    {
+      "player": "Trey McBride",
+      "pos": "TE",
+      "value": 93,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 95 / prod 95 / role 100"
+    },
+    {
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "value": 92,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "proj 94 / prod 92 / role 94"
+    },
+    {
+      "player": "Brock Bowers",
+      "pos": "TE",
+      "value": 92,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 100 / prod 100 / role 79"
+    },
+    {
+      "player": "Chuba Hubbard",
+      "pos": "RB",
+      "value": 92,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "proj 94 / prod 98 / role 96"
     },
     {
       "player": "Jahmyr Gibbs",
       "pos": "RB",
-      "value": 94,
-      "tier": "RB",
+      "value": 92,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "Sleeper Q hip bone bruise; said he'll play. Extra day after MNF \u2014 not on Lions Wednesday walkthrough report (ARSB FP, Pacheco FP). Overlay 94 START. DET@CHI 49.5. Do not sit on a quote."
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "Kenneth Walker III",
+      "pos": "RB",
+      "value": 91,
+      "tier": "RB1",
+      "trend": "down",
+      "note": "proj 98 / prod 94 / role 86"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "pos": "WR",
+      "value": 90,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Questionable x0.95"
     },
     {
       "player": "James Cook III",
       "pos": "RB",
-      "value": 94,
-      "tier": "RB",
+      "value": 90,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "W16 11.6 (MrB). W17 @ MIA start. Formula 91 is not overlay."
+      "note": "proj 86 / prod 90 / role 100"
+    },
+    {
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "value": 89,
+      "tier": "RB1",
+      "trend": "up",
+      "note": "proj 92 / prod 88 / role 88"
+    },
+    {
+      "player": "Josh Allen",
+      "pos": "QB",
+      "value": 89,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
     },
     {
       "player": "Christian McCaffrey",
       "pos": "RB",
       "value": 88,
-      "tier": "RB",
+      "tier": "RB1",
       "trend": "flat",
-      "note": "W16 7.2 dud (QS) HOLD. PHI@SF 98% rain / 40.5 down but not a dump. Formula 88 is overlay-match-ish."
-    },
-    {
-      "player": "Chuba Hubbard",
-      "pos": "RB",
-      "value": 88,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 16.7 smash (AO). W17 vs SEA start. Formula 92 is not overlay."
-    },
-    {
-      "player": "Joe Burrow",
-      "pos": "QB",
-      "value": 88,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FULL\u00d73. TNF vs BAL 51.5 / 32\u00b0 wind 5 \u2014 not a sit. Overlay 88. Formula 84 is not overlay."
-    },
-    {
-      "player": "Trey McBride",
-      "pos": "TE",
-      "value": 87,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 3.2 dud on 9 targets (Klemm) HOLD. W17 vs LV start. Formula 93 is not overlay."
-    },
-    {
-      "player": "Justin Jefferson",
-      "pos": "WR",
-      "value": 86,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 8.90 (Chaos). W17 @ NYJ 37.5 start. Formula 85 is not overlay."
-    },
-    {
-      "player": "Josh Allen",
-      "pos": "QB",
-      "value": 84,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 32.14 (ZC). W17 @ MIA must-start championship. Formula 89 is not overlay."
-    },
-    {
-      "player": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "value": 82,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "Official DET Wednesday FP (walkthrough estimate) through broken rib. Overlay 82. DET@CHI 49.5 START."
-    },
-    {
-      "player": "Bijan Robinson",
-      "pos": "RB",
-      "value": 88,
-      "tier": "RB",
-      "trend": "up",
-      "note": "Official ATL FULL Wednesday (knee). Bijan: confident he will play vs NO. Recut 82\u219288 GUESS START-lean. Klemm insert over Judkins. Formula 89 is not overlay."
-    },
-    {
-      "player": "Kenneth Walker III",
-      "pos": "RB",
-      "value": 82,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 15.6 (ADW). Sat @ LAC start. Formula 92 is not overlay."
-    },
-    {
-      "player": "Dak Prescott",
-      "pos": "QB",
-      "value": 78,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 27.88 smash (WP). W17 vs NYG 53.5 must-start. Formula 81 is not overlay."
-    },
-    {
-      "player": "Jordan Love",
-      "pos": "QB",
-      "value": 78,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 21.2 (TH). MNF vs HOU start. Formula 77 is not overlay."
-    },
-    {
-      "player": "Ashton Jeanty",
-      "pos": "RB",
-      "value": 76,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 22.7 smash (Klemm). W17 @ ARI championship start. Formula 76 is overlay-match."
-    },
-    {
-      "player": "Zay Flowers",
-      "pos": "WR",
-      "value": 74,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 8.4 (AO bench). TNF @ CIN start leftover. Formula 78 is not overlay."
-    },
-    {
-      "player": "Caleb Williams",
-      "pos": "QB",
-      "value": 72,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 9.4 (ADW). DET@CHI 51.5 start. Formula 73 is not overlay."
-    },
-    {
-      "player": "Chris Olave",
-      "pos": "WR",
-      "value": 72,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 15.4 (MrB). W17 @ ATL start. Formula 78 is not overlay."
-    },
-    {
-      "player": "George Kittle",
-      "pos": "TE",
-      "value": 72,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 3.7 (AO). PHI@SF rain down, still TE1 HOLD 72. Formula 78 is not overlay."
-    },
-    {
-      "player": "Justin Herbert",
-      "pos": "QB",
-      "value": 72,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 21.92 unused (AO). Sat vs KC insert leftover. Formula 45 floor is not overlay."
-    },
-    {
-      "player": "Patrick Mahomes",
-      "pos": "QB",
-      "value": 72,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FULL Wednesday. ZC championship Sat @ LAC 43.5 SoFi must-start. Overlay 72. Formula 69 is not overlay."
+      "note": "proj 96 / prod 92 / role 70"
     },
     {
       "player": "Tetairoa McMillan",
       "pos": "WR",
-      "value": 72,
-      "tier": "WR",
+      "value": 85,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "W16 16.7 (QS). W17 vs SEA start. Formula 83 is not overlay."
+      "note": "proj 81 / prod 83 / role 83"
     },
     {
-      "player": "Bucky Irving",
-      "pos": "RB",
-      "value": 70,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "OUT personal + ankle. Official TB Wednesday DNP. Yahoo/PFN season-ending vs Bowles keep-on-53 CONFLICT. Overlay 70 HOLD sit-not-dump. Tucker 56 is the start."
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "value": 84,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45"
     },
     {
-      "player": "CeeDee Lamb",
+      "player": "Justin Jefferson",
       "pos": "WR",
-      "value": 70,
-      "tier": "WR",
+      "value": 84,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "Still in concussion protocol. Official DAL Wednesday DNP (walkthrough estimate). Overlay 70 GUESS sit-lean. ZC leftover still starting \u2014 insert G. Wilson. Do not dump."
+      "note": "buy-low: volume > points"
     },
     {
-      "player": "D'Andre Swift",
-      "pos": "RB",
-      "value": 70,
-      "tier": "RB",
+      "player": "Isaiah Likely",
+      "pos": "TE",
+      "value": 83,
+      "tier": "TE1",
       "trend": "flat",
-      "note": "W16 21.0 smash (ZC). DET@CHI championship start. Formula 76 is not overlay."
+      "note": "proj 84 / prod 89 / role 89"
     },
     {
-      "player": "Jonathan Taylor",
-      "pos": "RB",
-      "value": 70,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 13.00 unused (RE). Insert leftover. Formula 83 is not overlay."
-    },
-    {
-      "player": "Malik Nabers",
+      "player": "Matthew Golden",
       "pos": "WR",
-      "value": 70,
-      "tier": "WR",
+      "value": 83,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "MNF 5.1. Winston NAMED lifts PPR path GUESS \u2014 HOLD 70 until a box. W17 @ DAL 53.5. Formula 73 is not overlay."
+      "note": "proj 90 / prod 88 / role 80"
+    },
+    {
+      "player": "Christian Watson",
+      "pos": "WR",
+      "value": 82,
+      "tier": "WR2",
+      "trend": "flat",
+      "note": "proj 88 / prod 90 / role 73"
+    },
+    {
+      "player": "Tony Pollard",
+      "pos": "RB",
+      "value": 82,
+      "tier": "RB1",
+      "trend": "up",
+      "note": "proj 76 / prod 81 / role 98"
+    },
+    {
+      "player": "Dak Prescott",
+      "pos": "QB",
+      "value": 81,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
     },
     {
       "player": "Brock Purdy",
       "pos": "QB",
-      "value": 68,
-      "tier": "QB",
-      "trend": "down",
-      "note": "Klemm championship. PHI@SF 99% rain / 56\u00b0 / wind 18 gusts 31 / total 41.5 (AM 40.5). Weather trap HOLD 68. Winston is TH-owned \u2014 Klubnik/Allar are the remaining hedges. Formula 80 is not overlay."
+      "value": 80,
+      "tier": "QB1",
+      "trend": "up",
+      "note": "SF QB1 floor 45"
     },
     {
-      "player": "C.J. Stroud",
-      "pos": "QB",
-      "value": 66,
-      "tier": "QB",
+      "player": "Chris Olave",
+      "pos": "WR",
+      "value": 80,
+      "tier": "WR1",
       "trend": "flat",
-      "note": "W16 18.06 (Chaos). MNF @ GB start. Formula 66 is overlay-match."
+      "note": "proj 75 / prod 77 / role 88"
+    },
+    {
+      "player": "George Kittle",
+      "pos": "TE",
+      "value": 80,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 89 / prod 84 / role 74"
+    },
+    {
+      "player": "Jonathan Taylor",
+      "pos": "RB",
+      "value": 80,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "proj 70 / prod 79 / role 92"
+    },
+    {
+      "player": "Javonte Williams",
+      "pos": "RB",
+      "value": 79,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "proj 80 / prod 77 / role 84"
+    },
+    {
+      "player": "George Pickens",
+      "pos": "WR",
+      "value": 78,
+      "tier": "WR2",
+      "trend": "flat",
+      "note": "proj 79 / prod 75 / role 75"
+    },
+    {
+      "player": "Harold Fannin Jr.",
+      "pos": "TE",
+      "value": 77,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 74 / prod 74 / role 84"
+    },
+    {
+      "player": "Jordan Love",
+      "pos": "QB",
+      "value": 77,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Zay Flowers",
+      "pos": "WR",
+      "value": 77,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "proj 77 / prod 69 / role 85"
+    },
+    {
+      "player": "D'Andre Swift",
+      "pos": "RB",
+      "value": 76,
+      "tier": "RB1-split",
+      "trend": "flat",
+      "note": "proj 84 / prod 83 / role 52"
+    },
+    {
+      "player": "Ashton Jeanty",
+      "pos": "RB",
+      "value": 75,
+      "tier": "RB1",
+      "trend": "up",
+      "note": "proj 66 / prod 73 / role 68"
+    },
+    {
+      "player": "Jonah Coleman",
+      "pos": "RB",
+      "value": 75,
+      "tier": "RB1",
+      "trend": "down",
+      "note": "proj 74 / prod 75 / role 82"
+    },
+    {
+      "player": "Tee Higgins",
+      "pos": "WR",
+      "value": 75,
+      "tier": "WR2",
+      "trend": "flat",
+      "note": "proj 92 / prod 81 / role 40"
+    },
+    {
+      "player": "Malik Nabers",
+      "pos": "WR",
+      "value": 74,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Caleb Williams",
+      "pos": "QB",
+      "value": 73,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Travis Kelce",
+      "pos": "TE",
+      "value": 73,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 79 / prod 79 / role 68"
+    },
+    {
+      "player": "Tyler Warren",
+      "pos": "TE",
+      "value": 73,
+      "tier": "TE1",
+      "trend": "up",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Blake Corum",
+      "pos": "RB",
+      "value": 72,
+      "tier": "RB1-split",
+      "trend": "flat",
+      "note": "proj 82 / prod 67 / role 56"
+    },
+    {
+      "player": "DeVonta Smith",
+      "pos": "WR",
+      "value": 71,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "proj 65 / prod 73 / role 71"
+    },
+    {
+      "player": "Derrick Henry",
+      "pos": "RB",
+      "value": 71,
+      "tier": "RB1",
+      "trend": "down",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Pat Bryant",
+      "pos": "WR",
+      "value": 71,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "proj 85 / prod 98 / role 23"
+    },
+    {
+      "player": "Patrick Mahomes",
+      "pos": "QB",
+      "value": 69,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Spencer Rattler",
+      "pos": "QB",
+      "value": 68,
+      "tier": "QB1",
+      "trend": "up",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "pos": "RB",
+      "value": 67,
+      "tier": "RB1-split",
+      "trend": "flat",
+      "note": "proj 72 / prod 71 / role 48"
+    },
+    {
+      "player": "Drake London",
+      "pos": "WR",
+      "value": 67,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "Parker Washington",
+      "pos": "WR",
+      "value": 67,
+      "tier": "WR1",
+      "trend": "down",
+      "note": "proj 71 / prod 62 / role 67"
+    },
+    {
+      "player": "Garrett Wilson",
+      "pos": "WR",
+      "value": 66,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 52 / prod 60 / role 80"
     },
     {
       "player": "Trevor Lawrence",
       "pos": "QB",
       "value": 66,
-      "tier": "QB",
+      "tier": "QB1",
       "trend": "flat",
-      "note": "W16 18.64 unused (RE). Sat vs WAS insert leftover. Formula 67 is not overlay."
-    },
-    {
-      "player": "Blake Corum",
-      "pos": "RB",
-      "value": 64,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 14.0 (MrB). W17 @ TB start. Formula 69 is not overlay."
+      "note": "SF QB1 floor 45"
     },
     {
       "player": "Bryce Young",
       "pos": "QB",
-      "value": 64,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 15.28 (AO). W17 vs SEA start. Formula 65 is not overlay."
-    },
-    {
-      "player": "Javonte Williams",
-      "pos": "RB",
-      "value": 64,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 5.4 (ADW). W17 vs NYG 53.5 still DAL lead. Formula 82 is not overlay."
-    },
-    {
-      "player": "Jayden Daniels",
-      "pos": "QB",
-      "value": 64,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 15.42 (TH). Sat @ JAX start. Formula 53 is not overlay."
-    },
-    {
-      "player": "Kirk Cousins",
-      "pos": "QB",
-      "value": 64,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 14.34 (QS). W17 @ NYJ start. Formula 60 is not overlay."
-    },
-    {
-      "player": "Nico Collins",
-      "pos": "WR",
-      "value": 64,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 2.8 (WP). MNF @ GB start. Formula 60 is not overlay."
-    },
-    {
-      "player": "Rome Odunze",
-      "pos": "WR",
-      "value": 64,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 8.6 (RE). DET@CHI start. Formula 55 is not overlay."
-    },
-    {
-      "player": "Tee Higgins",
-      "pos": "WR",
-      "value": 64,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 6.8 (QS). TNF vs BAL start. Formula 74 is not overlay."
-    },
-    {
-      "player": "Brock Bowers",
-      "pos": "TE",
-      "value": 62,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 14.5 unused (ZC). Insert leftover championship over Hockenson. Overlay 62. Formula 92 is not overlay."
-    },
-    {
-      "player": "Jared Goff",
-      "pos": "QB",
-      "value": 62,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "MNF 15.0 (WP). DET@CHI 51.5 start. Formula 65 is not overlay."
-    },
-    {
-      "player": "Josh Jacobs",
-      "pos": "RB",
-      "value": 62,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 4.6 (Chaos). MNF vs HOU start. Formula 64 is not overlay."
-    },
-    {
-      "player": "T.J. Hockenson",
-      "pos": "TE",
-      "value": 62,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 6.4 (ZC). Insert Bowers over him championship. Formula 65 is not overlay."
-    },
-    {
-      "player": "Tony Pollard",
-      "pos": "RB",
-      "value": 62,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 18.0 smash (QS). W17 vs PIT start. Formula 83 is not overlay."
-    },
-    {
-      "player": "Matthew Golden",
-      "pos": "WR",
-      "value": 60,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 14.5 (Klemm). MNF vs HOU championship WR2. Formula 84 is not overlay."
-    },
-    {
-      "player": "Drake Maye",
-      "pos": "QB",
-      "value": 58,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "OUT fibula. Vrabel: will NOT practice this week. Out W17 vs DEN. HOLD 58 do not drop. Formula 33 Out is not overlay."
-    },
-    {
-      "player": "Bo Nix",
-      "pos": "QB",
-      "value": 56,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 20.44 (Chaos). SNF @ NE 38.5 start. Formula 49 is not overlay."
-    },
-    {
-      "player": "DJ Moore",
-      "pos": "WR",
-      "value": 40,
-      "tier": "WR",
+      "value": 65,
+      "tier": "QB1",
       "trend": "down",
-      "note": "Official BUF Wed DNP knee. Brady: day-to-day, Friday tell. Recut 56\u219240 GUESS sit-lean. MrB leftover still starting \u2014 SIT. Shakir is the BUF WR. Formula 58 Q is not overlay."
-    },
-    {
-      "player": "Derrick Henry",
-      "pos": "RB",
-      "value": 56,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 0.40 trap (RE). TNF @ CIN sit leftover. Role threat HOLD 56 GUESS. Formula 75 is not overlay."
-    },
-    {
-      "player": "Garrett Wilson",
-      "pos": "WR",
-      "value": 56,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "Sleeper Healthy (hand Q cleared). Overlay 56. ZC leftover still starting Keon Coleman \u2014 INSERT Wilson. MIN Flores tougher than NE."
+      "note": "SF QB1 floor 45"
     },
     {
       "player": "Khalil Shakir",
       "pos": "WR",
-      "value": 56,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "ADW leftover INSERT DONE \u2014 now in the starting lineup. Overlay 56. W16 19.8 unused. BUF@MIA. DJ Moore DNP makes Shakir the BUF WR1."
+      "value": 65,
+      "tier": "WR2",
+      "trend": "up",
+      "note": "proj 56 / prod 79 / role 62"
     },
     {
-      "player": "Sean Tucker",
-      "pos": "RB",
-      "value": 56,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "AO INSERT leftover. Irving OUT. W17 vs LAR. Overlay 56. Formula 30 cap is not overlay."
-    },
-    {
-      "player": "Tyler Warren",
+      "player": "T.J. Hockenson",
       "pos": "TE",
-      "value": 56,
-      "tier": "TE",
+      "value": 65,
+      "tier": "TE1",
       "trend": "flat",
-      "note": "W16 17.80 unused (MrB). Insert leftover. Formula 71 is not overlay."
+      "note": "proj 68 / prod 68 / role 63"
     },
     {
-      "player": "Christian Watson",
-      "pos": "WR",
-      "value": 54,
-      "tier": "WR",
+      "player": "Josh Jacobs",
+      "pos": "RB",
+      "value": 64,
+      "tier": "RB1-split",
       "trend": "flat",
-      "note": "W16 8.06 (ADW). MNF vs HOU start. Formula 82 is not overlay."
+      "note": "proj 78 / prod 58 / role 40"
     },
     {
-      "player": "George Pickens",
-      "pos": "WR",
-      "value": 52,
-      "tier": "WR",
+      "player": "Omarion Hampton",
+      "pos": "RB",
+      "value": 64,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "W16 26.3 smash (TH). W17 vs NYG 53.5 start. Formula 78 is not overlay."
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Chase Brown",
+      "pos": "RB",
+      "value": 63,
+      "tier": "RB1",
+      "trend": "flat",
+      "note": "proj 60 / prod 46 / role 64"
+    },
+    {
+      "player": "C.J. Stroud",
+      "pos": "QB",
+      "value": 62,
+      "tier": "QB1",
+      "trend": "up",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Cam Skattebo",
+      "pos": "RB",
+      "value": 61,
+      "tier": "RB1",
+      "trend": "up",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Jared Goff",
+      "pos": "QB",
+      "value": 61,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45"
     },
     {
       "player": "Jameson Williams",
       "pos": "WR",
-      "value": 52,
-      "tier": "WR",
+      "value": 60,
+      "tier": "WR2",
       "trend": "flat",
-      "note": "MNF 13.0 flipped 5th (RE). DET@CHI start. Formula 62 is not overlay."
+      "note": "proj 58 / prod 67 / role 52"
+    },
+    {
+      "player": "Jayden Daniels",
+      "pos": "QB",
+      "value": 60,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45; buy-low: volume > points"
+    },
+    {
+      "player": "Kirk Cousins",
+      "pos": "QB",
+      "value": 60,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "pos": "RB",
+      "value": 60,
+      "tier": "RB1-split",
+      "trend": "down",
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "Luther Burden III",
+      "pos": "WR",
+      "value": 59,
+      "tier": "WR2",
+      "trend": "flat",
+      "note": "proj 54 / prod 50 / role 60"
+    },
+    {
+      "player": "Nico Collins",
+      "pos": "WR",
+      "value": 59,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 62 / prod 56 / role 48"
+    },
+    {
+      "player": "DJ Moore",
+      "pos": "WR",
+      "value": 58,
+      "tier": "WR1",
+      "trend": "flat",
+      "note": "Questionable x0.95"
     },
     {
       "player": "Jaylen Warren",
       "pos": "RB",
-      "value": 52,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 3.6 (ZC). Championship trap \u2014 Dobbins/Brian Robinson if Bijan sits. Formula 62 is not overlay."
-    },
-    {
-      "player": "Jonah Coleman",
-      "pos": "RB",
-      "value": 52,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 6.7 (ZC bench). DEN committee. Formula 75 is not overlay."
+      "value": 58,
+      "tier": "RB1",
+      "trend": "down",
+      "note": "buy-low: volume > points"
     },
     {
       "player": "Sam LaPorta",
       "pos": "TE",
-      "value": 52,
-      "tier": "TE",
+      "value": 56,
+      "tier": "TE1",
+      "trend": "down",
+      "note": "proj 58 / prod 47 / role 58"
+    },
+    {
+      "player": "Bucky Irving",
+      "pos": "RB",
+      "value": 55,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "MNF 4.0 (WP). DET@CHI start. Formula 58 is not overlay."
+      "note": "Out x0.65; GUESS inputs"
+    },
+    {
+      "player": "Kyren Williams",
+      "pos": "RB",
+      "value": 55,
+      "tier": "RB1-split",
+      "trend": "flat",
+      "note": "proj 46 / prod 60 / role 43"
+    },
+    {
+      "player": "Rome Odunze",
+      "pos": "WR",
+      "value": 55,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 60 / prod 48 / role 42"
     },
     {
       "player": "Braelon Allen",
       "pos": "RB",
-      "value": 48,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 19.50 unused (Chaos). NYJ lead this week not Hall 24. Formula 58 is not overlay."
+      "value": 54,
+      "tier": "RB1",
+      "trend": "down",
+      "note": "proj 44 / prod 50 / role 62"
     },
     {
-      "player": "Drake London",
-      "pos": "WR",
-      "value": 48,
-      "tier": "WR",
+      "player": "Quinshon Judkins",
+      "pos": "RB",
+      "value": 54,
+      "tier": "RB1",
       "trend": "flat",
-      "note": "Official ATL LIMITED concussion. League rule: needs a FULL practice before clearance. Overlay 48 HOLD sit. Dotson 20 (QS) is the fill."
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Aaron Jones Sr.",
+      "pos": "RB",
+      "value": 53,
+      "tier": "RB1",
+      "trend": "down",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Cam Ward",
+      "pos": "QB",
+      "value": 53,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Fernando Mendoza",
+      "pos": "QB",
+      "value": 53,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "value": 53,
+      "tier": "RB1-split",
+      "trend": "flat",
+      "note": "proj 48 / prod 44 / role 54"
+    },
+    {
+      "player": "DK Metcalf",
+      "pos": "WR",
+      "value": 50,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Jameis Winston",
+      "pos": "QB",
+      "value": 50,
+      "tier": "QB1",
+      "trend": "up",
+      "note": "+10 vs last board; SF QB1 floor 45"
+    },
+    {
+      "player": "Anthony Richardson Sr.",
+      "pos": "QB",
+      "value": 49,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Bo Nix",
+      "pos": "QB",
+      "value": 49,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45; buy-low: volume > points"
     },
     {
       "player": "Emeka Egbuka",
       "pos": "WR",
       "value": 48,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 18.9 (TH). W17 vs LAR start. Formula 49 is not overlay."
-    },
-    {
-      "player": "Isaiah Likely",
-      "pos": "TE",
-      "value": 48,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "MNF 19.1 / 40-yd TD (MrB). Recut 36\u219248. W17 @ DAL. Formula 85 is not overlay."
-    },
-    {
-      "player": "Pat Bryant",
-      "pos": "WR",
-      "value": 48,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 22.1 (ZC). SNF @ NE start. Formula 70 is not overlay."
-    },
-    {
-      "player": "Quinshon Judkins",
-      "pos": "RB",
-      "value": 48,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 4.5 (Klemm bench). CLE committee. Formula 49 is not overlay."
-    },
-    {
-      "player": "Rashee Rice",
-      "pos": "WR",
-      "value": 48,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "FULL Wednesday. Klemm leftover still starting Parker \u2014 INSERT Rice. Sat @ LAC 43.5 SoFi. Overlay 48."
-    },
-    {
-      "player": "Rhamondre Stevenson",
-      "pos": "RB",
-      "value": 48,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 6.4 (ADW). SNF vs DEN 38.5 sit-lean. Formula 64 is not overlay."
-    },
-    {
-      "player": "Sam Darnold",
-      "pos": "QB",
-      "value": 48,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 13.22 (ZC bench). W17 @ CAR. Formula 45 floor is not overlay."
-    },
-    {
-      "player": "Travis Kelce",
-      "pos": "TE",
-      "value": 48,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 9.0 (Chaos). Sat vs LAC. Formula 73 is not overlay."
-    },
-    {
-      "player": "Jaylen Waddle",
-      "pos": "WR",
-      "value": 46,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 7.4 (AO). SNF @ NE. Formula 43 is not overlay."
-    },
-    {
-      "player": "Jacory Croskey-Merritt",
-      "pos": "RB",
-      "value": 44,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 20.70 (RE). Sat @ JAX start. Formula 51 is not overlay."
-    },
-    {
-      "player": "Luther Burden III",
-      "pos": "WR",
-      "value": 44,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 3.7 (Chaos). DET@CHI. Formula 61 is not overlay."
-    },
-    {
-      "player": "Omarion Hampton",
-      "pos": "RB",
-      "value": 44,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 9.8 (MrB bench). LAC committee. Formula 65 is not overlay."
-    },
-    {
-      "player": "Shedeur Sanders",
-      "pos": "QB",
-      "value": 44,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 16.68 (RE). W17 vs IND. Formula 48 is not overlay."
-    },
-    {
-      "player": "Spencer Rattler",
-      "pos": "QB",
-      "value": 44,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 30.52 unused (WP). Shough out W17. Insert leftover. GUESS. Formula 65 is not overlay."
-    },
-    {
-      "player": "Cam Ward",
-      "pos": "QB",
-      "value": 42,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 9.5 (Klemm). W17 vs PIT 38 not a smash. Overlay 42. Formula 53 is not overlay."
-    },
-    {
-      "player": "Fernando Mendoza",
-      "pos": "QB",
-      "value": 42,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 11.24 unused (AO). W17 @ ARI. Formula 56 is not overlay."
-    },
-    {
-      "player": "Matthew Stafford",
-      "pos": "QB",
-      "value": 42,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 5.64 (ADW). W17 @ TB toss-up. Formula 45 floor is not overlay."
-    },
-    {
-      "player": "Jameis Winston",
-      "pos": "QB",
-      "value": 40,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "NAMED remaining two (Harbaugh). OWNED TH leftover $0 (drop DeVito). Klemm MISSED. W17 @ DAL 53.5 roof. Overlay 40 GUESS. TH consolation \u2014 Winston is not a championship add anymore."
-    },
-    {
-      "player": "Ladd McConkey",
-      "pos": "WR",
-      "value": 38,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 7.7 (MrB bench). Sat vs KC. Formula 47 is not overlay."
-    },
-    {
-      "player": "Aaron Jones Sr.",
-      "pos": "RB",
-      "value": 36,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 11.00 (RE). MIN split. Formula 56 is not overlay."
-    },
-    {
-      "player": "Baker Mayfield",
-      "pos": "QB",
-      "value": 36,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 16.08 (QS). W17 vs LAR toss-up. Formula 45 floor is not overlay."
-    },
-    {
-      "player": "Cade Klubnik",
-      "pos": "QB",
-      "value": 36,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA. leftover 30 RAN \u2014 Klubnik FAILED. FCFS OPEN. Geno Q LP Wednesday (low-grade MCL). vs MIN Flores 37.5/38.5 dart not smash. Overlay 36 GUESS FA. Klemm n=14 first click NOW."
-    },
-    {
-      "player": "Chase Brown",
-      "pos": "RB",
-      "value": 44,
-      "tier": "RB",
+      "tier": "WR1",
       "trend": "up",
-      "note": "FULL\u00d73 Wednesday. SI/NFL: heading into TNF without an injury designation. Recut 36\u219244 GUESS start. Confirm Thursday inactives. AO starting him vs BAL 51.5. Formula 63 Healthy is not overlay."
+      "note": "buy-low: volume > points"
     },
     {
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "value": 36,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 12.9 unused (RE). Charbs OUT until cleared. Formula 44 is not overlay."
-    },
-    {
-      "player": "Harold Fannin Jr.",
+      "player": "Dalton Kincaid",
       "pos": "TE",
-      "value": 36,
-      "tier": "TE",
+      "value": 47,
+      "tier": "TE1",
       "trend": "flat",
-      "note": "W16 8.4 (WP bench). vs IND. Formula 77 is not overlay."
+      "note": "Questionable x0.95"
     },
     {
       "player": "Jalen Coker",
       "pos": "WR",
-      "value": 36,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 12.3 (Klemm bench). Championship dart vs SEA. Formula 47 is not overlay."
+      "value": 47,
+      "tier": "WR2",
+      "trend": "up",
+      "note": "proj 44 / prod 40 / role 50"
     },
     {
-      "player": "Mike Evans",
-      "pos": "WR",
-      "value": 24,
-      "tier": "WR",
+      "player": "Shedeur Sanders",
+      "pos": "QB",
+      "value": 47,
+      "tier": "QB1",
       "trend": "down",
-      "note": "Official SF Wed DNP Achilles. Shanahan: I'd be surprised if Evans/Deebo practice this week. Recut 36\u219224 GUESS sit. PHI@SF rain anyway. Formula dump Q is not overlay."
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Colston Loveland",
+      "pos": "TE",
+      "value": 46,
+      "tier": "TE1",
+      "trend": "down",
+      "note": "proj 53 / prod 32 / role 26"
+    },
+    {
+      "player": "Ladd McConkey",
+      "pos": "WR",
+      "value": 46,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 48 / prod 33 / role 33"
+    },
+    {
+      "player": "Baker Mayfield",
+      "pos": "QB",
+      "value": 45,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45; buy-low: volume > points"
+    },
+    {
+      "player": "Carson Beck",
+      "pos": "QB",
+      "value": 45,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Daniel Jones",
+      "pos": "QB",
+      "value": 45,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45; buy-low: volume > points"
+    },
+    {
+      "player": "Justin Herbert",
+      "pos": "QB",
+      "value": 45,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45; buy-low: volume > points"
+    },
+    {
+      "player": "Matthew Stafford",
+      "pos": "QB",
+      "value": 45,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "SF QB1 floor 45; buy-low: volume > points"
+    },
+    {
+      "player": "Sam Darnold",
+      "pos": "QB",
+      "value": 45,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "SF QB1 floor 45"
+    },
+    {
+      "player": "Stefon Diggs",
+      "pos": "WR",
+      "value": 45,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "Travis Etienne Jr.",
+      "pos": "RB",
+      "value": 45,
+      "tier": "RB1-split",
+      "trend": "flat",
+      "note": "proj 42 / prod 27 / role 46"
+    },
+    {
+      "player": "AJ Barner",
+      "pos": "TE",
+      "value": 43,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 32 / prod 58 / role 32"
+    },
+    {
+      "player": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "value": 43,
+      "tier": "TE1",
+      "trend": "down",
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "Jaylen Waddle",
+      "pos": "WR",
+      "value": 42,
+      "tier": "WR2",
+      "trend": "flat",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Rashee Rice",
+      "pos": "WR",
+      "value": 41,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 42 / prod 29 / role 25"
+    },
+    {
+      "player": "Woody Marks",
+      "pos": "RB",
+      "value": 41,
+      "tier": "RB1-split",
+      "trend": "down",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "value": 39,
+      "tier": "RB1-split",
+      "trend": "down",
+      "note": "proj 20 / prod 54 / role 43"
     },
     {
       "player": "Tyler Allgeier",
       "pos": "RB",
+      "value": 39,
+      "tier": "RB1-split",
+      "trend": "down",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Denzel Boston",
+      "pos": "WR",
       "value": 36,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 14.5 (Chaos). ARI committee. Formula 44 is not overlay."
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 40 / prod 19 / role 35"
+    },
+    {
+      "player": "Mike Evans",
+      "pos": "WR",
+      "value": 36,
+      "tier": "WR1",
+      "trend": "down",
+      "note": "-17 vs last board; Questionable x0.95"
     },
     {
       "player": "Makai Lemon",
       "pos": "WR",
       "value": 34,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 5.4 (Klemm bench). PHI@SF rain. Formula 34 is overlay-match."
+      "tier": "WR2",
+      "trend": "up",
+      "note": "buy-low: volume > points"
     },
     {
-      "player": "Anthony Richardson Sr.",
+      "player": "Drake Maye",
       "pos": "QB",
-      "value": 32,
-      "tier": "QB",
+      "value": 33,
+      "tier": "QB1",
       "trend": "flat",
-      "note": "W16 22.42 (RE). Q arm. W17 @ CLE. Formula 48 Q is not overlay."
-    },
-    {
-      "player": "Cam Skattebo",
-      "pos": "RB",
-      "value": 32,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "MNF 3.3 unused Chaos bench. Recut 44\u219232 GUESS \u2014 Tracy led 13-to-7. W17 @ DAL committee. Formula 63 is not overlay."
-    },
-    {
-      "player": "Drew Allar",
-      "pos": "QB",
-      "value": 32,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA NAMED W17 @ TEN 38. leftover 30 RAN \u2014 Allar FAILED. FCFS OPEN. Overlay 32 GUESS FA. Klemm second click after Klubnik."
-    },
-    {
-      "player": "Kyle Pitts Sr.",
-      "pos": "TE",
-      "value": 32,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "Official ATL LIMITED foot. Overlay 32. London still sit \u2014 Pitts is not a smash fill. RE leftover starter."
-    },
-    {
-      "player": "Travis Etienne Jr.",
-      "pos": "RB",
-      "value": 32,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 6.2 (WP). Committee with Estime. W17 @ ATL. Formula 49 is not overlay."
-    },
-    {
-      "player": "Dalton Kincaid",
-      "pos": "TE",
-      "value": 28,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 14.6 (ADW). Positive eval. W17 @ MIA start-lean. Formula 47 Q is not overlay."
-    },
-    {
-      "player": "Deebo Samuel Sr.",
-      "pos": "WR",
-      "value": 16,
-      "tier": "WR",
-      "trend": "down",
-      "note": "Official SF Wed DNP shoulder. Shanahan surprised if they practice. Recut 28\u219216 GUESS sit. ADW bench. Formula Q is not overlay."
-    },
-    {
-      "player": "Jordan Addison",
-      "pos": "WR",
-      "value": 28,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 4.7 (TH bench). Addison window closed MNF. Formula 34 is not overlay."
-    },
-    {
-      "player": "Zach Charbonnet",
-      "pos": "RB",
-      "value": 28,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "Sleeper Q concussion. Macdonald: expected to practice Wednesday; official SEA participation MISSING. Overlay 28 GUESS. MrB leftover still starting \u2014 SIT until official file + cleared."
-    },
-    {
-      "player": "Antonio Williams",
-      "pos": "WR",
-      "value": 24,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "GUESS FA skip championship. Not in formula dump."
-    },
-    {
-      "player": "Audric Estime",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "GUESS FA. W16 15-79-2. Committee with Etienne. W17 @ ATL. Not in formula dump."
-    },
-    {
-      "player": "Bhayshul Tuten",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 11.5 (TH). Sat vs WAS. Formula 70 is not overlay."
-    },
-    {
-      "player": "Breece Hall",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 7.0 (Chaos). Allen is the NYJ lead. Formula 30 cap is not overlay."
-    },
-    {
-      "player": "Geno Smith",
-      "pos": "QB",
-      "value": 24,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "Sleeper Q low-grade MCL. Glenn: limited Wednesday estimate. Starts W17 if healthy. Overlay 24 GUESS. Klubnik 36 FA still the must-add. MrB leftover still starting \u2014 sit until named."
-    },
-    {
-      "player": "Jeremiyah Love",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 12.30 (WP IR/bench). Still not ARI lead. GUESS. Formula 30 cap is not overlay."
-    },
-    {
-      "player": "Justice Hill",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "GUESS FA. W16 16-102-1. Henry cuff TNF @ CIN. Not in formula dump."
-    },
-    {
-      "player": "Marvin Harrison Jr.",
-      "pos": "WR",
-      "value": 24,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 15.6 unused (WP). Insert leftover. Formula 28 is not overlay."
-    },
-    {
-      "player": "Raheim Sanders",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 0.9 (WP). CLE committee. Formula 22 is not overlay."
-    },
-    {
-      "player": "Stefon Diggs",
-      "pos": "WR",
-      "value": 24,
-      "tier": "WR",
-      "trend": "down",
-      "note": "Q illness. Official WAS Wednesday DNP (Saturday @ JAX). Overlay 24 GUESS. AO leftover still starting \u2014 SIT, insert Flowers TNF. Recut 36\u219224 HOLD."
-    },
-    {
-      "player": "Tank Bigsby",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 12.7 unused (AO). PHI committee. Formula 30 cap is not overlay."
-    },
-    {
-      "player": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "value": 24,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "FA. leftover empty of this name. Led Skattebo MNF. Committee @ DAL 53.5. Overlay 24 GUESS FA. After the QBs."
-    },
-    {
-      "player": "Chig Okonkwo",
-      "pos": "TE",
-      "value": 22,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 3.6 (ADW bench). Formula 26 is not overlay."
-    },
-    {
-      "player": "Brian Robinson Jr.",
-      "pos": "RB",
-      "value": 20,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "FA. ZC dropped him leftover for Perine $2. Bijan FULL/confident \u2014 skip. Overlay 20 FA skip."
-    },
-    {
-      "player": "Caleb Douglas",
-      "pos": "WR",
-      "value": 20,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "GUESS FA. Championship skip over QB streamers. Not in formula dump."
-    },
-    {
-      "player": "Daniel Jones",
-      "pos": "QB",
-      "value": 20,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 6.84 (Chaos). ATL job after Dalton skip. Formula 45 floor is not overlay."
-    },
-    {
-      "player": "Denzel Boston",
-      "pos": "WR",
-      "value": 20,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 16.4 (ADW) Q abdomen. Shakir is the insert. Formula 35 Q is not overlay."
-    },
-    {
-      "player": "J.K. Dobbins",
-      "pos": "RB",
-      "value": 20,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 9.4 (ZC bench). JAX split. Championship fill if Warren sits. Formula 26 is not overlay."
+      "note": "Out x0.65"
     },
     {
       "player": "Jahan Dotson",
       "pos": "WR",
-      "value": 20,
-      "tier": "WR",
+      "value": 33,
+      "tier": "WR2",
+      "trend": "up",
+      "note": "proj 27 / prod 44 / role 17"
+    },
+    {
+      "player": "Jordan Addison",
+      "pos": "WR",
+      "value": 33,
+      "tier": "WR2",
+      "trend": "up",
+      "note": "proj 33 / prod 25 / role 19"
+    },
+    {
+      "player": "Tre Tucker",
+      "pos": "WR",
+      "value": 32,
+      "tier": "WR1",
+      "trend": "up",
+      "note": "proj 29 / prod 21 / role 38"
+    },
+    {
+      "player": "Breece Hall",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
       "trend": "flat",
-      "note": "W16 10.20 unused (QS). London DTD fill. Formula 33 is not overlay."
+      "note": "committee RB 39% cap 30"
+    },
+    {
+      "player": "Emmett Johnson",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 28% cap 30"
+    },
+    {
+      "player": "Jeremiyah Love",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 27% cap 30"
+    },
+    {
+      "player": "Jordan Mason",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 39% cap 30"
+    },
+    {
+      "player": "Kyle Monangai",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "Out x0.65; committee RB 30% cap 30; GUESS inputs"
+    },
+    {
+      "player": "Pat Freiermuth",
+      "pos": "TE",
+      "value": 30,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "RJ Harvey",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 22% cap 30"
+    },
+    {
+      "player": "Sean Tucker",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 18% cap 30"
+    },
+    {
+      "player": "Tank Bigsby",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 19% cap 30"
+    },
+    {
+      "player": "Zach Charbonnet",
+      "pos": "RB",
+      "value": 30,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "Questionable x0.95; committee RB 29% cap 30"
+    },
+    {
+      "player": "Marvin Harrison Jr.",
+      "pos": "WR",
+      "value": 29,
+      "tier": "WR2",
+      "trend": "up",
+      "note": "proj 21 / prod 23 / role 9"
+    },
+    {
+      "player": "Brenton Strange",
+      "pos": "TE",
+      "value": 28,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 26 / prod 21 / role 16"
+    },
+    {
+      "player": "Geno Smith",
+      "pos": "QB",
+      "value": 28,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "Questionable x0.95; buy-low: volume > points"
+    },
+    {
+      "player": "Jalen Hurts",
+      "pos": "QB",
+      "value": 28,
+      "tier": "QB1",
+      "trend": "up",
+      "note": "IR x0.50; GUESS inputs"
+    },
+    {
+      "player": "Drew Lock",
+      "pos": "QB",
+      "value": 27,
+      "tier": "QB1",
+      "trend": "flat",
+      "note": "IR x0.50; GUESS inputs"
+    },
+    {
+      "player": "Chig Okonkwo",
+      "pos": "TE",
+      "value": 26,
+      "tier": "TE1",
+      "trend": "up",
+      "note": "buy-low: volume > points"
     },
     {
       "player": "Samaje Perine",
       "pos": "RB",
-      "value": 20,
-      "tier": "RB",
+      "value": 26,
+      "tier": "committee",
+      "trend": "up",
+      "note": "committee RB 37% cap 30; buy-low: volume > points"
+    },
+    {
+      "player": "J.K. Dobbins",
+      "pos": "RB",
+      "value": 25,
+      "tier": "committee",
       "trend": "down",
-      "note": "OWNED ZC leftover $2 (drop Brian Robinson Jr.). Upgraded FULL Wednesday. Brown FULL\u00d73 / no designation \u2014 Perine is a cuff, not a TNF start. Overlay 20 GUESS. Recut 28\u219220 HOLD."
+      "note": "committee RB 28% cap 30"
     },
     {
-      "player": "AJ Barner",
-      "pos": "TE",
-      "value": 16,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 8.8 (TH). Formula 41 is not overlay."
-    },
-    {
-      "player": "Andy Dalton",
-      "pos": "QB",
-      "value": 16,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA skip. Jones named ATL."
-    },
-    {
-      "player": "Carnell Tate",
+      "player": "Michael Wilson",
       "pos": "WR",
-      "value": 16,
+      "value": 25,
       "tier": "WR",
       "trend": "flat",
-      "note": "OUT ankle FA skip."
+      "note": "IR x0.50; GUESS inputs"
     },
     {
-      "player": "Carson Beck",
+      "player": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "value": 24,
+      "tier": "WR2",
+      "trend": "down",
+      "note": "-10 vs last board; Questionable x0.95"
+    },
+    {
+      "player": "Adonai Mitchell",
+      "pos": "WR",
+      "value": 23,
+      "tier": "WR",
+      "trend": "up",
+      "note": "proj 19 / prod 12 / role 21"
+    },
+    {
+      "player": "Lamar Jackson",
       "pos": "QB",
-      "value": 16,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 3 INT / 3.04 (RE). NAMED W17 vs LV \u2014 not a 10-team SF1. Formula 45 floor is not overlay."
+      "value": 23,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "IR x0.50; GUESS inputs"
     },
     {
-      "player": "Colston Loveland",
+      "player": "Mark Andrews",
       "pos": "TE",
-      "value": 16,
-      "tier": "TE",
+      "value": 23,
+      "tier": "TE1",
       "trend": "flat",
-      "note": "W16 3.7 (Chaos). Not a 10-team TE1. Formula 46 is not overlay."
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Rico Dowdle",
+      "pos": "RB",
+      "value": 22,
+      "tier": "committee",
+      "trend": "down",
+      "note": "committee RB 27% cap 30; buy-low: volume > points"
     },
     {
       "player": "Davante Adams",
       "pos": "WR",
-      "value": 16,
+      "value": 21,
+      "tier": "WR",
+      "trend": "up",
+      "note": "IR x0.50; GUESS inputs"
+    },
+    {
+      "player": "Keon Coleman",
+      "pos": "WR",
+      "value": 19,
+      "tier": "WR",
+      "trend": "up",
+      "note": "proj 15 / prod 6 / role 15"
+    },
+    {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "value": 18,
       "tier": "WR",
       "trend": "flat",
-      "note": "IR. McVay less likely than likely vs TB. Formula 19 IR is not overlay."
+      "note": "buy-low: volume > points"
     },
     {
-      "player": "Quinn Ewers",
+      "player": "J.J. McCarthy",
       "pos": "QB",
-      "value": 16,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA skip."
+      "value": 18,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "Out x0.65; buy-low: volume > points; GUESS inputs"
     },
     {
-      "player": "Savion Williams",
+      "player": "Malachi Fields",
+      "pos": "WR",
+      "value": 18,
+      "tier": "WR2",
+      "trend": "down",
+      "note": "buy-low: volume > points"
+    },
+    {
+      "player": "Rachaad White",
+      "pos": "RB",
+      "value": 18,
+      "tier": "committee",
+      "trend": "down",
+      "note": "committee RB 24% cap 30"
+    },
+    {
+      "player": "Raheim Sanders",
+      "pos": "RB",
+      "value": 18,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "committee RB 19% cap 30"
+    },
+    {
+      "player": "Deshaun Watson",
+      "pos": "QB",
+      "value": 17,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "IR x0.50; buy-low: volume > points; GUESS inputs"
+    },
+    {
+      "player": "Tucker Kraft",
+      "pos": "TE",
+      "value": 17,
+      "tier": "TE",
+      "trend": "flat",
+      "note": "IR x0.50; GUESS inputs"
+    },
+    {
+      "player": "Xavier Worthy",
+      "pos": "WR",
+      "value": 17,
+      "tier": "WR",
+      "trend": "up",
+      "note": "Questionable x0.95"
+    },
+    {
+      "player": "Mike Gesicki",
+      "pos": "TE",
+      "value": 16,
+      "tier": "TE1",
+      "trend": "down",
+      "note": "proj 11 / prod 16 / role 0"
+    },
+    {
+      "player": "Tank Dell",
       "pos": "WR",
       "value": 16,
       "tier": "WR",
-      "trend": "flat",
-      "note": "FA. Championship skip over QB streamers."
+      "trend": "up",
+      "note": "Questionable x0.95"
     },
     {
-      "player": "Tanner McKee",
+      "player": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "value": 15,
+      "tier": "committee",
+      "trend": "up",
+      "note": "committee RB 18% cap 30"
+    },
+    {
+      "player": "Jerry Jeudy",
+      "pos": "WR",
+      "value": 14,
+      "tier": "WR",
+      "trend": "flat",
+      "note": "proj 4 / prod 10 / role 9"
+    },
+    {
+      "player": "De'Von Achane",
+      "pos": "RB",
+      "value": 13,
+      "tier": "committee",
+      "trend": "down",
+      "note": "IR x0.50; committee RB 11% cap 30; GUESS inputs"
+    },
+    {
+      "player": "Devin Singletary",
+      "pos": "RB",
+      "value": 13,
+      "tier": "committee",
+      "trend": "down",
+      "note": "committee RB 22% cap 30"
+    },
+    {
+      "player": "Malik Willis",
       "pos": "QB",
-      "value": 16,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA skip."
-    },
-    {
-      "player": "Tommy DeVito",
-      "pos": "QB",
-      "value": 16,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "W16 1.96 benched (TH). SNF vs DEN 38.5 sit. Formula 45 floor is not overlay."
-    },
-    {
-      "player": "Tommy Tremble",
-      "pos": "TE",
-      "value": 16,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 -0.1 (QS). Formula 10 is not overlay."
+      "value": 13,
+      "tier": "QB1",
+      "trend": "down",
+      "note": "IR x0.50; buy-low: volume > points; GUESS inputs"
     },
     {
       "player": "Brian Thomas Jr.",
@@ -1199,199 +1351,47 @@
       "value": 12,
       "tier": "WR",
       "trend": "flat",
-      "note": "Hamstring. Official JAX Wednesday DNP\u00d72. Overlay 12. WP leftover still starting \u2014 SIT."
-    },
-    {
-      "player": "Dallas Goedert",
-      "pos": "TE",
-      "value": 12,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "FA skip."
-    },
-    {
-      "player": "J.J. McCarthy",
-      "pos": "QB",
-      "value": 12,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "OUT fractured right thumb. Harbaugh non-surgical GUESS / NBC surgery CONFLICT. Overlay 12 HOLD. TH sit. Winston 40 is OWNED TH."
-    },
-    {
-      "player": "Joe Mixon",
-      "pos": "RB",
-      "value": 12,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "GUESS FA skip leftover."
-    },
-    {
-      "player": "Mark Andrews",
-      "pos": "TE",
-      "value": 12,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 6.4 (QS). TNF @ CIN. Formula 25 is not overlay."
-    },
-    {
-      "player": "Roschon Johnson",
-      "pos": "RB",
-      "value": 12,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "FA skip. Swift is the back."
-    },
-    {
-      "player": "Zachariah Branch",
-      "pos": "WR",
-      "value": 12,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "FA skip."
-    },
-    {
-      "player": "Behren Morton",
-      "pos": "QB",
-      "value": 8,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA skip. DeVito is the NE name."
-    },
-    {
-      "player": "Courtland Sutton",
-      "pos": "WR",
-      "value": 8,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 1.3 (QS). Trap. Formula 19 is not overlay."
-    },
-    {
-      "player": "Emmett Johnson",
-      "pos": "RB",
-      "value": 8,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "W16 4.3 (TH starter). Championship trap. Formula 30 cap is not overlay."
-    },
-    {
-      "player": "Isiah Pacheco",
-      "pos": "RB",
-      "value": 8,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "Official DET Wednesday FP (walkthrough). Overlay 8 sit. Gibbs is the lead. Not a 10-team start."
-    },
-    {
-      "player": "Jakobi Meyers",
-      "pos": "WR",
-      "value": 8,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "FA skip. One TD trap."
-    },
-    {
-      "player": "Joe Milton",
-      "pos": "QB",
-      "value": 8,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA IR ankle skip."
-    },
-    {
-      "player": "Kedon Slovis",
-      "pos": "QB",
-      "value": 8,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA Out skip."
-    },
-    {
-      "player": "Keon Coleman",
-      "pos": "WR",
-      "value": 8,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 1.7 (ZC starter). Championship TRAP \u2014 insert G. Wilson. Overlay 8."
-    },
-    {
-      "player": "Kyle Monangai",
-      "pos": "RB",
-      "value": 8,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "OUT MCL 2\u20134 weeks (QS). Formula 24 is not overlay."
-    },
-    {
-      "player": "Malik Willis",
-      "pos": "QB",
-      "value": 8,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "OUT core-muscle surgery ROS. Formula 16 Out is not overlay."
-    },
-    {
-      "player": "Mason Rudolph",
-      "pos": "QB",
-      "value": 8,
-      "tier": "QB",
-      "trend": "flat",
-      "note": "FA Out hamstring skip."
-    },
-    {
-      "player": "Michael Mayer",
-      "pos": "TE",
-      "value": 8,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "OUT knee FA skip."
-    },
-    {
-      "player": "Mike Gesicki",
-      "pos": "TE",
-      "value": 8,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "W16 7.6 unused (Klemm). TNF dart. Formula 20 is not overlay."
-    },
-    {
-      "player": "Parker Washington",
-      "pos": "WR",
-      "value": 8,
-      "tier": "WR",
-      "trend": "flat",
-      "note": "W16 0.9 (Klemm starter). Championship TRAP \u2014 insert Rice. Official JAX FULL Wednesday (shoulder). Formula 68 is not overlay."
-    },
-    {
-      "player": "Pat Freiermuth",
-      "pos": "TE",
-      "value": 8,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "Official PIT Wednesday LIMITED knee/hamstring (AM aggregator Out). Overlay 8 sit. Recut tag only \u2014 value HOLD."
-    },
-    {
-      "player": "Saquon Barkley",
-      "pos": "RB",
-      "value": 8,
-      "tier": "RB",
-      "trend": "flat",
-      "note": "FA IR season-ending skip."
-    },
-    {
-      "player": "Tucker Kraft",
-      "pos": "TE",
-      "value": 8,
-      "tier": "TE",
-      "trend": "flat",
-      "note": "IR MCL season-ending. Formula 19 IR is not overlay."
+      "note": "Questionable x0.95"
     },
     {
       "player": "Will Howard",
       "pos": "QB",
-      "value": 8,
-      "tier": "QB",
+      "value": 12,
+      "tier": "QB2",
       "trend": "flat",
-      "note": "W16 4 INT / 0.64 (RE). Allar named over him. Formula 12 is not overlay."
+      "note": "GUESS inputs"
+    },
+    {
+      "player": "Jadarian Price",
+      "pos": "RB",
+      "value": 11,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "IR x0.50; committee RB 16% cap 30; GUESS inputs"
+    },
+    {
+      "player": "Tommy Tremble",
+      "pos": "TE",
+      "value": 10,
+      "tier": "TE1",
+      "trend": "flat",
+      "note": "proj 0 / prod 0 / role 8"
+    },
+    {
+      "player": "TreVeyon Henderson",
+      "pos": "RB",
+      "value": 9,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "IR x0.50; committee RB 15% cap 30; GUESS inputs"
+    },
+    {
+      "player": "Isiah Pacheco",
+      "pos": "RB",
+      "value": 7,
+      "tier": "committee",
+      "trend": "flat",
+      "note": "Questionable x0.95; committee RB 4% cap 30"
     }
   ],
   "players": [
@@ -6047,16 +6047,16 @@
     }
   ],
   "must_act_today": [
-    "Wednesday PM championship week. leftover last_ran 30 RAN. W17 txs 0. W16 leftover processed Winston TH $0 (drop DeVito) and Perine ZC $2 (drop Brian Robinson). FCFS OPEN. Trade deadline CLOSED. W16 FULLY CLOSED. First lock Thu 8:15 BAL@CIN. display_week 17 CLEARED. Championship CONFIRMED Klemm vs ZC matchup_id=1. 3rd CONFIRMED QS vs ADW matchup_id=2.",
-    "MUST ACT FCFS NOW: Klubnik FIRST ($0 click; leftover FAILED) then Allar. Klemm n=14 can add two. Winston is GONE to TH \u2014 Purdy rain hedge is Klubnik/Allar, not Winston. Sit Parker, insert Rice.",
-    "ZC: insert G. Wilson (Healthy) over Coleman; insert Bowers over Hockenson. Lamb protocol DNP sit-lean. Perine OWNED cuff \u2014 do not start over Swift/Warren. $16. n=15.",
-    "ADW 3rd: Shakir INSERT DONE. Sit Stevenson Q / Boston. DJ Moore is MrB not ADW.",
-    "AO: Chase Brown FULL\u00d73 / no designation TNF start \u2014 still wait Thursday inactives (recut 36\u219244). Sit Diggs DNP, insert Flowers TNF. Insert Tucker/Herbert. Burrow TNF keep.",
-    "MrB: sit Geno Q LP + Charbs Q (official SEA file MISSING) + DJ Moore Wed DNP. Consolation already lost.",
-    "Klemm: Bijan FULL/confident START-lean recut 82\u219288 \u2014 insert over Judkins. Purdy HOLD 68 rain trap. Winston miss is locked.",
-    "Evans 36\u219224 / Deebo 28\u219216 Shanahan surprised if they practice. DJ Moore 56\u219240 Wed DNP sit-lean.",
-    "Do not bid owned names (Winston/Perine/Rattler/Tucker/G. Wilson/Allen/Dotson/Rice/McCarthy/Skattebo).",
-    "Overlay recuts vs Wed 07:07 AM: Bijan 82\u219288, Chase Brown 36\u219244, Evans 36\u219224, Deebo 28\u219216, DJ Moore 56\u219240. Do not mix formula dump with overlay."
+    "Wednesday AM championship week. leftover last_ran 29 NOT YET ~8:05. W17 txs 0. FCFS OPEN until leftover. Trade deadline CLOSED. W16 FULLY CLOSED. First lock Thu 8:15 BAL@CIN. display_week 17 CLEARED. Championship CONFIRMED Klemm vs ZC matchup_id=1. 3rd CONFIRMED QS vs ADW matchup_id=2.",
+    "MUST ACT: leftover/FCFS Winston FIRST ($3-$8 NAMED @ DAL 53.5) then Klubnik ($3-$8). Klemm n=14 can add two. Sit Parker, insert Rice. Purdy = 98% rain / 40.5 trap recut 72\u219268.",
+    "ZC: insert G. Wilson (Healthy) over Coleman; insert Bowers over Hockenson. Lamb protocol sit-lean. Do not dump Lamb 70 / Irving 70 / Bijan 82.",
+    "ADW 3rd: insert Shakir leftover. QS 3rd: Maye already benched \u2014 keep it. Dotson if London sits.",
+    "AO: Chase Brown FULL Wed / Sleeper Active start-lean \u2014 still wait Thursday inactives (recut 24\u219236). Sit Diggs DNP, insert Flowers TNF. Insert Tucker/Herbert leftover.",
+    "MrB: sit Geno Q + Charbs Q. Macdonald optimistic is not a start until cleared.",
+    "Winston is NAMED vs DAL 53.5. leftover Wednesday NOT YET \u2014 still FA. Klubnik/Allar/Tracy/Perine still FA.",
+    "RE 5th LOCK 97.9 vs Chaos 86.2. Chaos Skattebo 3.3 wasted \u2014 window closed.",
+    "Do not bid owned names (Rattler/Tucker/G. Wilson/Allen/Dotson/Rice/McCarthy/Skattebo).",
+    "Overlay recuts vs Tue 05:03 PM: Chase Brown 24\u219236, Perine 28\u219220, Diggs 36\u219224, Purdy 72\u219268. Do not mix formula dump with overlay."
   ],
   "injuries": [
     {
@@ -6064,39 +6064,39 @@
       "pos": "RB",
       "team": "ATL",
       "status": "Questionable",
-      "note": "Official ATL FULL Wednesday (knee). Bijan: confident he will play vs NO. Stefanski: play if healthy. Recut 82\u219288 GUESS START-lean. Klemm insert over Judkins.",
-      "replacement": "Brian Robinson Jr. 20 FA (ZC dropped leftover). Skip if Bijan plays."
+      "note": "Sleeper Q knee (was Out). Stefanski: play if healthy. Official ATL Wednesday practice MISSING. Aggregator Out/DNP CONFLICT. Sit-not-dump HOLD 82.",
+      "replacement": "Brian Robinson Jr. 20 (ZC) was 8-29 / 4.20 \u2014 W17 vs NO if Bijan sits."
     },
     {
       "player": "Drake London",
       "pos": "WR",
       "team": "ATL",
       "status": "Questionable",
-      "note": "Official ATL LIMITED concussion. Needs a FULL practice before clearance. Overlay 48 HOLD sit. Friday designation.",
-      "replacement": "Jahan Dotson 20 OWNED QS."
+      "note": "Sleeper Q concussion (was Out). Official ATL practice MISSING. HOLD 48.",
+      "replacement": "Jahan Dotson 20 OWNED QS \u2014 10.20 unused W16."
     },
     {
       "player": "Bucky Irving",
       "pos": "RB",
       "team": "TB",
       "status": "Out",
-      "note": "OUT personal + ankle. Official TB Wednesday DNP. Bowles keep-on-53 vs season-ending CONFLICT. Overlay 70 HOLD sit-not-dump.",
-      "replacement": "Sean Tucker 56 (AO) is the TB lead \u2014 W17 vs LAR."
+      "note": "OUT personal. Bowles possibly return / keep on 53 vs Yahoo/PFN season-ending CONFLICT. Sit-not-dump HOLD 70.",
+      "replacement": "Sean Tucker 56 (AO) is the TB lead \u2014 20.40 unused W16. W17 vs LAR."
     },
     {
       "player": "Mike Evans",
       "pos": "WR",
       "team": "SF",
       "status": "Questionable",
-      "note": "Official SF Wed DNP Achilles. Shanahan: I'd be surprised if they practice this week. Recut 36\u219224 GUESS sit. Rain anyway.",
-      "replacement": "No 10-team WR1 fill. PHI@SF 99% rain."
+      "note": "Sleeper Q Achilles (was Out). Shanahan will not rule out W17 vs PHI \u2014 conservative sit (rain). HOLD 36. Official SF practice MISSING.",
+      "replacement": "No 10-team WR1 fill. PHI@SF rain anyway."
     },
     {
       "player": "Deebo Samuel Sr.",
       "pos": "WR",
       "team": "SF",
       "status": "Questionable",
-      "note": "Official SF Wed DNP shoulder. Shanahan surprised if they practice. Recut 28\u219216 GUESS sit.",
+      "note": "Sleeper Q shoulder (was Out). Shanahan will not rule out \u2014 conservative sit. HOLD 28. Official SF practice MISSING.",
       "replacement": "Skip."
     },
     {
@@ -6105,14 +6105,14 @@
       "team": "NE",
       "status": "Out",
       "note": "OUT fibula. Vrabel: will NOT practice this week. Out W17 vs DEN. HOLD 58 do not drop.",
-      "replacement": "Tommy DeVito 16 (TH dropped him leftover) FA \u2014 sit vs DEN 38.5 / 27\u00b0."
+      "replacement": "Tommy DeVito 16 (TH) \u2014 sit vs DEN 38.5 / 27\u00b0."
     },
     {
       "player": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
       "status": "Questionable",
-      "note": "Sleeper Q concussion. Macdonald expected Wednesday practice; official SEA participation MISSING. Overlay 28 GUESS. MrB sit until cleared.",
+      "note": "Sleeper Q concussion (was Out). Macdonald optimistic Sunday vs CAR. Overlay 28 GUESS. Official SEA practice MISSING. MrB leftover still starting \u2014 sit until cleared.",
       "replacement": "Emanuel Wilson 36 (RE owned). Mixon FA skip."
     },
     {
@@ -6127,16 +6127,16 @@
       "player": "Chase Brown",
       "pos": "RB",
       "team": "CIN",
-      "status": "Healthy",
-      "note": "FULL\u00d73 Wednesday. SI/NFL: no injury designation TNF vs BAL. Overlay 44 GUESS start. Confirm Thursday inactives. Recut 36\u219244.",
-      "replacement": "Samaje Perine 20 OWNED ZC FULL \u2014 cuff only if Brown inactive."
+      "status": "Questionable",
+      "note": "Sleeper Active; NFL Q ankle + FULL Wednesday. Overlay 36 GUESS start-lean. Confirm Thursday inactives. Recut 24\u219236.",
+      "replacement": "Samaje Perine 20 FA LIMITED Q knee \u2014 stash only if Brown inactive."
     },
     {
       "player": "Pat Freiermuth",
       "pos": "TE",
       "team": "PIT",
       "status": "Questionable",
-      "note": "Official PIT Wednesday LIMITED knee/hamstring. Overlay 8 sit.",
+      "note": "Sleeper Q knee. Aggregator Out/DNP. Overlay 8 sit.",
       "replacement": "Kyle Pitts already in (RE). Allar is the PIT streamer, not a TE."
     },
     {
@@ -6144,15 +6144,15 @@
       "pos": "WR",
       "team": "DAL",
       "status": "Questionable",
-      "note": "Still in concussion protocol. Official DAL Wednesday DNP. Overlay 70 GUESS sit-lean. ZC insert G. Wilson. Do not dump.",
-      "replacement": "George Pickens 52 (TH). ZC insert G. Wilson 56."
+      "note": "Concussion protocol (Schottenheimer) + Sleeper Q shoulder CONFLICT. Overlay 70 GUESS. ZC sit-lean vs NYG.",
+      "replacement": "George Pickens 52 (TH) already. ZC insert G. Wilson 56."
     },
     {
       "player": "Brian Thomas Jr.",
       "pos": "WR",
       "team": "JAX",
       "status": "Questionable",
-      "note": "Hamstring. Official JAX Wednesday DNP\u00d72. Overlay 12. WP leftover still starting \u2014 SIT.",
+      "note": "Hamstring. Official Wednesday DNP. Overlay 12. WP leftover still starting \u2014 SIT.",
       "replacement": "Parker Washington is not the fill (0.9). MHJ/Rattler leftover for WP."
     },
     {
@@ -6160,15 +6160,15 @@
       "pos": "QB",
       "team": "NYJ",
       "status": "Questionable",
-      "note": "Sleeper Q low-grade MCL. Glenn: limited Wednesday estimate. Overlay 24 GUESS. Klubnik 36 FA still the must-add.",
-      "replacement": "Cade Klubnik 36 FA \u2014 leftover FAILED, FCFS NOW. vs MIN Flores 37.5/38.5 dart."
+      "note": "Sleeper Q (was Out). Rapoport low-grade MCL. Glenn: starts W17 if healthy. Official NYJ practice MISSING. Overlay 24 GUESS.",
+      "replacement": "Cade Klubnik 36 FA \u2014 must-add. W17 vs MIN Flores 37.5 dart."
     },
     {
       "player": "Isiah Pacheco",
       "pos": "RB",
       "team": "DET",
       "status": "Questionable",
-      "note": "Official DET Wednesday FP (walkthrough). Overlay 8 sit. Gibbs is the lead.",
+      "note": "Sleeper Q ankle (was Out). Overlay 8 sit. Gibbs played 22.4.",
       "replacement": "Gibbs 94 is the lead."
     },
     {
@@ -6288,15 +6288,15 @@
       "pos": "QB",
       "team": "NYG",
       "status": "Out",
-      "note": "OUT. Harbaugh: fractured right thumb, out a few weeks, non-surgical GUESS. NBC surgery CONFLICT. Overlay 12 HOLD. TH owns. Winston already added.",
-      "replacement": "Jameis Winston 40 OWNED TH NAMED remaining two."
+      "note": "OUT. Harbaugh: fractured right thumb, out a few weeks, non-surgical GUESS. NBC surgery/season-ending CONFLICT. Overlay 12 HOLD. TH owns.",
+      "replacement": "Jameis Winston 40 FA NAMED remaining two \u2014 W17 @ DAL 53.5 smash streamer. Must-add."
     },
     {
       "player": "Amon-Ra St. Brown",
       "pos": "WR",
       "team": "DET",
       "status": "Healthy",
-      "note": "Official DET Wednesday FP (walkthrough estimate) through broken rib. Overlay 82. DET@CHI 49.5 START.",
+      "note": "Played MNF 5-104 / 12.9 through broken rib. Overlay 82. DET@CHI 49.5 start.",
       "replacement": "Jameson 52 is the WR2."
     },
     {
@@ -6304,8 +6304,8 @@
       "pos": "RB",
       "team": "DET",
       "status": "Questionable",
-      "note": "Sleeper Q hip bone bruise; said he'll play. Extra day after MNF \u2014 not on Lions Wednesday walkthrough (ARSB/Pacheco FP). Overlay 94 START. DET@CHI 49.5.",
-      "replacement": "Pacheco FP but overlay 8 sit. Vaki NP ribs \u2014 skip."
+      "note": "Sleeper Q hip. Bone bruise; Gibbs said he'll play vs CHI. Campbell: contusion, we'll see. Overlay 94 START. Extra day after MNF. DET@CHI 49.5.",
+      "replacement": "Pacheco Q sit 8. Sione Vaki only if Gibbs sits \u2014 not a 10-team add."
     },
     {
       "player": "Garrett Wilson",
@@ -6320,15 +6320,15 @@
       "pos": "WR",
       "team": "BUF",
       "status": "Questionable",
-      "note": "Official BUF Wednesday DNP knee. Brady: day-to-day, Friday tell. Recut 56\u219240 GUESS sit-lean. MrB leftover still starting \u2014 SIT.",
-      "replacement": "Khalil Shakir 56 (ADW already starting)."
+      "note": "Knee. Brady: positive eval. Overlay 56 start-lean @ MIA.",
+      "replacement": "Shakir 56 is the other BUF WR (ADW insert). Diggs is a separate illness sit."
     },
     {
       "player": "Stefon Diggs",
       "pos": "WR",
       "team": "WAS",
       "status": "Questionable",
-      "note": "Q illness. Official WAS Wednesday DNP. Overlay 24 GUESS. AO leftover still starting \u2014 SIT, insert Flowers TNF.",
+      "note": "Q illness. Official Wednesday DNP. Overlay 24 GUESS. AO leftover still starting \u2014 SIT, insert Flowers TNF.",
       "replacement": "Zay Flowers 74 TNF vs BAL."
     },
     {
@@ -6336,8 +6336,8 @@
       "pos": "TE",
       "team": "BUF",
       "status": "Questionable",
-      "note": "Official BUF Wednesday LIMITED hip. Overlay 28 start-lean vs MIA 1-14. Friday tell. Knox DNP.",
-      "replacement": "None required if he plays. ADW starter."
+      "note": "Hip/leg. Brady: positive eval. Overlay 28 start-lean.",
+      "replacement": "None required."
     },
     {
       "player": "Woody Marks",
@@ -6360,7 +6360,7 @@
       "pos": "WR",
       "team": "KC",
       "status": "Questionable",
-      "note": "Q shoulder. Official KC Wednesday DNP\u00d72. Sit.",
+      "note": "Q shoulder. Official Wednesday DNP. Sit.",
       "replacement": "Rice 48 is the KC WR to start."
     },
     {
@@ -6375,9 +6375,9 @@
       "player": "Samaje Perine",
       "pos": "RB",
       "team": "CIN",
-      "status": "Healthy",
-      "note": "OWNED ZC leftover $2. Upgraded FULL Wednesday. Brown no designation \u2014 Perine is not a TNF start. Overlay 20 GUESS.",
-      "replacement": "Chase Brown 44 FULL\u00d73 TNF start."
+      "status": "Questionable",
+      "note": "FA. LIMITED Wednesday Q knee. Overlay 20 GUESS. Only if Brown inactive TNF. Recut 28\u219220.",
+      "replacement": "Chase Brown 36 FULL/Active TNF start-lean."
     },
     {
       "player": "Joe Milton",
@@ -6400,121 +6400,146 @@
       "pos": "QB",
       "team": "NYG",
       "status": "Healthy",
-      "note": "NAMED remaining two. OWNED TH leftover $0 drop DeVito. Overlay 40 GUESS. Klemm championship miss locked. TH consolation.",
+      "note": "NAMED starter remaining two after McCarthy fracture. Overlay 40 GUESS FA. leftover Wednesday NOT YET \u2014 still FA.",
       "replacement": "McCarthy 12 OUT HOLD (TH)."
-    },
-    {
-      "player": "Kyle Pitts Sr.",
-      "pos": "TE",
-      "team": "ATL",
-      "status": "Questionable",
-      "note": "Official ATL LIMITED foot. Overlay 32. Not a smash while London sits.",
-      "replacement": "RE leftover starter \u2014 keep unless a better TE is owned."
     }
   ],
   "news": [
     {
+      "player": "display_week",
+      "note": "Sleeper display_week 16 LAG \u2192 17 CLEARED. League leg 17. W17 matchup_ids POSTED.",
+      "impact": "Championship CONFIRMED Klemm vs ZC (matchup_id=1). 3rd CONFIRMED QS vs ADW (matchup_id=2). Tue GUESS labels STALE."
+    },
+    {
       "player": "leftover",
-      "note": "daily_waivers_last_ran 29\u219230. Wednesday leftover RAN. W17 txs 0. W16 leftover processed Winston TH $0 (drop DeVito) and Perine ZC $2 (drop Brian Robinson). Klubnik/Allar leftover FAILED.",
-      "impact": "FCFS OPEN. Klemm n=14 missed Winston. Click Klubnik then Allar NOW. Brian Robinson is FA skip."
-    },
-    {
-      "player": "Bijan Robinson",
-      "note": "Official ATL FULL Wednesday. Bijan: confident he will play vs NO. Stefanski will not shut him down.",
-      "impact": "Recut 82\u219288 GUESS START-lean. Klemm insert over Judkins. Do not dump was already priced \u2014 this is a start call."
-    },
-    {
-      "player": "Mike Evans",
-      "note": "Official SF Wed DNP. Shanahan: I'd be surprised if Evans or Deebo practiced this week.",
-      "impact": "Recut Evans 36\u219224, Deebo 28\u219216 GUESS sit. Conservative vs AM 'will not rule out'."
+      "note": "daily_waivers_last_ran still 29. Wednesday leftover NOT YET ~8:05. W17 txs 0.",
+      "impact": "FCFS OPEN until leftover. Winston/Klubnik/Allar/Tracy/Perine still FA. Klemm n=14 claims should be in."
     },
     {
       "player": "Chase Brown",
-      "note": "FULL\u00d73. SI/NFL: heading into TNF without an injury designation. Perine upgraded FULL (ZC owned).",
-      "impact": "Recut 36\u219244 GUESS TNF start. Confirm Thursday inactives. Perine cuff only."
+      "note": "Sleeper Active (was Out). NFL official FULL Wednesday Q ankle. Burrow FULL. Perine LIMITED.",
+      "impact": "Recut 24\u219236 GUESS TNF start-lean. Confirm Thursday inactives. Perine 28\u219220."
     },
     {
-      "player": "DJ Moore",
-      "note": "Official BUF Wednesday DNP knee. Brady: day-to-day, Friday tell. Tests were clean Monday.",
-      "impact": "Recut 56\u219240 GUESS sit-lean. MrB sit. Shakir is the BUF WR (ADW already in)."
-    },
-    {
-      "player": "CeeDee Lamb",
-      "note": "Schottenheimer: still in concussion protocol. Official DAL Wednesday DNP.",
-      "impact": "HOLD 70 sit-lean. ZC insert G. Wilson. Expected Wed DNP after Sunday concussion \u2014 Thursday limited is the tell."
-    },
-    {
-      "player": "Drake London",
-      "note": "Official ATL LIMITED concussion. Needs FULL practice before clearance.",
-      "impact": "HOLD 48 sit. QS Dotson fill. Friday designation."
+      "player": "Stefon Diggs",
+      "note": "Official WAS Wednesday DNP illness. Saturday @ JAX.",
+      "impact": "Recut 36\u219224 GUESS. AO sit; insert Flowers TNF over Diggs."
     },
     {
       "player": "Brock Purdy",
-      "note": "PHI@SF 99% rain / 56\u00b0 / wind 18 gusts 31 / total 41.5 (AM 40.5 / 98%). Shanahan will practice in the rain.",
-      "impact": "HOLD 68. Winston hedge is gone (TH). Klemm hedges: Klubnik/Allar FCFS."
+      "note": "PHI@SF rain UP to 98% / gusts 35 / total 40.5 (Tue 87\u201393% / 41.5).",
+      "impact": "Recut 72\u219268 GUESS. Klemm championship weather trap. Winston is the hedge."
+    },
+    {
+      "player": "J.J. McCarthy",
+      "note": "Harbaugh: fractured right thumb, out a few weeks, non-surgical GUESS. NBC surgery/season-ending CONFLICT. Sleeper Out.",
+      "impact": "HOLD 12 OUT. Winston NAMED remaining two. TH sit McCarthy."
     },
     {
       "player": "Jameis Winston",
-      "note": "TH leftover $0 drop DeVito. NAMED remaining two @ DAL 53.5.",
-      "impact": "HOLD 40 OWNED TH. Championship add window CLOSED for Klemm."
-    },
-    {
-      "player": "Cade Klubnik",
-      "note": "leftover FAILED. Still FA. Geno limited Wednesday estimate.",
-      "impact": "HOLD 36 FA. Klemm FCFS first click. vs MIN 38.5 Flores dart not smash."
-    },
-    {
-      "player": "Drew Allar",
-      "note": "leftover FAILED. Still FA. NAMED W17 @ TEN.",
-      "impact": "HOLD 32 FA. Klemm second click."
-    },
-    {
-      "player": "Geno Smith",
-      "note": "Glenn: listed limited Wednesday. Low-grade MCL. Starts if healthy.",
-      "impact": "HOLD 24 GUESS. Klubnik still the add. MrB sit until named."
+      "note": "Harbaugh named him starter for remaining two regular-season games (W17 @ DAL 53.5 roof, W18 vs PHI). leftover empty \u2014 still FA.",
+      "impact": "HOLD 40 GUESS FA NAMED. Must-add. Klemm n=14 leftover/FCFS first."
     },
     {
       "player": "Jahmyr Gibbs",
-      "note": "Not on Lions Wednesday walkthrough report (extra day after MNF). ARSB FP, Pacheco FP, Vaki NP ribs. Sleeper still Q hip. Said he'll play.",
-      "impact": "HOLD 94 START. Thursday practice is the next file."
+      "note": "Bone bruise / hip contusion; said he'll play Sunday vs CHI. Campbell: we'll see. Sleeper Q. DET@CHI 49.5.",
+      "impact": "HOLD 94 START. Conservative: have a bench RB but do not sit Gibbs on a bone-bruise quote."
+    },
+    {
+      "player": "Cade Klubnik",
+      "note": "leftover last_ran 29 Wednesday NOT YET. Still FA. Geno now Sleeper Q if-healthy.",
+      "impact": "HOLD 36 FA. Klemm click after Winston. vs MIN Flores 37.5 dart not smash."
+    },
+    {
+      "player": "Geno Smith",
+      "note": "Sleeper Out\u2192Q. Rapoport low-grade MCL. Glenn: starts if healthy. Official NYJ practice MISSING.",
+      "impact": "HOLD 24 GUESS. Klubnik 36 FA still the must-add."
+    },
+    {
+      "player": "Bijan Robinson",
+      "note": "Sleeper Out\u2192Q knee. Official ATL Wednesday practice MISSING. Aggregator Out/DNP CONFLICT.",
+      "impact": "HOLD 82 sit-not-dump until ATL files."
+    },
+    {
+      "player": "Drake London",
+      "note": "Sleeper Out\u2192Q concussion. Official ATL practice MISSING.",
+      "impact": "HOLD 48 sit-not-dump. Dotson fill."
+    },
+    {
+      "player": "Garrett Wilson",
+      "note": "Sleeper Q hand \u2192 Healthy.",
+      "impact": "HOLD 56. ZC insert over Coleman anyway."
+    },
+    {
+      "player": "Brian Thomas Jr.",
+      "note": "Official JAX Wednesday DNP hamstring.",
+      "impact": "HOLD 12. WP sit. Coen touch-and-go STALE vs DNP."
+    },
+    {
+      "player": "Drake Maye",
+      "note": "Vrabel: will NOT practice this week. Out W17 vs DEN.",
+      "impact": "HOLD 58. DeVito sit vs DEN 38.5."
+    },
+    {
+      "player": "Drew Allar",
+      "note": "NAMED W17 starter @ TEN after Howard 4 INT. leftover NOT YET \u2014 still FA.",
+      "impact": "HOLD 32 FA NAMED. Strong add after Klubnik."
+    },
+    {
+      "player": "Bucky Irving",
+      "note": "OUT personal. Yahoo/PFN season-ending vs Bowles keep-on-53 CONFLICT.",
+      "impact": "HOLD 70 sit-not-dump. Tucker is the start."
     },
     {
       "player": "Zach Charbonnet",
-      "note": "Macdonald expected Wednesday practice. Official SEA participation MISSING.",
-      "impact": "HOLD 28 GUESS. Sit until official file. MrB leftover trap."
+      "note": "Sleeper Out\u2192Q. Macdonald optimistic Sunday vs CAR (concussion). Official SEA practice MISSING.",
+      "impact": "HOLD 28 GUESS. Sit until cleared. MrB leftover trap."
     },
     {
-      "player": "Tyler Shough",
-      "note": "Moore: Shough placed on IR (shoulder).",
-      "impact": "Rattler 44 keeps NO. WP insert leftover if still on bench."
+      "player": "CeeDee Lamb",
+      "note": "Concussion protocol after SNF. Sleeper still Q shoulder CONFLICT. Official DAL practice MISSING.",
+      "impact": "HOLD 70 sit-lean. ZC insert G. Wilson."
     },
     {
-      "player": "Malik Willis",
-      "note": "Hafley: core-muscle surgery next week. Already IR.",
-      "impact": "HOLD 8. AO sit. Season over."
+      "player": "Mike Evans",
+      "note": "Sleeper Out\u2192Q Achilles. Shanahan will not rule out Evans/Deebo W17 vs PHI. Official SF practice MISSING.",
+      "impact": "Conservative sit. HOLD 36 / 28."
     },
     {
-      "player": "display_week",
-      "note": "Sleeper display_week 17 CLEARED. League leg 17. W17 matchup_ids POSTED.",
-      "impact": "Championship CONFIRMED Klemm vs ZC. 3rd CONFIRMED QS vs ADW."
+      "player": "Isiah Pacheco",
+      "note": "Sleeper Out\u2192Q ankle. Gibbs 22.4.",
+      "impact": "HOLD 8 sit."
+    },
+    {
+      "player": "Xavier Worthy",
+      "note": "Official KC Wednesday DNP shoulder.",
+      "impact": "Sit. Rice FULL Wednesday is the KC WR."
     }
   ],
   "faab": [
     {
+      "player": "Jameis Winston",
+      "pos": "QB",
+      "priority": "Must-add",
+      "bid_low": 3,
+      "bid_high": 8,
+      "why": "NAMED remaining two. W17 @ DAL 53.5 roof is the smash Superflex streamer. leftover Wednesday NOT YET \u2014 FCFS $0 if clickable after leftover. Klemm n=14 championship first click."
+    },
+    {
       "player": "Cade Klubnik",
       "pos": "QB",
       "priority": "Must-add",
-      "bid_low": 0,
-      "bid_high": 3,
-      "why": "leftover FAILED \u2014 FCFS $0 NOW. Geno Q LP low-grade MCL. Klemm n=14 championship first click (Winston already TH). vs MIN Flores 38.5 dart, still the Purdy-rain hedge."
+      "bid_low": 3,
+      "bid_high": 8,
+      "why": "Geno Q if-healthy low-grade MCL. Klemm can add two \u2014 click after Winston. vs MIN Flores 37.5 dart, still the Geno-out fill and Purdy rain hedge."
     },
     {
       "player": "Drew Allar",
       "pos": "QB",
       "priority": "Strong",
-      "bid_low": 0,
-      "bid_high": 2,
-      "why": "leftover FAILED \u2014 FCFS $0 NOW. NAMED W17 @ TEN 38. Klemm second click after Klubnik."
+      "bid_low": 2,
+      "bid_high": 6,
+      "why": "NAMED W17 @ TEN 38. After Winston then Klubnik. leftover NOT YET \u2014 still FA."
     },
     {
       "player": "Tyrone Tracy Jr.",
@@ -6522,7 +6547,15 @@
       "priority": "Speculative",
       "bid_low": 0,
       "bid_high": 2,
-      "why": "Still FA. Led Skattebo MNF. Committee @ DAL 53.5. After the QBs. Klemm can add two \u2014 QBs first."
+      "why": "Led Skattebo MNF. Committee @ DAL 53.5. After the QBs."
+    },
+    {
+      "player": "Samaje Perine",
+      "pos": "RB",
+      "priority": "Speculative",
+      "bid_low": 0,
+      "bid_high": 1,
+      "why": "Brown FULL Wed / Active start-lean. Perine LIMITED Q knee. Only if Brown inactive Thursday. Recut 28\u219220."
     },
     {
       "player": "Audric Estime",
@@ -6530,7 +6563,7 @@
       "priority": "Speculative",
       "bid_low": 0,
       "bid_high": 1,
-      "why": "W16 15-79-2. Committee. W17 @ ATL. After QBs."
+      "why": "W16 15-79-2. Committee. W17 @ ATL."
     },
     {
       "player": "Justice Hill",
@@ -6538,23 +6571,7 @@
       "priority": "Speculative",
       "bid_low": 0,
       "bid_high": 1,
-      "why": "W16 16-102-1. Henry cuff TNF @ CIN. Not a 10-team start over a healthy lead. TNF lock tonight-tomorrow."
-    },
-    {
-      "player": "Tommy DeVito",
-      "pos": "QB",
-      "priority": "Speculative",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "TH dropped him leftover for Winston. FA skip vs DEN 38.5 / 27\u00b0. Named NE job is not a smash."
-    },
-    {
-      "player": "Brian Robinson Jr.",
-      "pos": "RB",
-      "priority": "Speculative",
-      "bid_low": 0,
-      "bid_high": 0,
-      "why": "ZC dropped leftover. Bijan FULL/confident \u2014 skip. Overlay 20 FA skip."
+      "why": "W16 16-102-1. Henry cuff TNF @ CIN. Not a 10-team start over a healthy lead."
     }
   ],
   "start_sit": [
@@ -6574,7 +6591,7 @@
       "player": "Joe Burrow",
       "pos": "QB",
       "call": "Must-start",
-      "note": "TNF vs BAL 51.5. FULL\u00d73. 32\u00b0 wind 5 \u2014 not a sit."
+      "note": "TNF vs BAL 52. FULL Wednesday. Wind 2 \u2014 not a sit."
     },
     {
       "player": "Jahmyr Gibbs",
@@ -6598,13 +6615,13 @@
       "player": "Ashton Jeanty",
       "pos": "RB",
       "call": "Must-start",
-      "note": "Klemm championship @ ARI roof."
+      "note": "Klemm championship @ ARI."
     },
     {
       "player": "Amon-Ra St. Brown",
       "pos": "WR",
       "call": "Must-start",
-      "note": "DET Wednesday FP estimate. DET@CHI 49.5."
+      "note": "Played MNF 5-104. DET@CHI 49.5."
     },
     {
       "player": "Rashee Rice",
@@ -6628,7 +6645,7 @@
       "player": "Khalil Shakir",
       "pos": "WR",
       "call": "Must-start",
-      "note": "ADW INSERT DONE. DJ Moore DNP makes this the BUF WR1."
+      "note": "ADW INSERT leftover 3rd. W16 19.8 unused."
     },
     {
       "player": "Zay Flowers",
@@ -6637,16 +6654,10 @@
       "note": "AO INSERT TNF over Diggs DNP."
     },
     {
-      "player": "Bijan Robinson",
-      "pos": "RB",
+      "player": "Jameis Winston",
+      "pos": "QB",
       "call": "Strong start",
-      "note": "Klemm INSERT over Judkins. FULL + confident. Recut 82\u219288 GUESS."
-    },
-    {
-      "player": "Chase Brown",
-      "pos": "RB",
-      "call": "Strong start",
-      "note": "AO TNF. FULL\u00d73 / no designation. Recut 36\u219244. Confirm Thursday inactives."
+      "note": "FA NAMED @ DAL 53.5. Klemm championship smash over Purdy rain / Ward 38."
     },
     {
       "player": "Sean Tucker",
@@ -6655,10 +6666,16 @@
       "note": "AO INSERT leftover. Irving OUT. W17 vs LAR."
     },
     {
+      "player": "Chase Brown",
+      "pos": "RB",
+      "call": "Strong start",
+      "note": "AO leftover. FULL Wednesday / Sleeper Active. TNF start-lean; confirm Thursday inactives. Recut 24\u219236."
+    },
+    {
       "player": "Cade Klubnik",
       "pos": "QB",
       "call": "Toss-up",
-      "note": "FA FCFS after leftover fail. Start if Geno sits AND you need a Purdy-rain hedge. vs MIN 38.5 not a smash."
+      "note": "FA must-add after Winston. Start if Geno sits AND Purdy is the rain trap. vs MIN Flores 37.5 not a smash."
     },
     {
       "player": "Drew Allar",
@@ -6670,13 +6687,13 @@
       "player": "Brock Purdy",
       "pos": "QB",
       "call": "Toss-up",
-      "note": "Klemm. PHI@SF 99% rain / 41.5 trap. Winston gone. Prefer Klubnik/Allar hedge. HOLD 68."
+      "note": "Klemm leftover. PHI@SF 98% rain / gusts 35 / 40.5 weather trap. Prefer Winston if added. Recut 72\u219268."
     },
     {
       "player": "CeeDee Lamb",
       "pos": "WR",
       "call": "Toss-up",
-      "note": "ZC leftover. Protocol DNP sit-lean. G. Wilson is the insert."
+      "note": "ZC leftover. Protocol sit-lean. G. Wilson is the insert."
     },
     {
       "player": "Parker Washington",
@@ -6700,43 +6717,31 @@
       "player": "Geno Smith",
       "pos": "QB",
       "call": "Sit / trap",
-      "note": "MrB leftover Q LP. Klubnik is the add. Sit until named."
+      "note": "MrB leftover Q if-healthy. Klubnik is the add. Sit until named."
     },
     {
       "player": "Zach Charbonnet",
       "pos": "RB",
       "call": "Sit / trap",
-      "note": "MrB leftover Q concussion. Official SEA file MISSING. Sit until cleared."
-    },
-    {
-      "player": "DJ Moore",
-      "pos": "WR",
-      "call": "Sit / trap",
-      "note": "MrB leftover. Official BUF Wednesday DNP. Recut 56\u219240."
+      "note": "MrB leftover Q concussion. Sit until cleared."
     },
     {
       "player": "Brian Thomas Jr.",
       "pos": "WR",
       "call": "Sit / trap",
-      "note": "WP leftover. Official Wednesday DNP\u00d72 hamstring."
+      "note": "WP leftover. Official Wednesday DNP hamstring."
     },
     {
       "player": "Stefon Diggs",
       "pos": "WR",
       "call": "Sit / trap",
-      "note": "AO leftover. Official Wednesday DNP illness. Insert Flowers TNF."
-    },
-    {
-      "player": "Mike Evans",
-      "pos": "WR",
-      "call": "Sit / trap",
-      "note": "ZC bench. Shanahan surprised if they practice. Recut 36\u219224."
+      "note": "AO leftover. Official Wednesday DNP illness. Insert Flowers TNF. Recut 36\u219224."
     },
     {
       "player": "Drake Maye",
       "pos": "QB",
       "call": "Sit / trap",
-      "note": "Out W17 no practice. HOLD 58. QS already benched \u2014 keep it."
+      "note": "Out W17 no practice. HOLD 58. Do not drop. QS already benched \u2014 keep it."
     },
     {
       "player": "Bucky Irving",
@@ -6745,92 +6750,102 @@
       "note": "OUT. HOLD 70. Tucker is the start."
     },
     {
+      "player": "Tommy DeVito",
+      "pos": "QB",
+      "call": "Sit / trap",
+      "note": "SNF vs DEN 38.5 / 27\u00b0. Sit."
+    },
+    {
+      "player": "Emmett Johnson",
+      "pos": "RB",
+      "call": "Sit / trap",
+      "note": "TH leftover 4.3. Championship trap."
+    },
+    {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "call": "Sit / trap",
+      "note": "QS leftover. DEN@NE 38.5 trap."
+    },
+    {
+      "player": "Isiah Pacheco",
+      "pos": "RB",
+      "call": "Sit / trap",
+      "note": "Q ankle sit. Overlay 8."
+    },
+    {
       "player": "J.J. McCarthy",
       "pos": "QB",
       "call": "Sit / trap",
-      "note": "OUT fractured thumb. HOLD 12. TH sit. Winston already in (bench)."
-    },
-    {
-      "player": "Quinshon Judkins",
-      "pos": "RB",
-      "call": "Sit / trap",
-      "note": "Klemm leftover starter if Bijan is FULL/confident \u2014 insert Bijan."
-    },
-    {
-      "player": "Samaje Perine",
-      "pos": "RB",
-      "call": "Sit / trap",
-      "note": "ZC owned cuff. Brown no designation \u2014 do not start Perine TNF."
+      "note": "OUT fractured thumb. HOLD 12. TH sit. Winston is the start."
     }
   ],
   "streamers_qb": [
-    "Cade Klubnik 36 GUESS FA \u2014 leftover FAILED, FCFS NOW. W17 vs MIN if Geno sits (Q LP low-grade MCL). Klemm n=14 first click. Flores 38.5 dart not smash.",
-    "Drew Allar 32 GUESS FA \u2014 leftover FAILED, FCFS NOW. NAMED W17 @ TEN 38 after Howard 4 INT. Klemm second click.",
-    "Jameis Winston 40 GUESS OWNED TH leftover $0 \u2014 remaining two @ DAL 53.5. Championship add CLOSED.",
-    "Spencer Rattler 44 GUESS \u2014 Shough IR. WP leftover insert (30.52 unused W16).",
+    "Jameis Winston 40 GUESS FA NAMED \u2014 remaining two. W17 @ DAL 53.5 roof smash. Klemm n=14 leftover/FCFS first click. leftover Wednesday NOT YET.",
+    "Cade Klubnik 36 GUESS FA \u2014 W17 vs MIN if Geno sits (Q low-grade MCL; Glenn if-healthy). After Winston. Flores 37.5 dart not smash.",
+    "Drew Allar 32 GUESS FA \u2014 NAMED W17 @ TEN 38 after Howard 4 INT.",
+    "Spencer Rattler 44 GUESS \u2014 Shough out W17. WP leftover insert (30.52 unused W16).",
     "Trevor Lawrence 66 \u2014 RE leftover insert (18.64 unused W16). Sat vs WAS.",
     "Justin Herbert 72 \u2014 AO leftover insert (21.92 unused). Sat vs KC.",
-    "Skip: DeVito 16 FA (TH dropped) vs DEN 38.5, Beck 16 NAMED not a SF1, Howard 8, Jones 20, Maye 58 Out, McCarthy 12 Out, Ewers 16 FA, Dalton 16 FA, McKee 16 FA, Rudolph 8 FA, Morton FA, Brissett FA (CIN -10.5 trap)."
+    "Skip: DeVito 16 vs DEN 38.5, Beck 16 NAMED not a SF1, Howard 8, Jones 20, Maye 58 Out, McCarthy 12 Out, Ewers 16 FA, Dalton 16 FA, McKee 16 FA, Rudolph 8 FA, Morton FA, Brissett FA (CIN -10.5 trap)."
   ],
   "actions_today": [
-    "Wednesday PM. leftover last_ran 30 RAN. FCFS OPEN. Trade deadline CLOSED. W16 FULLY CLOSED. First lock Thu 8:15 BAL@CIN. display_week 17 CLEARED. NFL week 17. Championship CONFIRMED Klemm vs ZC. 3rd CONFIRMED QS vs ADW.",
-    "Klemm championship vs ZC: FCFS Klubnik $0 FIRST then Allar $0 (n=14 can add two). Winston GONE to TH. Sit Parker, insert Rice. Sit Judkins, insert Bijan (FULL/confident 82\u219288). Purdy rain HOLD 68 \u2014 Klubnik/Allar are the remaining hedges. $25.",
-    "ZC championship vs Klemm: insert G. Wilson over Coleman; insert Bowers over Hockenson. Lamb protocol DNP sit-lean. Perine OWNED cuff \u2014 do not start TNF. Allen/Mahomes/Swift keep. $16. n=15.",
-    "QS vs ADW 3rd: ADW Shakir INSERT DONE. Sit Stevenson Q. $56. n=15. QS Maye already benched \u2014 keep it; Dotson if London sits (still LIMITED). Sutton trap. $6. n=16 full.",
-    "AO: Chase Brown FULL\u00d73 / no designation TNF start recut 36\u219244 \u2014 still check Thursday inactives. Sit Diggs DNP, insert Flowers TNF. Insert Tucker/Herbert leftover. Burrow TNF keep. $8. n=16 full.",
-    "MrB: sit Geno Q LP + Charbs Q + DJ Moore Wed DNP. Warren TE insert. Consolation already lost. $43.",
-    "TH: Winston OWNED leftover $0. Sit McCarthy Out. DeVito dropped (FA skip vs DEN). Consolation already LOCK.",
+    "Wednesday AM. leftover last_ran 29 NOT YET ~8:05. FCFS OPEN until leftover. Trade deadline CLOSED. W16 FULLY CLOSED. First lock Thu 8:15 BAL@CIN. display_week 17 CLEARED. NFL week 17. Championship CONFIRMED Klemm vs ZC. 3rd CONFIRMED QS vs ADW.",
+    "Klemm championship vs ZC: leftover/FCFS Winston $3-$8 FIRST (NAMED @ DAL 53.5) then Klubnik $3-$8 (n=14 can add two). Sit Parker, insert Rice (FULL Wed). Sit Purdy rain if Winston is in. Jeanty/JSN keep. $25.",
+    "ZC championship vs Klemm: insert G. Wilson (Healthy) over Coleman; insert Bowers over Hockenson. Lamb protocol sit-lean. Allen/Mahomes/Swift keep. $18. n=15 can add one.",
+    "QS vs ADW 3rd: ADW insert Shakir over Stevenson/Boston. $56. n=15. QS Maye already benched \u2014 keep it; Dotson if London sits; Sutton trap. $6. n=16 full.",
+    "AO: Chase Brown FULL/Active TNF start-lean recut 24\u219236 \u2014 still check Thursday inactives. Sit Diggs DNP, insert Flowers TNF. Insert Tucker/Herbert leftover. Burrow TNF keep. $8. n=16 full.",
+    "MrB: sit Geno Q + Charbs Q leftover. Warren TE insert. Consolation already lost. $43.",
+    "TH: sit McCarthy Out. DeVito sit vs DEN. Love/Daniels/ARSB keep. Consolation already LOCK.",
     "RE 5th LOCK 97.9: still sit Henry, insert Taylor/Lawrence leftover. Chaos 5th lost \u2014 Skattebo window closed.",
-    "WP 9th LOCK: sit BTJ Wed DNP\u00d72; insert Rattler/MHJ. Gibbs START (bone bruise, said he'll play).",
-    "FCFS NOW: Klubnik, Allar NAMED, Tracy. Skip Winston (owned), Perine (owned), Mixon/Dalton/McKee/Ewers/Mayer/Meyers/Morton/Saquon/Brissett/Vaki/Brian Robinson/DeVito.",
-    "Do not send trades. Deadline closed. Overlay recuts vs Wed AM: Bijan 82\u219288, Chase Brown 36\u219244, Evans 36\u219224, Deebo 28\u219216, DJ Moore 56\u219240. Do not mix formula players[] with overlay."
+    "WP 9th LOCK: sit BTJ Wed DNP; insert Rattler/MHJ. Gibbs START (bone bruise, said he'll play).",
+    "LEFTOVER/FCFS NOW: Winston NAMED, Klubnik, Allar NAMED, Tracy, Perine (only if Brown sits). Skip Mixon/Dalton/McKee/Ewers/Mayer/Meyers/Morton/Saquon/Brissett/Vaki.",
+    "Do not send trades. Deadline closed. Overlay recuts vs Tue PM: Chase Brown 24\u219236, Perine 28\u219220, Diggs 36\u219224, Purdy 72\u219268. Do not mix formula players[] with overlay."
   ],
   "trade_rules_of_thumb": [
     "Overlay 1-100 is the bot scale. Formula players[] is a different scale \u2014 do not mix.",
     "Trade deadline CLOSED. Board is W17-W18 sanity only. Do not send trades.",
-    "Superflex: starting QBs are premium. QB2s still matter. Klubnik 36 is a W17 dart if Geno sits, not Lawrence 66. Allar 32 is a first start, not Dak 78. Winston 40 is OWNED TH, not a championship add, not Allen 84.",
-    "Rattler 44 GUESS is a named NO job (Shough IR), not Purdy 68.",
-    "Klubnik 36 GUESS FA \u2248 Baker 36 as W17 streamers, not Allen 84. Glenn: Geno if healthy. vs MIN Flores 38.5 is not last week's smash.",
+    "Superflex: starting QBs are premium. QB2s still matter. Klubnik 36 is a W17 dart if Geno sits, not Lawrence 66. Allar 32 is a first start, not Dak 78. Winston 40 is a NAMED two-week streamer, not Allen 84 and not a dump of Dak 78.",
+    "Rattler 44 GUESS is a named NO job, not Purdy 68.",
+    "Klubnik 36 GUESS FA \u2248 Baker 36 as W17 streamers, not Allen 84. Glenn: Geno if healthy. vs MIN Flores 37.5 is not last week's smash.",
     "Allar 32 GUESS FA is a NAMED first-start dart, not Purdy 68.",
-    "Winston 40 GUESS OWNED TH NAMED remaining two @ DAL 53.5, not Dak 78.",
-    "Howard 8 / DeVito 16 FA / Beck 16 are stash-zeros after duds.",
+    "Winston 40 GUESS FA NAMED remaining two @ DAL 53.5, not Dak 78.",
+    "Howard 8 / DeVito 16 / Beck 16 are stash-zeros after duds.",
     "Tucker 56 is the Irving week lead, not Irving 70.",
     "Tracy 24 FA is a committee dart, not Skattebo 32 and not Gibbs 94.",
     "Braelon Allen 48 is the NYJ lead this week, not Hall 24.",
-    "Brian Robinson 20 FA is not Bijan 88.",
+    "Brian Robinson 20 is not Bijan 82.",
     "Henry 56 GUESS is a role-threat recut, not Gibbs 94. Hill 24 is the cuff, not Henry.",
-    "Chase Brown 44 GUESS is a TNF FULL\u00d73 start, not Gibbs 94.",
-    "Perine 20 GUESS OWNED ZC is a Brown-out TNF stash, not Gibbs 94.",
+    "Chase Brown 36 GUESS is a TNF FULL/Active start-lean, not Gibbs 94.",
+    "Perine 20 GUESS FA is a Brown-out TNF stash, not Gibbs 94.",
     "ARSB 82 is a played-through-rib WR1, not JSN 98.",
-    "London 48 is LIMITED sit until FULL practice, not Lamb 70.",
-    "Bijan 88 is FULL/confident START-lean, not a dump and not Gibbs 94.",
+    "London 48 is Q until ATL files, not Lamb 70.",
+    "Bijan 82 is Q sit-not-dump until ATL files, not a dump.",
     "Maye 58 HOLD \u2014 will NOT practice this week (Vrabel). Out W17 vs DEN. Do not drop. Formula 33 is not overlay.",
-    "Geno 24 Q LP. Glenn: starts W17 if healthy. Klubnik is the add GUESS.",
-    "Purdy 68 is a 99% rain / 41.5 recut, not a dump to Howard 8. Winston hedge is gone.",
-    "Pacheco 8 is FP but sit, not Gibbs 94.",
+    "Geno 24 Q low-grade MCL. Glenn: starts W17 if healthy. Klubnik is the add GUESS.",
+    "Purdy 68 is a 98% rain / 40.5 recut, not a dump to Howard 8.",
+    "Pacheco 8 is Q sit, not Gibbs 94.",
     "Likely 48 is a one-week spike TE, not McBride 87.",
     "Skattebo 32 is a Tracy-committee recut, not Gibbs 94.",
     "Monangai 8 is MCL 2-4 weeks, not Swift 70.",
     "Diggs 24 GUESS is a Wednesday DNP illness sit, not Flowers 74.",
-    "DJ Moore 40 GUESS is a Wednesday DNP sit-lean, not Shakir 56.",
-    "Evans 24 / Deebo 16 are Shanahan-sit recuts, not JSN 98.",
-    "Committee RBs cap near 30 unless they just took a 15+ touch job (Tucker 56, Croskey 44, Perine 20, Corum 64, Allen 48, Wilson 36, Bigsby 24, Estime 24, Hill 24, Love 24, Tracy 24, Brian Robinson 20, Dobbins 20, Chase Brown 44).",
-    "QB2s still matter in Superflex. Streamers startable W17: Klubnik (if Geno sits) FA, Allar NAMED FA, Winston OWNED TH, Rattler/Lawrence already owned.",
+    "Committee RBs cap near 30 unless they just took a 15+ touch job (Tucker 56, Croskey 44, Perine 20, Corum 64, Allen 48, Wilson 36, Bigsby 24, Estime 24, Hill 24, Love 24, Tracy 24, Brian Robinson 20, Dobbins 20, Chase Brown 36).",
+    "QB2s still matter in Superflex. Streamers startable W17: Winston NAMED @ DAL 53.5, Klubnik (if Geno sits), Allar NAMED, Rattler/Lawrence already owned.",
     "Championship CONFIRMED: Klemm vs ZC. 3rd CONFIRMED: QS vs ADW. 5th LOCK RE. Consolation LOCK TH. 9th LOCK WP.",
     "GUESS labels inferred role, return week, or injury severity.",
-    "MISSING = official SEA Wednesday participation, Gibbs Thursday practice, Sunday game statuses (Friday), TNF inactives Thursday, Geno return date.",
+    "MISSING = official Sunday W17 practice reports, W17 leftover result, Geno return date, Chase Brown Thursday inactives, Bijan/London ATL file, Lamb protocol, Charbs protocol.",
     "Fair 1-for-1 stays inside the same overlay band (\u00b14).",
-    "Values recut vs Wed 07:07 AM: Bijan 82\u219288 GUESS FULL/confident, Chase Brown 36\u219244 GUESS no designation, Evans 36\u219224, Deebo 28\u219216, DJ Moore 56\u219240. Rest HOLD vs AM.",
-    "Ripoff: formula dump as overlay; dumping Irving/Bijan/London/ARSB/Lamb/Burrow/Maye/Rattler/Tucker; adding Milton, Rudolph, Tate, Saquon, McKee, Dalton, Mixon leftover, Ewers leftover, Mayer leftover, Meyers leftover, Morton, Brissett, Vaki, Brian Robinson, DeVito; starting Evans/Charbs until cleared/Adams/Freiermuth/Diggs DNP/DJ Moore DNP; leaving Parker/Coleman/Henry/Geno/Judkins on leftover championship lineups; treating Klubnik as a Flores smash; treating Winston as still FA."
+    "Values recut vs Tue 05:03 PM: Chase Brown 24\u219236 GUESS FULL/Active, Perine 28\u219220, Diggs 36\u219224 DNP, Purdy 72\u219268 rain. Rest HOLD vs PM.",
+    "Ripoff: formula dump as overlay; dumping Irving/Bijan/London/ARSB/Lamb/Burrow/Maye/Rattler/Tucker; adding Milton, Rudolph, Tate, Saquon, McKee, Dalton, Mixon leftover, Ewers leftover, Mayer leftover, Meyers leftover, Morton, Brissett, Vaki; starting Evans/Charbs until cleared/Adams/Freiermuth/Diggs DNP; leaving Parker/Coleman/Henry/Geno on leftover championship lineups; treating Klubnik as a Flores smash; treating leftover as already ran."
   ],
   "ripoff_flags": [
     "Gibbs 94 for Pacheco 8",
     "Tucker 56 as Irving 70",
-    "Brian Robinson 20 FA as Bijan 88",
+    "Brian Robinson 20 as Bijan 82",
     "Hill 24 as Henry 56",
     "Henry 56 as Gibbs 94",
-    "Perine 20 as Gibbs 94 or as a TNF start over Brown 44",
-    "Chase Brown 44 as Gibbs 94",
+    "Perine 20 as Gibbs 94",
+    "Chase Brown 36 as Gibbs 94",
     "Estime 24 as Gibbs 94",
     "Tracy 24 as Gibbs 94 or Skattebo 32 as a dump-for-Tracy-only",
     "Mixon 12 as Gibbs 94 or Wilson 36",
@@ -6841,7 +6856,6 @@
     "Klubnik 36 as Caleb 72 or Lawrence 66",
     "Allar 32 as Purdy 68 or Dak 78",
     "Winston 40 as Dak 78 or Allen 84",
-    "Winston 40 as still FA (TH leftover $0)",
     "Rattler 44 as Burrow 88",
     "DeVito 16 as Allen 84",
     "Beck 16 as Lawrence 66",
@@ -6851,8 +6865,6 @@
     "ARSB 82 as JSN 98",
     "London 48 as Lamb 70",
     "Diggs 24 as Flowers 74",
-    "DJ Moore 40 as Shakir 56",
-    "Evans 24 as JSN 98",
     "Likely 48 as McBride 87",
     "Skattebo 32 as Gibbs 94",
     "Young 64 as Burrow 88",
@@ -6870,23 +6882,23 @@
     "Rudolph 8 as a W17 start",
     "Saquon 8 FA IR as a leftover add",
     "Brissett FA as a TNF smash (CIN -10.5 trap)",
-    "Formula values as overlay (Gibbs 92 Q, Lamb 90 Q, ARSB 92, Burrow 84, Bowers 92, Tuten 67, Parker Washington 67, Jones 45, Beck 45, DeVito 45, Howard 12, Bijan 89, Irving 55, London 67 Q, Maye 33, Mendoza 53, Jacobs 64, Tucker 30, Chase Brown 63, Likely 83, Skattebo 61, McCarthy 18 Out, Purdy 80, Geno 28 Q, Winston 50)",
+    "Formula values as overlay (Gibbs 92 Q, Lamb 90 Q, ARSB 92, Burrow 85, Bowers 92, Tuten 67, Parker Washington 68, Jones 45, Beck 45, DeVito 45, Howard 12, Bijan 84 Q, Irving 55, London 66 Q, Maye 33, Mendoza 56, Jacobs 64, Tucker 30, Chase Brown 63, Likely 83, Skattebo 60, McCarthy 19 Out, Purdy 79, Geno 30 Q)",
     "Sending new trades (deadline closed)",
     "Dumping Irving/Bijan/London/ARSB/Lamb/Burrow/Maye/Rattler/Tucker",
-    "Starting Kraft / Maye / Rudolph / Milton / Saquon / Adams / Charbs until cleared / Evans / Freiermuth / Diggs DNP / DJ Moore DNP / Geno until named / Parker as WR1 / Coleman as WR2 / Henry as a smash / Judkins over Bijan FULL / Perine over Brown TNF",
-    "Leaving W16 leftover traps locked through championship (Parker/Coleman/Henry/Geno/BTJ/Diggs/Judkins)",
-    "Treating Winston/Perine as FA (owned TH / ZC)",
-    "Treating Klubnik 36 as a Flores smash (38.5 / MIN D)",
-    "Treating leftover as still pending (last_ran 30 RAN)",
-    "Adding Behren Morton as the NE streamer (DeVito is the named job and is FA; sit him vs DEN anyway)",
+    "Starting Kraft / Maye / Rudolph / Milton / Saquon / Adams / Charbs until cleared / Evans / Freiermuth / Diggs DNP / Geno until named / Parker as WR1 / Coleman as WR2 / Henry as a smash",
+    "Leaving W16 leftover traps locked through championship (Parker/Coleman/Henry/Geno/BTJ/Diggs)",
+    "Treating Jones/Howard/Wilson/DeVito/Tremble/Bigsby/Beck/Dotson/Brian Robinson/Allen/Rice/McCarthy/Skattebo as FA",
+    "Treating Klubnik 36 as a Flores smash (37.5 / MIN D)",
+    "Treating leftover as already ran (last_ran 29 \u2014 Wednesday leftover NOT YET ~8:05)",
+    "Adding Behren Morton as the NE streamer (DeVito is the named job; sit him vs DEN anyway)",
     "Treating Klubnik 36 as a named lock (Glenn: Geno if healthy)",
     "Starting Mixon as a 20-touch lock",
     "Starting Loveland as a 10-team TE1",
     "Winston 40 as Allen 84",
     "McCarthy 12 as a W17 start",
     "Sitting Gibbs 94 on a bone-bruise quote after he said he'll play",
-    "Clicking Allar before Klubnik on Klemm's n=14 (Klubnik is the Geno/Purdy hedge)",
-    "Starting Diggs after a Wednesday DNP over Flowers TNF",
-    "Starting DJ Moore after a Wednesday DNP"
+    "Leaving Winston on waivers after Harbaugh named him (leftover Wednesday NOT YET \u2014 claims should be in)",
+    "Clicking Klubnik before Winston on Klemm's n=14 (Winston is the named smash)",
+    "Starting Diggs after a Wednesday DNP over Flowers TNF"
   ]
 }
