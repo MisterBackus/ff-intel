@@ -12,7 +12,7 @@ Generated 2026-12-31 05:20 PM EST
 
 **Call / ownership flips vs Thu AM:** leftover **31**. FCFS still **OPEN**. Klemm **still n=14**, still Parker/Judkins/Purdy leftover. ZC G. Wilson+Bowers still in; Lamb **still starting**. AO **Klubnik OWNED (bench)**; Flowers/Tucker/Herbert still bench; Diggs still starting. Chaos **Tracy OWNED**. Allar **FAILED leftover (AO roster-full) — still FA**.
 
-## QB
+## 1. League week context
 
 - **W16 FULLY CLOSED.** Playoffs **championship this week**. **NFL W17 byes: none.** All 32 teams play.
 - **Championship CONFIRMED** `matchup_id=1`: Klemm (rid 7, 24-4, n=14, $25) vs ZeroChillQB (rid 8, 18-10, n=15, **$16**). **3rd CONFIRMED** `matchup_id=2`: QuietSniper (16-12, n=16 full, $6) vs AustinDoingWork (15-13, n=15, $56). Consolation/5th/9th already LOCK; those `matchup_id`s still None.
@@ -21,11 +21,11 @@ Generated 2026-12-31 05:20 PM EST
 - **Weather that changes a call:** **PHI@SF 80% definite rain, 51°, wind 9, total 40.5.** Klemm's Purdy is a championship weather trap — **Winston hedge GONE (TH) · Klubnik hedge GONE (AO)**. Remaining hedge: **Allar FCFS**. **DEN@NE 29° / wind 6 / 38.5** — DeVito/Stevenson sit-lean. **BAL@CIN 34° / wind 2 / 51.5** — **not** a Burrow/Chase sit. DET@CHI 40° / 11 mph / 49.5 — not a Gibbs sit. MIN@NYJ 37.5 / 39° — Klubnik/Geno is a Superflex dart, not a smash. AT&T "thunderstorms" is a roof — ignore.
 - **Deadlines:** leftover **Thursday RAN**. FCFS **OPEN click-speed NOW until Friday leftover ~8:05**. Trade deadline **CLOSED**. First lock **tonight Thu 8:15 BAL@CIN**. TNF inactives **~6:45 PM**. Saturday designations **IN**. Sunday designations **Friday**. Thursday practice reports **partial**.
 
-## RB
+## 2. Injuries and availability
 
 **Must act today (championship FCFS + leftover traps + TNF lock):** Klemm **click Allar NOW** (n=14, Klubnik already AO) then Hill only if you still have a hole; **sit Parker / insert Rice** (Sat Worthy OUT); **sit Judkins / insert Bijan** (FULL×2 / said he'll play). Purdy rain — both Winston and Klubnik hedges are gone. ZC **sit Lamb DNP×2** (G. Wilson+Bowers already in). **Do not start Perine** over Swift/Warren. AO **sit Diggs Q, insert Flowers TNF** before 8:15; **Brown TNF start**; insert Tucker/Herbert; Klubnik is a bench hedge until Geno is named out. ADW **Shakir already in**; sit Stevenson; sit-lean Kincaid. QS **Maye stay benched**; London FULL Thursday — **Friday tell before inserting over Sutton**. WP **sit BTJ OUT**, insert MHJ. MrB **sit Geno Q + DJ Moore DNP×2**; **Charbs FULL keep**. TH sit McCarthy (Winston owned, still on bench). RE sit Henry, insert Taylor/Lawrence.
 
-## WR
+**OUT / IR (sit, do not dump the HOLDs)**
 
 - **J.J. McCarthy OUT** fractured right thumb. Overlay **12 HOLD**. TH sit. **Winston 40 OWNED TH**.
 - Irving **OUT** personal + ankle. Official TB **Wed DNP**. Overlay **70 HOLD**. Tucker **56** is the TB lead (AO — insert).
@@ -44,7 +44,7 @@ Generated 2026-12-31 05:20 PM EST
 - Howard **benched**. **Allar NAMED W17** (still FA after leftover fail).
 - Willis **IR** — AO dropped him leftover for Klubnik.
 
-## TE
+**Questionable / watch (championship week)**
 
 - **Bijan Robinson — official ATL FULL Wednesday + FULL Thursday (knee).** Said he will play vs NO. Overlay **88 GUESS START**. Klemm insert over Judkins.
 - **Drake London — official ATL FULL Thursday (concussion).** Needs that full day to exit protocol; Friday designation is the lock. Overlay **56 GUESS START-lean**. QS has him on bench — Dotson is the conservative fill until designated.
